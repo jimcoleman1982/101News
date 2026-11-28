@@ -3,6 +3,48 @@
   "dateFormatted": "Saturday, November 28, 2026",
   "stories": [
     {
+      "category": "science_health",
+      "headline": "5.0-Magnitude Earthquake and Aftershocks Rattle Southern California",
+      "summary": "A magnitude 5.0 earthquake struck near Manhattan Beach, California, at 9:31 a.m. Saturday, according to the U.S. Geological Survey. The quake was recorded at a depth of 10 kilometers. A magnitude 4.8 aftershock followed at 11:41 a.m., and several smaller aftershocks were recorded afterward.\n\nResidents in Torrance, Chatsworth, Irvine, Rancho Palos Verdes, Oxnard and other areas reported feeling the shaking. An alert sent to Southern California cellphones told the public to drop, cover and hold on. There were no immediate reports of injuries or structural damage.\n\nLos Angeles Mayor Karen Bass said the fire department was in earthquake mode to assess potential impacts across the city. She urged residents to prepare for further aftershocks and to protect their heads and necks under sturdy furniture and away from windows.\n\nSeismologist Lucy Jones said the quake may be connected to the Palos Verdes fault zone, a roughly 80-kilometer system affecting Redondo Beach, Torrance, San Pedro and Palos Verdes Estates. She said the fault is one of those of high concern, with a potential maximum magnitude in the range of 6.5 to 7 in the national seismic hazard database. Officials encouraged households to review emergency plans.",
+      "source": "NBC Los Angeles",
+      "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": true,
+      "importance": "tier2",
+      "addedAt": "4:34 PM MT",
+      "addedAtISO": "2026-11-28T16:34:29.602509-07:00",
+      "slot": 18
+    },
+    {
+      "category": "technology",
+      "headline": "Update: Nvidia CEO Jensen Huang's Reinstatement Draws Bipartisan Scrutiny in Congress",
+      "summary": "Nvidia CEO Jensen Huang returned this week to his top role at the AI company following a scandal involving an affair with an alleged Chinese spy. The company's board voted unanimously to bring him back. The reinstatement has drawn bipartisan scrutiny over national security concerns tied to the episode.\n\nLawmakers are also raising questions about President Trump's possible role in the decision. The Washington Examiner reported that some commentators, including Nick Catoggio of The Dispatch, have called the administration's involvement in the matter a potentially serious scandal. Trump's supporters have long argued that similar predictions of political downfall in earlier controversies proved wrong.\n\nThe matter is expected to feature on Sunday television interview programs as Congress approaches the end of its session with unfinished business. Democrats, who won large majorities in both chambers in the midterm elections, have signaled they will pursue investigations when they take office in 2027. The administration has faced additional pressure over tariffs and the Nvidia dispute following its midterm losses.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:34 PM MT",
+      "addedAtISO": "2026-11-28T16:34:29.602509-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Trump Says SEC Will Require Term 'Super Intelligence' in Place of 'AI'",
+      "summary": "President Trump said Saturday that the Securities and Exchange Commission will move to require use of the term \"super intelligence,\" or SI, in place of \"artificial intelligence.\" He made the announcement in a Truth Social post. The move would attempt to legally enforce the administration's preferred name for the technology.\n\nTrump said SEC Chairman Paul Atkins will work to codify the shift. He complained that Fox News host Shannon Bream was hosting a show on what she called artificial intelligence and repeatedly used the word \"artificial.\" He asked whether someone could explain the issue.\n\nIt was not immediately clear what authority the SEC would use to mandate terminology or how it would apply to companies and filings. The SEC has not announced a rulemaking on the subject. The post renews Trump's efforts to rebrand the technology.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:34 PM MT",
+      "addedAtISO": "2026-11-28T16:34:29.602509-07:00",
+      "slot": 18
+    },
+    {
       "category": "world",
       "headline": "Update: Netanyahu Offers Eisenkot First Turn as Prime Minister in Unity Government Bid",
       "summary": "Israeli Prime Minister Benjamin Netanyahu said he is willing to step down and form a unity government under Gadi Eisenkot, offering his rival the first turn as prime minister in a rotation arrangement. Bloomberg described the move as a last-ditch effort by the caretaker leader to avoid being left out of the next governing coalition.\n\nEisenkot, a former military chief of staff who is trying to oust Netanyahu, and the caretaker prime minister have agreed to meet for coalition talks on Sunday. The offer follows earlier reporting that Israel has no clear path to a new government after the recent election, with Netanyahu also seeking an end to his corruption trial.\n\nIt is not yet clear whether Eisenkot will accept a rotation deal or whether he would demand terms that exclude Netanyahu from a future government altogether. Coverage in the pool came from Bloomberg, Al Jazeera and The New York Times, and the Sunday meeting will be the first test of whether the proposal is serious or a tactical maneuver.\n\nThe outcome will shape Israeli leadership at a time of ongoing regional tensions, including the wider conflict involving Iran. Coalition arithmetic and the question of Netanyahu's legal exposure are likely to be central to the talks.",
