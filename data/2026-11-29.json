@@ -4,6 +4,20 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Haley Says Republicans Do Not 'Want to Go Back to the Days Before Trump' After Midterm Losses",
+      "summary": "Former U.N. Ambassador Nikki Haley said Sunday on NBC's \"Meet the Press\" that the Republican Party does not want to revert to its pre-Trump era, despite sweeping losses in the 2026 midterm elections. Host Kristen Welker asked whether she sees the MAGA movement as the party's future after the defeats.\n\n\"What I will tell you is we don't want to go back to the days before Trump,\" Haley said, adding that Trump brought new people into the party. Her remarks come as Republicans weigh how closely to align with the president after the rebuke at the ballot box.\n\nThe debate is unfolding amid a looming lame-duck clash between Republicans in Congress and the White House over China policy and executive trade authority, driven in part by Trump's intervention to reinstate Nvidia CEO Jensen Huang. Some Republicans have also signaled openness to revisiting tariffs. Democrats argue the losses reflect voter concern over corruption and costs, while Trump allies contend the party's strength lies in his coalition.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:25 PM MT",
+      "addedAtISO": "2026-11-29T13:25:36.701007-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
       "headline": "Supreme Court to Hear Challenge to State Assault Weapons Bans",
       "summary": "The Supreme Court's conservative majority will hear oral arguments Wednesday on whether state and local bans on AR-15-style rifles and other firearms classified as assault weapons violate the Second Amendment's right to keep and bear arms. The cases could determine the fate of laws in California and 10 other states that restrict the sale of such weapons, and could reshape gun regulation nationwide.\n\nGun-rights advocates describe the dispute as among the most consequential Second Amendment cases in almost 20 years. They argue that the rifles are commonly owned by law-abiding citizens and that the bans infringe constitutional protections. A challenge involving Cook County, Illinois, gun laws is among those expected to be at the center of the court's review.\n\nSupporters of the bans, including families of victims of mass shootings, say the weapons are uniquely suited to mass killings and that states have the authority to regulate them. Nicole Hockley, whose 6-year-old son Dylan was killed at Sandy Hook Elementary School in Connecticut by an AR-15-style rifle, is among those who have campaigned for such restrictions. Advocates on both sides are preparing for a major fight as the justices take up the issue.\n\nA ruling is expected by the end of the court's term, likely next summer. The outcome could either affirm states' ability to restrict certain semiautomatic rifles or sharply limit it.",
       "source": "Associated Press",
