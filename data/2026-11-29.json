@@ -3,6 +3,34 @@
   "dateFormatted": "Sunday, November 29, 2026",
   "stories": [
     {
+      "category": "world",
+      "headline": "Update: US Strikes Iranian Vessel Laying Mines in Strait of Hormuz as Pakistan Sends Troops to Saudi Arabia",
+      "summary": "The US military struck an Iranian vessel attempting to lay sea mines in the Strait of Hormuz on Sunday night, according to US Central Command. American forces observed Iran's Islamic Revolutionary Guard Corps launch a sea drone, and a US military aircraft destroyed the vessel with a precision munition before any mines were deployed. The strike comes as the US blockade of Iran continues and the IRGC claims three more tankers have struck mines in the area.\n\nIranian officials signaled no diplomatic breakthrough. Foreign Minister Abbas Araghchi said there was no new development in indirect talks with the US. Brig. Gen. Nozar Nemati said Iranian ground forces are stationed on islands near the Strait of Hormuz, awaiting orders to break the blockade. Several incoming Democratic members of Congress who are military veterans are pressing for an end to the war. Rep.-elect Nancy Lacore said the situation is a stalemate and that professional diplomats should be brought in to negotiate.\n\nRegional tensions are also rising elsewhere. Pakistan's military announced it will send troops to help bolster Saudi Arabia's defenses against Iran-backed Houthi attacks, its first known deployment under a joint defense agreement Saudi Arabia signed with Pakistan and Turkey in August. The Saudi-led coalition said it intercepted more ballistic missiles on Saturday. Separately, six drones were reported over RAF Lakenheath in Britain, with Iran suspected.\n\nThe administration has said it can end the conflict largely on its own timetable, while critics argue the blockade has produced a stalemate without a diplomatic path.",
+      "source": "New York Post",
+      "url": "https://www.cnn.com/world/europe/ukraine",
+      "sourceCount": 29,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-11-29T21:08:13.387649-07:00",
+      "slot": 21
+    },
+    {
+      "category": "world",
+      "headline": "Kim Jong Un to Visit China at Xi Jinping's Invitation",
+      "summary": "North Korean leader Kim Jong Un is due to visit China at the invitation of President Xi Jinping, according to both countries' state media. No dates or further details have been released. The announcement comes weeks before Xi travels to the G20 summit in Florida, where he is expected to meet President Donald Trump, who has repeatedly said he wants to meet Kim again.\n\nThe visit follows a trilateral meeting in Shenzhen at the APEC summit between Xi, Trump and Russian President Vladimir Putin, where the leaders issued a joint declaration of peace saying nuclear war cannot be won and must never be fought. The BBC understands efforts were made at that summit to arrange a Trump-Kim meeting, which did not materialize. Kim may be seeking a readout of the Shenzhen talks.\n\nLast week North Korean state media published photographs of Kim inspecting atomic warheads and nuclear material production sites, quoting him as calling the country's nuclear status an irreversible reality. Some analysts see this as positioning ahead of possible negotiations with Trump. Lim Eul-chul of Kyungnam University said China's ability to mediate is limited given the gap between US and North Korean positions, and sees the trip as part of regularized high-level communication between Pyongyang and Beijing.\n\nIt would be Kim's second meeting with Xi this year, after Xi's June visit to Pyongyang, and follows Kim's one-day trip to the border city of Dandong last month.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-11-29T21:08:13.387649-07:00",
+      "slot": 21
+    },
+    {
       "category": "politics",
       "headline": "Republican Rep. Fitzpatrick Calls for Global AI Guardrails, Calls Nvidia Scandal a 'Counterintelligence Embarrassment'",
       "summary": "Rep. Brian Fitzpatrick (R-Pa.), a member of the House Intelligence Committee, said Sunday on CBS's \"Face the Nation\" that Congress should work toward international guardrails on artificial intelligence. He warned that without a global effort, \"we're going to be in a very, very dangerous place.\" Fitzpatrick acknowledged that President Trump has resisted putting guardrails on AI. CBS's Nancy Cordes read a statement from Meta's chief AI officer, Alexandr Wang, warning that \"superintelligence is arriving.\"\n\nFitzpatrick also described the controversy involving Nvidia CEO Jensen Huang as a \"counterintelligence embarrassment\" for the United States. Huang has admitted to an extramarital affair with an executive alleged to be a Chinese spy. He is due to testify before House and Senate committees this week following his firing and subsequent reinstatement earlier this month. Rep. Ro Khanna (D-Calif.) said he plans to question Huang about advanced AI chips allegedly smuggled into China, and incoming House Intelligence Committee chair Jim Himes (D-Conn.) said lawmakers will ask what information Huang shared during the relationship.\n\nOn the same program, White House National Economic Council director Kevin Hassett said the current AI boom is \"very different\" from the early-2000s dotcom bubble, as data centers become a major driver of the economy. A Trump economic adviser separately said export controls on high-end semiconductors would be \"tightened up\" if it is confirmed that advanced chips reached Chinese hands.\n\nThe remarks show concern over AI policy and the Nvidia affair spanning both parties, even as the administration has favored a lighter regulatory approach to the technology.",
