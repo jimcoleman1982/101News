@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "dateFormatted": "Monday, November 30, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Houthis Say They Targeted Saudi Gas Facilities and Jeddah Port as Yemen War Escalates",
+      "summary": "Yemen's Houthis said they attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia. Saudi authorities have not confirmed the attacks, and it is unclear whether any damage occurred. Saudi-led coalition forces said they struck five targets at the Houthi-controlled Yemeni port of Ras Isa and another 19 sites linked to missile and drone launches, and that they intercepted three Houthi cruise missiles.\n\nHouthi military spokesman Yahya Saree called the attacks a \"response to the brutal Saudi aggression against our country.\" Coalition spokesman Turki al-Maliki said the Saudi strikes responded to \"the Houthi terrorist militia's attempts to target civilians and civilian infrastructure.\" Recent Houthi attacks on Aden have drawn hundreds of Saudi air strikes, while the Houthis have launched hundreds of drones and missiles at Saudi cities and infrastructure.\n\nThe escalation has major economic consequences. The Houthis completed a surprise offensive in mid-November that captured territory around the Bab al-Mandab strait at the southern end of the Red Sea, as government forces withdrew to defend Aden. Saudi Arabia had been relying on the Red Sea for oil exports since the US-Israeli war with Iran effectively closed the Strait of Hormuz, and the seizure contributed to a surge in global oil prices.\n\nThe UN estimates nearly 330,000 people have been displaced in Yemen as fighting has intensified, and hundreds are reported killed. Reports from Riyadh say markets and restaurants remain busy despite the strikes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-11-30T05:07:55.045571-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Iran's Currency Hits Record Low as US Blockade Bites; Trump Reportedly Urges Israel to Hold Off on Strikes",
+      "summary": "Iran's currency fell to a record low of more than 3 million rials per dollar on Sunday, underscoring the economic strain of the war and related sanctions under the US naval blockade. The decline reflects mounting pressure on the Islamic Republic as the conflict, which began in February, continues.\n\nSeparately, Axios reported Monday that President Donald Trump has said Israel should hold off on new strikes on Iran until Iran's new government is set. The report suggests Washington is weighing military pressure against the prospect of a political transition in Tehran.\n\nThe developments come amid wider regional strain. Israel has approved the initial deployment of an International Stabilization Force to Gaza, saying no reconstruction will begin before Hamas is disarmed. Supporters of the blockade argue economic pressure is forcing Iran toward concessions, while critics warn that prolonged conflict and economic collapse carry risks of wider instability and civilian hardship.\n\nCongressional action on the war is also being watched, with both chambers weighing ways to end the months-long conflict.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/iran-s-currency-weakens-to-fresh-record-as-us-blockade-bites",
+      "sourceCount": 5,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-11-30T05:07:55.045571-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Van Hollen Challenges Schumer as Senate Democrats Prepare Leadership Vote Tuesday",
+      "summary": "Sen. Chris Van Hollen of Maryland is challenging Sen. Chuck Schumer of New York for the post of Senate Democratic leader, with a vote by the caucus expected Tuesday. Sen. Elizabeth Warren of Massachusetts has remained publicly silent on the contest, which some colleagues attribute to fear that opposing Schumer could bring negative consequences.\n\nVan Hollen said Sunday that voters want change but are not fully backing Democrats even after casting ballots for them in the midterms. \"There's a hunger for change in two places,\" he said, adding that the differences between him and Schumer would play out over the coming 631 days.\n\nSchumer, who has led the party for nearly a decade, remains the widely expected winner. Critics call him a stale, out-of-touch establishment figure and say he is more unpopular than President Trump, with some warning he would be an albatross. Supporters argue he is best placed to unite the party and keep the president in check after Democrats' large midterm gains.\n\nThe contest is an early test of the direction of the party's Senate leadership following the midterm results.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6243822-warren-silent-van-hollen-challenge/",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-11-30T05:07:55.045571-07:00",
+      "slot": 5
+    },
+    {
+      "category": "science_health",
+      "headline": "Update: More Than 100 Aftershocks Recorded After Los Angeles Earthquake as Storm Approaches",
+      "summary": "More than 100 aftershocks have been recorded since the magnitude 5.0 earthquake struck off the coast of Manhattan Beach near Los Angeles on Saturday morning. Several have exceeded magnitude 4. It was the strongest shaking in the area in more than a decade, and such a large number of aftershocks is rare.\n\nCaltech seismologist Allen Husker said residents should expect more aftershocks, though they are diminishing over time. Lucy Jones told the LA Times the sequence has been \"a bit more active than average\" but remains \"well within the normal range,\" and could persist for a week or two.\n\nDamage was limited. Windows at Los Angeles International Airport were shattered and part of a terminal walkway closed, and safety systems triggered flaring at the Chevron refinery in El Segundo and the Torrance Refinery. No significant injuries or structural damage were reported. A separate powerful quake near Alaska's Aleutian Islands late Sunday briefly prompted a tsunami warning that was later lifted.\n\nLos Angeles now faces severe weather. Mayor Karen Bass urged residents to consider working from home Tuesday, warning of heavy rain in short periods, strong winds, flooded roads, downed trees and power lines, and possible mud and debris flows in burn scar areas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 10,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-11-30T05:07:55.045571-07:00",
+      "slot": 5
+    }
+  ]
+}
