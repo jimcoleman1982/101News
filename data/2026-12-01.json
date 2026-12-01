@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "dateFormatted": "Tuesday, December 1, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Iran Conflict Enters New Phase as IAEA Cites Access Gap and Satellite Images Show Activity",
+      "summary": "The US-Israel war with Iran continued to dominate international coverage after renewed strikes this week. Bahrain said Iran attacked it for the second time in three days, following a US air strike on the Iranian island of Qeshm in the Gulf on Tuesday. The US and Iran remain locked in a stand-off over the Strait of Hormuz.\n\nTwo new details emerged about Iran's nuclear program. The International Atomic Energy Agency said it has never been able to visit a uranium enrichment plant at Isfahan that Iran announced more than a year ago. Separately, satellite images taken in November show evidence of digging and new buildings at a site, according to imagery analysis cited by the BBC. President Donald Trump has repeatedly raised the prospect of renewing strikes against Iran's nuclear facilities.\n\nAnalysts say the conflict has no clear exit. BBC analysis argued that none of the choices facing Iran's leaders offers a clear path to victory, and it questioned whether either side has an exit strategy. The funeral of Ayatollah Ali Khamenei has also drawn attention to how much Iran has changed and what its new leadership wants.\n\nThe economic effects are spreading. A large drop in liquefied natural gas supplies from the Middle East is pushing up fuel bills in Britain, and some US officials, including Treasury Secretary Scott Bessent, are reported to be living on military bases for safety reasons. In the US, Democrats are weighing whether to use the looming government funding deadline to try to limit the president's war powers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 20,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-01T05:08:24.172574-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Thousands Flee to Burundi as Kabila-Led Rebels Seize Towns in Eastern Congo",
+      "summary": "Thousands of civilians have fled their homes in eastern Democratic Republic of Congo after rebels commanded by former President Joseph Kabila reportedly captured two key towns. The fighters pushed toward Uvira, a strategic city near the Burundian border. It is the most significant advance since Kabila was named leader of the newly formed Front for the Refoundation of the Nation (FRN) in October.\n\nA civil society coordinator in Uvira said the towns of Luvungi and Lubarika, 50-60km north of the city, fell on Monday morning. Luvungi had served as a forward military position for Congolese forces and their Burundian allies. A BBC reporter in Gatumba, Burundi, saw waves of people crossing the border. Many were taken to a military base for screening because border agents were overwhelmed, and the total number of arrivals is unclear. Local media reported a cautious calm in Uvira on Tuesday morning.\n\nUvira has been the temporary capital of South Kivu province since rebels took Bukavu last year. M23 rebels briefly captured Uvira in December before withdrawing under US diplomatic pressure. M23 has since been folded into the Kabila-led FRN, and the US-mediated peace process between Congo and Rwanda, which is accused of backing the rebels, is under growing strain.\n\nOver the weekend the Congolese government condemned a reported Kabila directive to set up a presidency and regional administrations in rebel-held areas. In a Tuesday statement, the FRN accused government coalition forces, the Burundian army and foreign mercenaries of abandoning civilians and exposing them to violence.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-01T05:08:24.172574-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "Anthropic Says Unreleased Claude Model Found Theoretical Weaknesses in Lattice Encryption",
+      "summary": "Anthropic said one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology. The weaknesses lie in structured lattices, the mathematics behind the ML-KEM and ML-DSA standards. These standards are promoted by the US government and have been regarded as unbreakable, even by quantum computers.\n\nThe company stressed that the finding poses no practical threat to today's security systems. Its model used an algorithm that in theory solves some of the underlying math problems, but at a rate that would be dramatically slower than existing methods in real-world use. Anthropic said it tested whether the approach could be extended into a practical threat to widely deployed schemes and found that it could not. It added that the results lower its long-term confidence in structured lattices and are a limited signal that weaknesses could be found in the future.\n\nAnthropic said the work was performed by an unreleased Claude model as part of its ongoing evaluation of its models and efforts to make cryptographic security harder to attack. It shared the results with the US government and recommended continuing the transition to post-quantum cryptography.\n\nProf Chris Peikert of the University of Michigan told BBC Radio 4 there is no near-term concern. He said the longer-term question is what direction the research takes, and that further work would require techniques not yet discovered. The announcement came the same day UK Prime Minister Andy Burnham warned that AI is reaching a tipping point where it could cause significant harm.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c6y80vl349zko",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-01T05:08:24.172574-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Sanchez to Quit as Socialist Leader as Spain's Popular Party Weighs Coalition With Vox",
+      "summary": "Outgoing Prime Minister Pedro Sanchez has announced his resignation as leader of the Socialist Party after the snap election defeat. Alberto Nunez Feijoo's conservative People's Party (PP) won the vote, taking 132 of the 350 seats in parliament. Voters ended the Socialist-led coalition government after eight years.\n\nTogether, the PP and the anti-immigration Vox party secured more than 48% of the vote. That opens the door to the far right sharing power for the first time since Spain emerged from dictatorship more than 50 years ago. The two parties have not yet reached any coalition agreement, and their past relationship has been uneven.\n\nAs the winner, the PP is expected to want to assert its own centre-right program in any government. Analysts note that an incoming centre-right administration would have to share policy decisions with its more radical populist ally. Commentators on the right describe the result as a referendum on Socialist governance, while critics on the left warn of the far right's entry into government. Observers also see Spain as part of a wider European shift, with elections across the continent through 2027 that could reshape EU politics.\n\nNegotiations between the PP and Vox are expected to intensify as the parties try to form a government. The outcome will determine how much influence Vox gains over policy on immigration and other issues.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-01T05:08:24.172574-07:00",
+      "slot": 5
+    }
+  ]
+}
