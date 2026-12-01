@@ -3,6 +3,48 @@
   "dateFormatted": "Tuesday, December 1, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "FAA Chief Tells Congress Failed Router Installation Caused Nationwide Ground Stop",
+      "summary": "FAA Administrator Bryan Bedford told Congress on Tuesday that a preliminary investigation found a failed installation of a new router on a fiber optic line was a leading cause of last month's nationwide ground stop. The outage delayed and canceled thousands of flights across the United States.\n\nBedford said the installation of a single device at a remote location in El Dorado, Arkansas, created a cascading flood of messages that disrupted communications across the system. He said investigators had suspected one of three potential outcomes: a bad device, a bad installation, or another failure, and the evidence pointed to the installation.\n\nThe testimony was Bedford's first before Congress since the disruption. Lawmakers are expected to press the agency on the resilience of air traffic control technology and on what safeguards will prevent a single point of failure from halting flights nationwide. The investigation remains preliminary, and further findings are expected.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/ground-stop-faa-bedford-duffy-f2aaaa3cde2fe6af57298ee59b9bd686",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:48 PM MT",
+      "addedAtISO": "2026-12-01T13:48:50.392100-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
+      "headline": "Analysis Projects First U.S. Population Decline as Net Migration Turns Negative",
+      "summary": "The U.S. population will likely shrink this year for the first time in the country's history, according to an analysis published Tuesday by the Brookings Institution and the American Enterprise Institute. The groups found the United States could lose 615,000 immigrants on net in 2026, as net migration turns negative.\n\nThe research links the projected decline to President Trump's immigration crackdown, which has included stepped-up deportations and sharply reduced arrivals. Brookings is generally described as center-left and AEI as center-right, and the joint authorship gives the findings cross-ideological weight.\n\nSupporters of the administration's policy argue that reducing illegal immigration restores the rule of law, protects wages and public safety, and fulfills a central campaign promise. Critics say a shrinking population, combined with low birth rates and an aging workforce, threatens labor supply, economic growth and the finances of programs such as Social Security. The projection is likely to feed debate over immigration levels as Congress works through its lame-duck session.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6251474-us-population-set-shrink-migration-impact/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:48 PM MT",
+      "addedAtISO": "2026-12-01T13:48:50.392100-07:00",
+      "slot": 14
+    },
+    {
+      "category": "world",
+      "headline": "Update: Spain's Feijoo Vows Stable Government After Election Win, Faces Question of Vox Support",
+      "summary": "Spain's conservative leader Alberto Nunez Feijoo said Tuesday he wants to turn his People's Party election victory into a stable government whose aim is to govern and not hold on at all costs, an apparent dig at the outgoing administration. The PP won Sunday's vote with 132 seats but lacks a majority, having about 72% of the seats it needs. The Socialists took 116 seats and the far-right Vox won 52.\n\nFeijoo made no mention of Vox, but Vox leader Santiago Abascal has said he will press his party's demands, including a Spaniards-first policy, tax cuts and remigration, which involves deporting migrants. Feijoo has prioritized tighter immigration rules but has spoken against favoring Spaniards over foreigners, saying any deal must comply with the constitution and EU treaties. The two leaders spoke by phone, though Abascal said the call was limited to congratulations.\n\nThe PP already governs in coalition with Vox in four regions, but a national deal would be a major step: the far right has not been part of any Spanish government since the death of Francisco Franco in 1975. Outgoing Prime Minister Pedro Sanchez resigned Monday as party leader and MP. Feijoo met party elders including former prime ministers Jose Maria Aznar and Mariano Rajoy on Tuesday to weigh next steps, while a Socialist spokeswoman said her party would offer a more constructive opposition than it faced.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:48 PM MT",
+      "addedAtISO": "2026-12-01T13:48:50.392100-07:00",
+      "slot": 14
+    },
+    {
       "category": "world",
       "headline": "Update: Russia Strikes Key Ukrainian Bridge at Cherkasy in Major Daytime Attack, Killing Six Around Kyiv",
       "summary": "Russia struck a key bridge near the central Ukrainian city of Cherkasy in a major daytime attack on Tuesday. President Volodymyr Zelensky said Moscow fired four ballistic missiles, 36 cruise missiles and up to 100 drones across the country. In Kyiv alone, local authorities said five people were killed and 54 were injured, and a man was also killed in the wider Kyiv region, according to the regional head.\n\nThe Cherkasy bridge is one of the largest crossings over the Dnipro river, linking the city on the right bank with the village of Blahodatne on the left bank. Without it, motorists face long detours to other bridges north or south, where exposure to Russian strikes is greater. Authorities had closed Kyiv's river bridges to traffic earlier in the day after Zelensky warned of a possible attack on the capital. The UK ambassador's residence in Kyiv was hit by shrapnel, Prime Minister Andy Burnham said, adding that all staff were safe.\n\nZelensky said Russia aims to keep targeting Ukraine's logistics and urban transport networks, exploiting a shortage of air defense systems and delays in supplies from partners. He noted the strike came after a US delegation, including NATO Supreme Allied Commander Europe Gen. Alexus Grynkewich, had left Kyiv following talks on Monday about Ukraine's needs.\n\nThe attack follows recent large exchanges of air strikes between the two countries. Ukraine has also introduced restrictions on reporting the effects of strikes on critical infrastructure, which Ukrainian officials defend as denying Moscow targeting information and critics say limits press freedom. Russian senators have separately proposed criminalizing the dissemination of information about Ukrainian attacks on infrastructure.",
