@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "dateFormatted": "Wednesday, December 2, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: Republicans Say Nvidia's Huang Was Evasive After Nearly 12 Hours of Closed-Door Testimony",
+      "summary": "Republican lawmakers who questioned Nvidia chief executive Jensen Huang for nearly 12 hours behind closed doors on Tuesday said he was evasive and at times not credible. Rep. Brian Mast, chairman of the House Foreign Affairs Committee, said, \"I think there is a wilful blindness, based upon all of the testimonies today.\" He added that the most frequent phrases lawmakers heard were \"I don't recall\" and \"I don't know.\"\n\nHuang said in prepared remarks that he did not believe he ever gave sensitive or confidential information about Nvidia to Alice Huang, who is not related to him. She is a former executive at Megaspeed, a Singapore-based Nvidia customer, and is alleged to have worked with Chinese intelligence. Huang had an affair with her, and news of his extramarital affairs prompted his resignation from Nvidia last month before he was reinstated days later. China has called the allegations of a spying operation \"groundless speculation.\"\n\nRep. John Moolenaar, who leads the House China Select Committee, said Huang lacked clarity on Megaspeed. Huang reportedly said he learned the company was on an internal do-not-sell list, which Moolenaar said he did not find credible given the volume of sales and the personal relationship. \"That's something he's going to have to answer for in the future,\" Moolenaar said.\n\nNvidia said the appearance reflected its \"commitment to transparency and open engagement with the government.\" So far the only public accounts come from Huang's prepared remarks and committee members' statements, and a transcript is expected later. Huang will also testify publicly before a third panel later this week.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 13,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:44 AM MT",
+      "addedAtISO": "2026-12-02T03:44:18.475910-07:00",
+      "slot": 5
+    },
+    {
+      "category": "other",
+      "headline": "Update: MLB Locks Out Players as Labor Deal Expires, Threatening 2027 Season",
+      "summary": "Major League Baseball began its 10th work stoppage early Wednesday after Commissioner Rob Manfred announced owners would lock out players in pursuit of a salary cap. Negotiations broke off about 8 1/2 hours before the five-year collective bargaining agreement expired at 11:59 p.m. EST Tuesday. It is the sport's second lockout in five years.\n\nThe stoppage threatens opening day on March 24 and potentially the entire 2027 season. In a letter to fans, Manfred said the step was \"designed to motivate the parties to move towards each other at the bargaining table\" and aimed to avoid a repeat of 1994, when a player strike ended the season without a postseason or World Series.\n\nPlayers have resisted the cap. Giants reliever Kenley Jansen said, \"It's sad to say if they're going to keep staying on the cap or bust, it's going to hurt the fans.\" White Sox pitcher Nick Martinez said he was willing to sacrifice for players coming up behind him. MLB sued the players' union last week to head off possible antitrust litigation in a fight over a $12.9 billion industry.\n\nTeams committed more than $2.1 billion in contracts this offseason for nearly 60 free agents, and a transaction freeze was expected, prompting a rush to finalize deals. The sides held 25 bargaining sessions since talks began May 12. MLB was expected to remove player images from its websites once the lockout began.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-could-risk-2027-season",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:44 AM MT",
+      "addedAtISO": "2026-12-02T03:44:18.475910-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Papua New Guinea Parliament Rejects Ratifying Bougainville Independence",
+      "summary": "Papua New Guinea's parliament on Wednesday voted against ratifying the result of a referendum in which residents of Bougainville overwhelmingly chose independence. The decision prolongs uncertainty over the future of the island region.\n\nBougainville is home to one of the world's largest copper and gold deposits, and the vote clouds the outlook for efforts to reopen the mine. The outcome leaves unresolved the political status of the autonomous region, whose residents backed independence by a wide margin in the nonbinding referendum.\n\nThe rejection is likely to deepen tension between the national government in Port Moresby and Bougainville's leadership, which has pressed for ratification as the final step toward independence. Further negotiation or dispute over the next steps is expected.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/png-rejection-of-bougainville-independence-clouds-mine-outlook",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:44 AM MT",
+      "addedAtISO": "2026-12-02T03:44:18.475910-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Orange County Supervisors Vote 3-2 to Remove John Wayne's Name From Airport",
+      "summary": "The Orange County Board of Supervisors in California voted 3-2 on Tuesday to remove John Wayne's name from the county airport, restoring its original name, Orange County Airport, nearly 50 years after it was renamed in 1979. The move cites racist remarks Wayne made in a 1971 Playboy interview about Black people, Native Americans and the gay community. The Federal Aviation Administration must still approve the change.\n\nChairman Doug Chaffee said the \"rebrand\" would promote the county and its business and tourism identity, arguing that naming the airport for a person does not emphasize \"what we actually are.\" Republican Supervisor Don Wagner objected, calling the move \"cancel culture\" and saying, \"this is political; it's not about branding.\"\n\nEthan Wayne, the actor's son and president of John Wayne Enterprises, condemned the board ahead of the vote, saying his father's work and values of courage and self-reliance continue to resonate. Transportation Secretary Sean Duffy, who oversees the FAA, posted a photo of Wayne on X without a caption, which may signal that federal approval could face challenges. The airport serves about 11.7 million passengers a year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "3:44 AM MT",
+      "addedAtISO": "2026-12-02T03:44:18.475910-07:00",
+      "slot": 5
+    }
+  ]
+}
