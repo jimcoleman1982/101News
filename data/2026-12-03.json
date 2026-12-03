@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "dateFormatted": "Thursday, December 3, 2026",
+  "stories": [
+    {
+      "category": "technology",
+      "headline": "Update: Eight Major Tech Firms Join NSA in Urging Faster Encryption Upgrades Over AI Threat",
+      "summary": "A group of eight major technology companies, including OpenAI, Anthropic, Microsoft and Google, issued a joint statement urging organizations to update their security systems \"as soon as possible.\" Cloudflare, Amazon, Oracle and Apple also signed. The statement calls for stronger encryption standards, the technology that protects data such as bank transfers and messaging conversations.\n\nThe call follows a warning from the US National Security Agency that recent, undisclosed discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information. The NSA said the findings do not pose an \"immediate and widespread threat,\" but cautioned that \"delaying modernisation exposes sensitive information, increases costs, and disrupts critical mission systems.\" Neither the agency nor the companies have disclosed what was found or how it could be used against existing encryption.\n\nIt has long been known that future quantum computers could break current encryption, and the NSA has advised organizations to migrate to post-quantum cryptography over several years. The new concern is that AI could accelerate the discovery of weaknesses. Cloudflare chief executive Matthew Prince said his firm was briefed, calling it \"a big deal\" and urging a move to what he called \"post-AI\" standards. Elon Musk also urged upgrades. Britain's National Cyber Security Centre said the warning reflects its own advice for organizations with high-value data.\n\nSome experts urged calm. Ciaran Martin, former head of the NCSC, called Prince's initial post \"grotesquely irresponsible,\" noting that existing UK guidance gives organizations until 2031 to complete the most urgent steps. Prince later said the researchers had acted responsibly and that people are \"not doomed.\"",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-03T05:08:13.127312-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Trump to Sign Bipartisan Permitting Overhaul, With Natural Gas Seen as Big Beneficiary",
+      "summary": "President Donald Trump is set to sign the Bipartisan American Affordability and Jobs Act into law on Thursday. The legislation is a sweeping overhaul of the federal permitting process that would make it easier to build energy and infrastructure projects of all kinds. The House had been expected to vote on the bill, which Trump supports.\n\nAxios reports that natural gas stands to gain on more fronts than any other energy source, largely because the industry is already booming. Concerns that the law could disproportionately benefit natural gas helped drive Democratic opposition, even though the bill drew bipartisan backing.\n\nSupporters argue that streamlined permitting will speed construction of pipelines, power lines and other infrastructure and lower costs. Critics, including environmental advocates such as Christy Goldfuss, who spoke to PBS NewsHour, argue the measure will be harmful to the environment. The signing will begin a period in which agencies implement the new rules and projects move through the revised process.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/03/permitting-natural-gas-boom",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-03T05:08:13.127312-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Nepal Confirms Nearly 4,000 More Deaths From August Floods, Raising Toll to 5,366",
+      "summary": "Nepal has confirmed that thousands more people died in the August floods than previously declared. Disaster authority chief Dharam Raj Uprety said nearly 4,000 people initially listed as missing are now confirmed dead, lifting the overall toll to 5,366. In total, 3,915 missing people were declared dead with government endorsement, including 623 foreigners from 19 countries.\n\nScientists say the floods were caused by a collapse of a rock wall and glacier ice near the peak of Langtang Lirung and tore through the Nepal-Tibet border area. Chinese authorities have confirmed 43 deaths and 519 people still missing on their side. Hundreds more may remain unaccounted for in Nepal, where about 5,000 were earlier estimated missing.\n\nFamilies have struggled to obtain death certificates, complicating property transfers, inheritance and bereavement payments. In October, the government cut the waiting period for declaring a missing person dead from 12 years to six weeks, and families can now request certificates from local municipal offices.\n\nThe disaster is among Nepal's deadliest. Reconstruction could cost up to 3.6 billion pounds ($4.8 billion), and Prime Minister Balen Shah has said rebuilding would require more than 10% of gross domestic product. He is seeking grant-based international support rather than new loans.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-03T05:08:13.127312-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Ohio Recount Finds 2,567 Uncounted Ballots, Flipping State House Race to Democrat",
+      "summary": "A recount in Ohio's House District 44 has put Democrat David Fournier ahead of Republican Edward Schimmel after Schimmel initially led by 40 votes following the Nov. 3 election. Lucas County, the last of three counties in the district to re-tally, certified results on Tuesday showing Fournier ahead there by more than 500 votes once additional votes were included. Officials said they had previously failed to factor in a couple of days of early-voting results.\n\nThe unofficial election night tally had Fournier at 26,556 and Schimmel at 26,612. After the recount, according to WTOL, Fournier leads 27,363 to 27,051 across all three counties. The county found 2,567 ballots that had been missed.\n\nSchimmel said he was in \"complete disbelief\" and questioned how it is legal to amend certified results, asking whether there is a verifiable chain of custody for the ballots. Ohio Secretary of State Frank LaRose, a Republican, called the Lucas County board's deficiencies \"wholly unacceptable,\" said the miscount was uncovered in a postelection audit, and is sending a bipartisan team to monitor the county and expanding his review.\n\nThe seat does not change the balance of power in the Ohio House, where Republicans kept control but lost their supermajority. The seat is currently held by Republican Josh Williams.",
+      "source": "NBC Politics",
+      "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-03T05:08:13.127312-07:00",
+      "slot": 5
+    }
+  ]
+}
