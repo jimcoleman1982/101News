@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "business",
+      "headline": "Update: U.S. Unexpectedly Sheds 6,000 Jobs in November Ahead of Fed Meeting",
+      "summary": "The U.S. economy lost 6,000 jobs in November, the Bureau of Labor Statistics reported Friday, a surprise reversal from a strong gain the previous month. Economists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs. The unemployment rate fell to 4% from 4.1% in October. Jobs were added in health care and manufacturing, while transportation, warehousing and retail trade lost positions.\n\nRevisions to earlier data added to concerns: the economy added 78,000 fewer jobs over September and October than previously reported. Average hourly earnings rose 3% over the past 12 months, while inflation stands at 3.7%, meaning wages are not keeping pace with prices.\n\nThe report arrives days before the Federal Reserve's final meeting of the year, where the central bank is widely expected to raise interest rates after holding steady last month despite high inflation. Analysts said the data complicates that picture. Kit Rees of Quilter said it \"will give some members pause for thought,\" adding that for now \"hiring is on hold, but so are layoffs.\" Morningstar's Michael Field said the mixed readings show broader uncertainty is weighing on business confidence, and that any rate hikes will have to be made carefully.\n\nThe Fed's decision next week will be closely watched for signals on how policymakers weigh persistent inflation against signs of a softening labor market.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-04T08:08:15.882831-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
+      "headline": "Five Killed in Explosives Accident at Russian Nuclear Research Centre in Sarov",
+      "summary": "Five people were killed in an accident at a nuclear research facility in the closed Russian town of Sarov, officials said. The centre, part of Rosatom's All-Russian Scientific Research Institute of Experimental Physics, attributed the incident to a \"self-detonation of a powder charge\" at a production facility for conventional munitions on Thursday evening.\n\nThe facility initially cited \"serious consequences\" from scheduled maintenance but said there was no threat to fissile materials, people or the environment. Russia's emergencies ministry said a fire broke out at an industrial site and that radiation levels were normal. Kremlin spokesman Dmitry Peskov confirmed casualties on Friday, saying the situation had been resolved and families would be helped.\n\nThe region came under Ukrainian drone attack overnight, but a centre spokesman said the incident was not related to it. A Ukrainian presidential adviser said strikes in the Nizhny Novgorod region targeted two sites, neither near Sarov. Because Sarov is a restricted town, details are hard to verify independently. The centre, the birthplace of the Soviet atomic bomb, has been under EU, UK and US sanctions since the 2022 invasion.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-04T08:08:15.882831-07:00",
+      "slot": 8
+    },
+    {
+      "category": "politics",
+      "headline": "Second Federal Judge Blocks Trump's Triumphal Arch",
+      "summary": "U.S. District Judge Tanya Chutkan on Thursday issued a preliminary injunction blocking construction of President Trump's 250-foot triumphal arch near Arlington National Cemetery. In a 69-page opinion, she found plaintiffs were likely to succeed in showing the project is unlawful and could \"harm the public.\" The order follows a similar injunction issued last month by Judge Leonie Brinkema in the neighboring Eastern District of Virginia.\n\nThe plaintiffs include Vietnam War veterans, Kennedy family members, and officials from Virginia and Washington, D.C. They argued the project was advanced without proper legal authority and review. The arch is one of the administration's most contentious efforts to reshape the nation's capital.\n\nThe administration has framed the arch as a memorial befitting the nation's history, while critics call it an overreach that bypassed required processes. The White House can appeal the rulings. The decisions add a second legal barrier to a project Trump has championed.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6259007-second-federal-judge-blocks-trump-arch/",
+      "sourceCount": 8,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-04T08:08:15.882831-07:00",
+      "slot": 8
+    },
+    {
+      "category": "business",
       "headline": "Update: Nvidia's Huang Tells Senate Banking Committee He Believes Chips Were Smuggled to China, as Warren Weighs Perjury Referral",
       "summary": "Nvidia CEO Jensen Huang testified publicly for the first time before the Senate Banking Committee on Thursday. He faced roughly three hours of questioning under oath about his affair with Alice Huang, a woman alleged to have ties to Chinese intelligence, and about the diversion of advanced AI chips to China. Huang said he believes Nvidia chips were smuggled into China. He said he continued the relationship for months after Nvidia stopped selling chips to her company, and that he \"should have been more careful.\" He also said he did not disclose the affair to his board or the government.\n\nSenators from both parties were sharply critical. Committee Chairman Tim Scott (R-S.C.) said Huang had not told the whole story, and Sen. Jim Banks (R-Ind.) said it \"sure felt like\" Huang lied. Sen. Elizabeth Warren (D-Mass.), the ranking Democrat, said Huang \"demonstrably lied to Congress\" and that she will begin discussing a Justice Department referral with colleagues. Sen. Pete Ricketts (R-Neb.) proposed subpoenaing Nvidia board members, and Scott and Warren said they would consider it. Senate Democratic leader Chuck Schumer said the testimony \"only further makes clear he cannot be trusted to tell the truth.\"\n\nThe committee also voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he again backs out of testifying publicly, with a closed-door appearance already set for Dec. 17. President Trump, who has supported Huang, told The New York Times that Republicans should \"do whatever they want to do to feel comfortable\" and said he could \"very easily change [his] mind.\" House Foreign Affairs Chairman Brian Mast (R-Fla.) alleged the problems reach into the administration, accusing Commerce Undersecretary Jeff Kessler of outsourcing oversight to Nvidia. Trump allies have criticized Democratic questioning as political, while Democrats say the administration's lax export enforcement is at fault.",
       "source": "Associated Press",
