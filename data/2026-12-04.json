@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "dateFormatted": "Friday, December 4, 2026",
+  "stories": [
+    {
+      "category": "business",
+      "headline": "Update: Nvidia's Huang Tells Senate Banking Committee He Believes Chips Were Smuggled to China, as Warren Weighs Perjury Referral",
+      "summary": "Nvidia CEO Jensen Huang testified publicly for the first time before the Senate Banking Committee on Thursday. He faced roughly three hours of questioning under oath about his affair with Alice Huang, a woman alleged to have ties to Chinese intelligence, and about the diversion of advanced AI chips to China. Huang said he believes Nvidia chips were smuggled into China. He said he continued the relationship for months after Nvidia stopped selling chips to her company, and that he \"should have been more careful.\" He also said he did not disclose the affair to his board or the government.\n\nSenators from both parties were sharply critical. Committee Chairman Tim Scott (R-S.C.) said Huang had not told the whole story, and Sen. Jim Banks (R-Ind.) said it \"sure felt like\" Huang lied. Sen. Elizabeth Warren (D-Mass.), the ranking Democrat, said Huang \"demonstrably lied to Congress\" and that she will begin discussing a Justice Department referral with colleagues. Sen. Pete Ricketts (R-Neb.) proposed subpoenaing Nvidia board members, and Scott and Warren said they would consider it. Senate Democratic leader Chuck Schumer said the testimony \"only further makes clear he cannot be trusted to tell the truth.\"\n\nThe committee also voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he again backs out of testifying publicly, with a closed-door appearance already set for Dec. 17. President Trump, who has supported Huang, told The New York Times that Republicans should \"do whatever they want to do to feel comfortable\" and said he could \"very easily change [his] mind.\" House Foreign Affairs Chairman Brian Mast (R-Fla.) alleged the problems reach into the administration, accusing Commerce Undersecretary Jeff Kessler of outsourcing oversight to Nvidia. Trump allies have criticized Democratic questioning as political, while Democrats say the administration's lax export enforcement is at fault.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/live/jensen-huang-nvidia-congress-news-updates-12-3-2026",
+      "sourceCount": 26,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:37 AM MT",
+      "addedAtISO": "2026-12-04T03:37:18.169341-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Democrat Jake Johnson Wins Minnesota's 1st District After Recount, Completing Democrats' House Gains",
+      "summary": "Democrat Jake Johnson, a former high school math teacher running for office for the first time, defeated Republican Rep. Brad Finstad in Minnesota's 1st Congressional District after a recount requested by Finstad. The Associated Press called the race Thursday evening, with Johnson ahead by 317 votes, about 50.05 percent of the vote. The result is the final race of the Nov. 3 midterms.\n\nThe win gives Democrats 260 seats in the next Congress, after flipping dozens of Republican-held seats, including perennial swing districts and some once considered solidly Republican. Democrats also won control of the Senate. The Minnesota campaign put President Trump's economic policies at the center, and Democrats cast the outcome as a rebuke of them.\n\nRepublicans have framed the results as a typical midterm correction against a president's party and are weighing how to operate in a lame-duck period. New filings show Trump's political group, MAGA Inc., had only about $3.5 million left in late November. Elon Musk's political donations approached half a billion dollars in the cycle. House Speaker-designate Hakeem Jeffries and Trump spoke Thursday for the first time since the election, according to Jeffries' office.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/elections/2026/midterm-results/house",
+      "sourceCount": 5,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:37 AM MT",
+      "addedAtISO": "2026-12-04T03:37:18.169341-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Prabowo Orders Security Forces to Contain Papua Unrest as Death Toll Reaches 62",
+      "summary": "Indonesian President Prabowo Subianto has ordered security forces to contain what Bloomberg describes as one of the most serious outbreaks of ethnically charged unrest in years. At least 62 people have died and thousands have been displaced across Papua, Indonesia's eastern-most island region.\n\nThe violence flared after independence rallies were confronted by security forces. Separatist violence and rioting have followed in the region, which Indonesia annexed decades ago and where pro-independence sentiment has long fueled conflict with Jakarta.\n\nThe government's response and the pace of displacement will determine whether the unrest spreads. Details on the number of injured and on the specific locations affected were limited in available reporting.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "3:37 AM MT",
+      "addedAtISO": "2026-12-04T03:37:18.169341-07:00",
+      "slot": 5
+    },
+    {
+      "category": "business",
+      "headline": "Bitcoin Falls to Two-Year Low on AI Encryption Fears",
+      "summary": "Bitcoin hit a two-year low on Friday, falling more than 14 percent since Thursday morning to about $50,700 at 08:30 GMT, according to Bloomberg data. The drop followed a call by eight major technology firms, including OpenAI, Anthropic, Microsoft and Google, for organisations to upgrade encryption systems as soon as possible.\n\nThe warning came after the U.S. National Security Agency cautioned that AI capabilities may be nearing the point where current cybersecurity standards become outdated. Investors fear AI-assisted tools or advanced quantum computers could eventually break the cryptography that secures cryptocurrency wallets. The BBC noted there is no evidence this is yet possible, though there is concern over \"harvest now, decrypt later\" attacks, in which hackers steal encrypted data today to decrypt it in the future.\n\nShares in several cybersecurity firms and in Anthropic, which listed last month, surged after the announcement. Separately, the Trump administration said it agreed a timeline with six leading AI companies for voluntary safety standards, including forming an internal team and hiring an external auditor to monitor model safety by Dec. 31, 2026.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cw5y12262y5no",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:37 AM MT",
+      "addedAtISO": "2026-12-04T03:37:18.169341-07:00",
+      "slot": 5
+    }
+  ]
+}
