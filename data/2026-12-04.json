@@ -3,6 +3,48 @@
   "dateFormatted": "Friday, December 4, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "John Bolton Sentenced to Six Months in Prison for Retaining Classified Information",
+      "summary": "Former national security adviser John Bolton was sentenced Friday to six months in federal prison and ordered to pay a $2.25 million fine after pleading guilty in June to one count of retaining national defense information. U.S. District Judge Theodore Chuang imposed the sentence in Greenbelt, Maryland, rejecting Bolton's request for probation. The judge said probation would be \"insufficient\" and that \"some term of imprisonment\" was warranted. Prosecutors had asked for a five-year term.\n\nBolton, 78, served in President Trump's first administration before becoming one of his most prominent critics. The case centered on notes taken during classified national security briefings and meetings, which he kept on a home computer and shared with family members. Bolton must also forfeit certain proceeds under the sentence.\n\nTrump welcomed the outcome, writing that Bolton \"did not serve our Country well\" and calling him a \"total sleazebag.\" Supporters of the prosecution say the case shows that classified-information rules apply to officials regardless of rank or prominence. Critics have argued the prosecution was politically motivated given Bolton's public opposition to the president, and Axios noted that it is among the administration's few successes in prosecuting perceived political adversaries.\n\nThe sentence marks a notable fall for a longtime hawkish foreign policy figure. It is not yet clear whether Bolton will appeal or when he must report to prison.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064088/john-bolton-trumps-former-national-security-adviser-to-be-sentenced",
+      "sourceCount": 13,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "1:43 PM MT",
+      "addedAtISO": "2026-12-04T13:43:28.474095-07:00",
+      "slot": 14
+    },
+    {
+      "category": "business",
+      "headline": "Update: Fed Expected to Raise Rates Next Week as Weak Jobs Data Shifts Debate on Pace of Hikes",
+      "summary": "The Labor Department's November report showing a loss of 6,000 jobs, against economist forecasts of 90,000 gains, has shifted the debate ahead of the Federal Reserve's policy meeting next week. The central bank is widely expected to raise its key rate by a quarter point to about 4.1%. Revisions subtracted 78,000 jobs from September and October payrolls, and hourly wages rose just 3% from a year earlier, the smallest gain in almost six years.\n\nBond yields fell immediately after the release. Economists said the weak report suggests the economy is not overheating, which could allow the Fed to raise rates at a more deliberate pace. Markets had been pricing in three increases by March, and inflation remains above the Fed's 2% target. The unemployment rate dipped to 4% as people left the workforce.\n\nThe new development today is the policy response. White House National Economic Council Director Kevin Hassett said he does not see pressure on the Fed to raise rates and called himself \"intrigued\" by the unorthodox idea that lower short-term rates could dampen inflation. Many economists hold the opposite view, that higher rates are needed to cool prices.\n\nThe economy has averaged 70,000 jobs a month this year, up from 9,700 a month in 2025. Artificial intelligence investment has lifted factory and construction hiring, while hotels, restaurants and bars cut more than 26,000 jobs and government agencies cut 12,000.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak",
+      "sourceCount": 8,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:43 PM MT",
+      "addedAtISO": "2026-12-04T13:43:28.474095-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
+      "headline": "Trump and Musk-Linked Super PACs Spent $792 Million in Midterms That Democrats Won",
+      "summary": "Super PACs affiliated with Elon Musk and President Trump spent a combined $792 million in the 2026 midterm elections, according to Federal Election Commission filings, and failed to prevent a large Democratic victory. Bloomberg reported that the groups emptied their accounts in the final days before the vote. Musk gave a record $486 million to super PACs.\n\nThe spending came as Democrats won control of the House and made gains elsewhere, including the recent certification of Jake Johnson's win in Minnesota's 1st District after a recount. Republican critics of the spending view it as an example of money failing to overcome voter discontent, while Republican allies argue the outcome reflected the political environment more than any lack of effort.\n\nThe filings also point to a broader change in campaign finance coverage. Bloomberg noted that social-media creators are turning dry campaign filings into viral content, boosting outsider candidates and irritating incumbents.\n\nThe figures will shape debate over the role of large individual donors as both parties plan for the next Congress and the 2028 cycle.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:43 PM MT",
+      "addedAtISO": "2026-12-04T13:43:28.474095-07:00",
+      "slot": 14
+    },
+    {
       "category": "business",
       "headline": "Update: Nvidia Shares Plunge Nearly 9% as AI Worries Drag Down U.S. Markets",
       "summary": "Nvidia shares fell nearly 9% on Friday and the broader U.S. market lost ground as concerns about the sustainability of the artificial intelligence boom intensified. The Nasdaq Composite was down more than 2% in morning trading and the S&P 500 was down 1.2%. AMD fell more than 9% and Intel more than 7%, while neocloud data-center firms such as CoreWeave and Nebius dropped about 12%.\n\nSeveral issues weighed on investors. A Wall Street Journal report, not confirmed by the BBC, said OpenAI had missed an internal revenue target. Semafor reported, also unconfirmed, that Nvidia could be delaying the filing of its quarterly 10-Q report with the Securities and Exchange Commission, which was due Friday. The selloff followed a bruising Senate Banking Committee hearing on Thursday in which CEO Jensen Huang faced questions about chip smuggling to China and his relationship with an alleged Chinese asset.\n\nAnalysts pointed to broader nervousness. Kit Rees of Quilter said the sector had been on edge since the Democrats' midterm win and that it did not take much to unsettle it. Kathleen Brooks of XTB said the OpenAI report highlighted the tension between AI's potential and current negative cash flow, adding that investors are realizing AI is a long-term investment.\n\nBitcoin also hit a two-year low after major tech firms urged organizations to upgrade encryption because of AI-related concerns. Weaker-than-expected U.S. jobs data, including a surprise loss of 6,000 jobs in November, added to the cautious mood ahead of the Federal Reserve's meeting.",
