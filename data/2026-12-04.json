@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Update: Supreme Court Declines to Halt Fort Hood Attacker's Firing Squad Execution",
+      "summary": "The U.S. Supreme Court on Friday denied a stay of execution for Nidal Hasan, the former Army psychiatrist who killed 13 unarmed soldiers and wounded dozens more at Fort Hood, Texas, in 2009. In an unsigned order that gave no reasoning, the justices cleared the way for Hasan to be put to death by firing squad on Saturday at the same Texas base. The decision is expected to be final.\n\nIt will be the first U.S. military execution since 1961 and the first by firing squad in the military since World War Two. President Donald Trump approved the execution in October. It was originally set for earlier this week but was delayed while courts considered Hasan's challenges, and an appeals court had ruled Wednesday that it could proceed.\n\nThe American Civil Liberties Union, which represents Hasan, argued he is entitled to federal habeas review of his sentence and has not had enough time to file a petition. ACLU executive director Anthony Romero called the ruling \"a devastating blow to the rule of law and the integrity of our justice system\" and said a public firing squad execution and the initial plans to livestream it \"hark back to the darkest chapters in our history.\" Defense Secretary Pete Hegseth had announced the livestream in October, but the administration scrapped it after widespread criticism.\n\nSolicitor General D. John Sauer countered that delaying the execution would disrupt the military's extensive preparations and delay justice for victims' families. He argued that post-conviction relief for military prisoners has always been sharply limited and that an automatic stay for such petitions was inappropriate. Hasan has admitted to the shooting but has repeatedly fought his death sentence.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 20,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:51 PM MT",
+      "addedAtISO": "2026-12-04T16:51:50.231868-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Trump Grants Posthumous Pardon to Billie Holiday",
+      "summary": "President Donald Trump has granted a posthumous pardon to jazz singer Billie Holiday, nearly 70 years after her death in 1959 at age 44. The Justice Department announced the pardon Friday; it was issued Wednesday. It covers a 1947 narcotics possession conviction that brought a sentence of one year and one day in prison.\n\nThe Justice Department described the pardon as mostly symbolic, noting it typically does not process posthumous pardon applications. Holiday was arrested at a Philadelphia hotel where she was performing and was tried and imprisoned within weeks. She served her sentence in West Virginia and was afterward barred from performing in New York City nightclubs. Some historians have theorized the prosecution was linked to her refusal to stop singing \"Strange Fruit,\" her antilynching protest song.\n\nTrump has not commented on the pardon. He recently gave posthumous pardons to baseball star Pete Rose and boxer Joe Louis, and has granted more than 60 pardons and commutations this week. The Constitution gives presidents broad authority to forgive federal convictions.\n\nHoliday, born Eleanora Fagan in Philadelphia, won four Grammy Awards after her death and is in the Rock & Roll Hall of Fame. Her catalog includes \"Strange Fruit,\" \"I'll Be Seeing You,\" and \"Solitude.\"",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 14,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:51 PM MT",
+      "addedAtISO": "2026-12-04T16:51:50.231868-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Dan Holler, Rubio's Top State Department Aide, to Leave Administration",
+      "summary": "Dan Holler, the State Department counselor and longtime top aide to Secretary of State Marco Rubio, has announced his resignation, Axios reported exclusively. He is the latest in a string of senior officials to leave the department in the past two months.\n\nHoller began working in Rubio's Senate office eight years ago and followed him to the State Department. Axios describes him as an extension of Rubio's thinking who runs the department day to day, since Rubio also serves as national security adviser and spends much of his time at the White House as one of President Trump's top advisers.\n\nHoller helped lead Israel-Lebanon negotiations during his tenure. His departure removes a key operational manager at a time when the department is handling the Iran war, the Ukraine conflict, and other crises. No successor had been named in the reports provided.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:51 PM MT",
+      "addedAtISO": "2026-12-04T16:51:50.231868-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
       "headline": "John Bolton Sentenced to Six Months in Prison for Retaining Classified Information",
       "summary": "Former national security adviser John Bolton was sentenced Friday to six months in federal prison and ordered to pay a $2.25 million fine after pleading guilty in June to one count of retaining national defense information. U.S. District Judge Theodore Chuang imposed the sentence in Greenbelt, Maryland, rejecting Bolton's request for probation. The judge said probation would be \"insufficient\" and that \"some term of imprisonment\" was warranted. Prosecutors had asked for a five-year term.\n\nBolton, 78, served in President Trump's first administration before becoming one of his most prominent critics. The case centered on notes taken during classified national security briefings and meetings, which he kept on a home computer and shared with family members. Bolton must also forfeit certain proceeds under the sentence.\n\nTrump welcomed the outcome, writing that Bolton \"did not serve our Country well\" and calling him a \"total sleazebag.\" Supporters of the prosecution say the case shows that classified-information rules apply to officials regardless of rank or prominence. Critics have argued the prosecution was politically motivated given Bolton's public opposition to the president, and Axios noted that it is among the administration's few successes in prosecuting perceived political adversaries.\n\nThe sentence marks a notable fall for a longtime hawkish foreign policy figure. It is not yet clear whether Bolton will appeal or when he must report to prison.",
       "source": "NPR",
