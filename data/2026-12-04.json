@@ -4,6 +4,34 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "ICE Officer Shoots Man in San Antonio, Police Say",
+      "summary": "An officer with U.S. Immigration and Customs Enforcement shot and injured a man in San Antonio, Texas, the city's police department confirmed at a Friday evening press conference. Police said two agents from ICE's Enforcement and Removal Operations division were pursuing the man when one of them fired. The man was hospitalized and is in stable condition.\n\nA witness and the city's mayor suggested the man was shot in the back while fleeing. Police did not immediately release further details about why the agents were pursuing him or what prompted the shooting. The circumstances are expected to be reviewed.\n\nThe incident is the latest in a series of violent encounters involving federal agents in Texas. Supporters of aggressive immigration enforcement generally argue that agents face dangerous situations and must be able to respond to threats. Critics, including many Democrats and civil liberties groups, contend that such shootings point to excessive force and inadequate oversight.\n\nA recent Department of Homeland Security watchdog report said cuts to ICE training had weakened officer readiness. Questions about the pursuit and the shooting are likely to prompt investigations and calls for transparency from local officials.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-04T21:08:15.292144-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
+      "headline": "New York City Council Votes to Ban High-Speed E-Bikes After Fatal Crashes",
+      "summary": "The New York City Council voted to restrict high-speed e-bikes after a series of fatal crashes this summer. The bill bans the sale and rental of Class 3 e-bikes, which can reach 25 mph, after one year and phases them out entirely over three years. It now goes to Mayor Zohran Mamdani to sign.\n\nPolice say 19 people have died in e-bike incidents this year, and there were 1,023 e-bike collisions through the end of November, up from 867 in the same period of 2025. Council Speaker Julie Menin cited a rise in bike-related incidents, including a crash on the Queensboro Bridge involving a high-speed stand-up scooter that killed two people, and a jogger left in a coma after colliding with an e-bike in Central Park.\n\nDelivery workers, who protested against the measure on Thursday, say it could threaten their livelihoods. The legislation includes a trade-in program for delivery workers. The city is expected to consider further restrictions next year.\n\nOther jurisdictions are tightening rules too. Ontario will limit e-bikes on roads with speed limits above 32 km/h unless riders have licences, registration and insurance, New Jersey requires registration and licensing, and Salt Lake City voted to ban high-speed e-bikes on natural-surface trails.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-04T21:08:15.292144-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
       "headline": "Update: Supreme Court Declines to Halt Fort Hood Attacker's Firing Squad Execution",
       "summary": "The U.S. Supreme Court on Friday denied a stay of execution for Nidal Hasan, the former Army psychiatrist who killed 13 unarmed soldiers and wounded dozens more at Fort Hood, Texas, in 2009. In an unsigned order that gave no reasoning, the justices cleared the way for Hasan to be put to death by firing squad on Saturday at the same Texas base. The decision is expected to be final.\n\nIt will be the first U.S. military execution since 1961 and the first by firing squad in the military since World War Two. President Donald Trump approved the execution in October. It was originally set for earlier this week but was delayed while courts considered Hasan's challenges, and an appeals court had ruled Wednesday that it could proceed.\n\nThe American Civil Liberties Union, which represents Hasan, argued he is entitled to federal habeas review of his sentence and has not had enough time to file a petition. ACLU executive director Anthony Romero called the ruling \"a devastating blow to the rule of law and the integrity of our justice system\" and said a public firing squad execution and the initial plans to livestream it \"hark back to the darkest chapters in our history.\" Defense Secretary Pete Hegseth had announced the livestream in October, but the administration scrapped it after widespread criticism.\n\nSolicitor General D. John Sauer countered that delaying the execution would disrupt the military's extensive preparations and delay justice for victims' families. He argued that post-conviction relief for military prisoners has always been sharply limited and that an automatic stay for such petitions was inappropriate. Hasan has admitted to the shooting but has repeatedly fought his death sentence.",
       "source": "BBC News",
