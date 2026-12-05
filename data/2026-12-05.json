@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "dateFormatted": "Saturday, December 5, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Iran and U.S. Trade Strikes as Bahrain Reports Second Attack in Three Days",
+      "summary": "Bahrain said it was attacked by Iran following a U.S. air strike on the Iranian island of Qeshm in the Gulf on Tuesday. It was the second attack on the country in three days, according to BBC News reporting. The exchanges come as the United States and Iran remain locked in a stand-off over the Strait of Hormuz.\n\nAnalysis in the coverage asks whether either side has an exit strategy after this week's renewed strikes. BBC reporting says none of the choices facing Iran's leaders offers a clear path to victory as the conflict with the U.S. and Israel continues. The coverage also notes the funeral of Khamenei and the changes Iran has seen, raising questions about what its new leadership wants.\n\nThe economic effects continue to spread. Petrol and diesel prices, though somewhat reduced, remain much higher than before the conflict, and a large drop in liquefied natural gas supplies from the Middle East is raising household fuel bills in Britain. President Donald Trump has repeatedly raised the prospect of renewing strikes on Iran's nuclear facilities, and satellite images from November show evidence of digging and new buildings at nuclear sites. The International Atomic Energy Agency says it has never been able to visit a uranium enrichment plant at Isfahan that Iran announced over a year ago.\n\nSenior U.S. officials are taking security precautions, with Treasury Secretary Scott Bessent among several administration officials now living on military bases. The coverage was drawn from a wide range of outlets, including left-leaning, wire and right-leaning sources, and no resolution to the Hormuz stand-off has been announced.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 12,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:44 AM MT",
+      "addedAtISO": "2026-12-05T04:44:45.607606-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Cities Activate Disaster-Style Command Systems to Prepare for Medicaid Cuts",
+      "summary": "Several U.S. cities are adopting emergency \"incident command\" protocols to manage the rollout of steep Medicaid cuts, NPR reported. The framework was first developed in the 1970s to coordinate responses to wildfires. City officials in Boston say health coverage for about 40,000 residents is at stake, and Portland is among the other cities using similar planning.\n\nOfficials describe the approach as a way to coordinate city agencies, hospitals and community groups as new eligibility rules, including work requirements, take effect. One official quoted said, \"This is an emergency.\" The planning treats the loss of coverage as a public-health event that requires logistics, communication and outreach on a large scale.\n\nSupporters of the cuts and work requirements argue they restore the program's focus on its intended beneficiaries, encourage employment and curb spending growth and improper payments. Critics, including many Democratic officials and health advocates, argue that the changes will strip coverage from people who are eligible, mainly through paperwork burdens, and shift costs to local governments and hospitals. The NPR report reflects the latter perspective, drawing mainly on city officials preparing for the effects.\n\nThe story matters because Medicaid covers tens of millions of Americans, and local governments are now planning for the consequences of federal changes. The exact timing and scale of coverage losses will depend on how states implement the rules.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:44 AM MT",
+      "addedAtISO": "2026-12-05T04:44:45.607606-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "South Africa's ANC Returns to Power in Major Cities as DA Is Shut Out of Johannesburg and Pretoria",
+      "summary": "South Africa's biggest cities have elected new mayors after weeks of negotiations following last month's local elections. The African National Congress returned to power in Gauteng's cities through coalition agreements, despite winning only 31 percent of the vote nationwide, its worst result since 1994.\n\nThe Democratic Alliance, the ANC's partner in the national government since 2024, won the most votes in Gauteng province but could not find coalition partners. It is now locked out of power in Johannesburg and Pretoria, raising questions about whether the two parties can continue to govern together nationally.\n\nSome DA voters told the BBC they felt the outcome was unfair. Kimeshta Chetty of Ekurhuleni said the party with the most votes \"should be able to take over.\" Governance expert Harlan Cloete countered that the largest share of votes \"does not automatically guarantee the right to govern,\" and that parties must secure enough support to form a governing majority.\n\nJohannesburg has been labeled effectively bankrupt and was flagged by the auditor-general. Voter frustration centers on failing services such as rubbish collection, water and electricity, along with corruption allegations. Some ANC voters say they hope the result will serve as an eye-opener for the party and lead to a focus on basic service delivery.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:44 AM MT",
+      "addedAtISO": "2026-12-05T04:44:45.607606-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "MI6 Chief Warns AI Dangers Are Real and Could Cause Widespread Cyber Disruption",
+      "summary": "Britain's spy chief warned that the dangers of artificial intelligence are real and could lead to widespread cyber disruption. The warning, reported by the Associated Press, came in remarks at the Doha Forum in Qatar from the head of MI6, Blaise Metreweli.\n\nThe comments add to a growing series of warnings from security officials about AI-enabled cyber threats. Recent coverage has included eight major technology firms joining the U.S. National Security Agency in urging faster encryption upgrades over AI-related threats.\n\nThe full details of the remarks were limited in the available report. Governments are weighing how to respond to AI risks while promoting the technology's economic benefits.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:44 AM MT",
+      "addedAtISO": "2026-12-05T04:44:45.607606-07:00",
+      "slot": 5
+    }
+  ]
+}
