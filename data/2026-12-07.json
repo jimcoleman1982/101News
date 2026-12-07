@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "dateFormatted": "Monday, December 7, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Eisenkot Says He Has Formed Israeli Government, Knesset Confidence Vote Due This Week",
+      "summary": "Israeli opposition leader Gadi Eisenkot announced on Sunday that he has secured enough support to form a new government, after beating a midnight deadline. He has notified President Isaac Herzog and will seek a Knesset vote of confidence that must be held within seven days. If it passes, he would replace Benjamin Netanyahu, ending roughly three decades of Netanyahu's dominance of Israeli politics. Eisenkot, a former military chief who leads the Yashar party, has called the coalition an \"emergency government.\"\n\nThe coalition is expected to be fragile. Reporting describes it as a mix of rival generals, centrists, and Arab and Haredi leaders, and analysts note it could still collapse before or after the vote. Far-right minister Itamar Ben-Gvir accused Eisenkot of forming a government with \"terror supporters.\" Defense Minister Israel Katz accused Eisenkot of rushing the announcement to prevent a new Israeli-US attack on Iran, and Eisenkot has reportedly said he would support a possible joint operation with the United States.\n\nThe handover would come while Israel is engaged in a multi-front war, including the conflict with Iran, and faces deep domestic divisions. President Trump said Friday that renewed Israeli strikes on Iran would \"make sense\" once Israel has a new government in place. Iran has said the change in government \"makes no difference.\" If the Knesset approves the coalition, a swearing-in and official transfer of power would follow.",
+      "source": "NPR",
+      "url": "https://npr.org/2026/12/07/nx-s1-6063436/morning-news-brief",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-07T05:08:15.858014-07:00",
+      "slot": 5
+    },
+    {
+      "category": "science_health",
+      "headline": "WHO Declares Nigeria Free of Ebola After 42-Day Monitoring Period",
+      "summary": "The World Health Organization confirmed on Monday that Nigeria is free of Ebola after the country completed the required 42-day observation period with no further infections. WHO chief Dr Tedros Adhanom Ghebreyesus, attending a ministerial conference in Abuja, congratulated the government and health workers for what he called a swift response. Health Minister Muhammad Ali Pate said, \"We are declaring ourselves Ebola-free from today.\"\n\nNigeria's only confirmed case was a 42-year-old Ugandan woman who arrived in Abuja on 3 October with her Swiss diplomat husband after transiting through Ethiopia. Tests confirmed the Bundibugyo strain, making Nigeria the fifth country to report cases linked to an outbreak that began in the Democratic Republic of Congo in May. She was evacuated to Switzerland on 26 October. Authorities traced 62 contacts, all of whom completed 21-day monitoring without a confirmed infection.\n\nThe declaration contrasts with the situation in eastern Congo, where the WHO has warned that violence, including a recent armed attack that killed two drivers delivering supplies, threatens to push the outbreak out of control. Tedros urged Nigeria to stay vigilant, saying early detection and strong public health systems had made the difference.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c8e39dwndrelo",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-07T05:08:15.858014-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Search for Missing Flight MH370 Resumes in Southern Indian Ocean",
+      "summary": "The search for Malaysia Airlines Flight MH370 has resumed, the Malaysian government said, with exploration firm Ocean Infinity restarting operations on Sunday in the southern Indian Ocean. The Boeing 777 vanished on 8 March 2014 while flying from Kuala Lumpur to Beijing with 239 people aboard, prompting the largest search in aviation history. Families of the victims said they remain hopeful the renewed effort will bring answers.\n\nMalaysia's transport ministry secretary-general Jana Santhiran Muniayan said the search will proceed in several stages and last about 60 days. It will stay focused on the same 15,000 square kilometer area, which the company believes is highly likely to hold the aircraft. Malaysia has given Ocean Infinity until 30 June 2027 to finish. Under a \"no find, no fee\" agreement struck in 2025, the firm will receive $70 million if it locates the wreckage.\n\nOcean Infinity's last search, which began on 28 January, ended unsuccessfully in March. An earlier multinational effort involving 60 ships and 50 aircraft ended in 2017, and a 2018 Ocean Infinity search also failed. No bodies have been found, though pieces of wing and landing gear have washed ashore from Reunion to Mozambique. Investigators say the cause will be known only once the wreckage is found.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-07T05:08:15.858014-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "New York Governor Hochul Proposes $3 Billion in Tax Increases on Large Firms and Wealthy to Fund Universal Child Care",
+      "summary": "New York Governor Kathy Hochul proposed raising taxes on large corporations and high earners to generate more than $3 billion a year to fund an expansion of universal child care. The proposal, a \"Fair Share for Universal Child Care Fund,\" would create what she describes as a permanent funding source for the program. It comes about a month after she won re-election.\n\nHochul's office frames the plan as a lasting commitment to families, arguing that expanding child care requires dedicated revenue rather than year-to-year appropriations. Supporters of higher taxes on the wealthy say the money would ease costs for working families and help parents stay in the workforce.\n\nCritics, including coverage in the New York Post, describe the move as a massive tax increase and question whether it could drive businesses and high earners out of the state. The proposal will need approval from the state legislature as part of the budget process, where details on the tax rates and the scope of the child care expansion are expected to be debated in the coming months.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ny-governor-hochul-proposes-tax-hikes-on-large-firms-and-wealthy",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-07T05:08:15.858014-07:00",
+      "slot": 5
+    }
+  ]
+}
