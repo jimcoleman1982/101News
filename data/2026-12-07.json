@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Trump Says a Shutdown Would Force Troop Withdrawals and Aid Cuts; Pentagon Guidance Differs",
+      "summary": "President Trump warned on Monday that if Congress lets government funding lapse at the Friday deadline, the United States would be forced to move troops out of Asia, Europe (including Ukraine and NATO) and Africa, and would curtail foreign aid and assistance to immigrants. He said the U.S. would 'not be in a position' to provide aid to Ukraine if Democrats force a shutdown.\n\nAxios reported that Pentagon guidance on shutdowns does not require such actions. A funding lapse typically furloughs some civilian personnel and halts non-essential services, while military operations and overseas deployments generally continue. The gap between the president's statement and the guidance has drawn scrutiny from reporters and lawmakers.\n\nThe warning comes as the funding fight is intertwined with disputes over the war with Iran and other policy questions. Axios noted that House Democrats are largely steering clear of using a shutdown threat as leverage to end the war. Other issues, including a dispute over a hemp THC ban, have also complicated negotiations ahead of the Dec. 11 deadline.\n\nSupporters of the president's approach argue that he is putting pressure on Democrats by spelling out the consequences of a lapse. Democrats and some analysts counter that the threatened withdrawals are a policy choice rather than a legal necessity of a shutdown. Lawmakers have until Friday to pass a spending measure or extend current funding.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+      "sourceCount": 11,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "2:07 PM MT",
+      "addedAtISO": "2026-12-07T14:07:57.561625-07:00",
+      "slot": 14
+    },
+    {
+      "category": "other",
+      "headline": "Update: Teen Indicted on Murder Charge in Subway Beating Death of Chinese Chef Jie Cai Liang",
+      "summary": "A prosecutor announced that a 17-year-old has been indicted on a murder charge in the fatal beating of Jie Cai 'Jacky' Liang, a 42-year-old Chinese immigrant chef, on a Brooklyn subway platform. Liang died nine days after the attack, which authorities say was carried out by two teenagers with help from a third. Three teens have been charged in the case.\n\nThe death has prompted large protests, with thousands marching across the Brooklyn Bridge and in other cities over the weekend to demand justice. Many demonstrators and commentators describe the killing as part of a pattern of violence against Asian Americans and of crime on the city's subway system. China's government has demanded that U.S. authorities severely punish those responsible.\n\nPresident Trump offered New York Mayor Zohran Mamdani immediate federal intervention to address subway crime. Mamdani said Trump agreed to his request for travel visas for Liang's family. Republican lawmakers have alleged a double standard, contrasting reaction to this case with Democratic criticism of Daniel Penny in 2023, while city officials such as Mamdani have emphasized anti-hate efforts and a local response. Critics on the right have accused the mayor of deflecting scrutiny of criminal justice policies.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301",
+      "sourceCount": 15,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "2:07 PM MT",
+      "addedAtISO": "2026-12-07T14:07:57.561625-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Vance, Oz Announce Charges Against 30 Venezuelans in $730 Million Health Insurance Fraud Scheme",
+      "summary": "Federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fictitious people in federally subsidized health insurance, at a cost to taxpayers of roughly $730 million, according to a Trump administration official. Vice President JD Vance and Dr. Mehmet Oz, administrator of the Centers for Medicare & Medicaid Services, announced the case at a Monday press conference, saying the administration has uncovered $2 billion in healthcare fraud.\n\nProsecutors allege the defendants fraudulently registered as insurance brokers, with some men reportedly using wigs, makeup and dresses to impersonate others and take Missouri's broker licensing exam. They then used state reciprocity agreements to obtain licenses in other states and enroll fake identities in plans. Insurers paid at least $9 million in commissions, and officials said the scheme could have cost $1.69 billion had it continued. Oz said over 700,000 fraudulent Medicare accounts have been dissolved.\n\nVance said he was shocked at how lax government oversight of brokerage programs had been. The administration has framed the case as part of a broader crackdown on Affordable Care Act fraud, including an estimated $10 billion in improper enrollments. Democrats have disputed the administration's fraud figures and have accused it of using them to justify coverage cuts, a point of contention in the ongoing health policy debate.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "2:07 PM MT",
+      "addedAtISO": "2026-12-07T14:07:57.561625-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
       "headline": "Update: White House Used $300 Million in Settlement Funds for Trump's Washington Projects, Reports Say",
       "summary": "The Trump administration has used more than $300 million in legal settlement payments to help pay for President Donald Trump's large-scale \"beautification\" projects in Washington, according to U.S. media reports. The Washington Post reported that a major source was TikTok, which agreed in August to a $400 million settlement of a lawsuit alleging it violated children's privacy. Citing anonymous sources, the Post said the decision followed the president's direction to officials to find additional funding for the projects.\n\nSuch payments usually go to the U.S. Treasury, where Congress controls spending, or to people who were harmed. The projects include a large White House ballroom and a planned 250-foot \"Triumphal Arch\" near Arlington National Cemetery, and they have proceeded outside the congressional appropriations process, partly with private donations from major companies. The Interior Department reportedly received the TikTok money in an account managed by the Treasury Department. Neither agency has confirmed the funds came from the TikTok settlement.\n\nA White House official told the BBC the arrangement was \"thoroughly vetted and found to be legal\" by the Justice Department. An Interior spokesperson said the funds, \"at no cost to taxpayers,\" will support efforts to make Washington \"safer and more beautiful than ever before.\" A Justice Department spokesperson told the Post that \"this is not the first settlement that has resulted in a public gift to DC beautification.\"\n\nDemocrats and legal ethics experts have pushed back. Sen. Patty Murray of Washington, the top Democrat on the Senate Appropriations Committee, said Trump appears to be \"stealing\" funds that belong under congressional oversight, adding, \"not a dollar leaves the Treasury unless Congress says so.\" Legal ethics experts have called the move unusual and largely without precedent. The BBC has sought comment from the Justice Department and TikTok.",
       "source": "BBC News",
