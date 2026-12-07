@@ -3,6 +3,48 @@
   "dateFormatted": "Sunday, December 6, 2026",
   "stories": [
     {
+      "category": "world",
+      "headline": "Update: US Military Says F-16 Was Brought Down by 'Incorrect Targeting' by Another US Aircraft",
+      "summary": "U.S. Central Command said Sunday that an Air Force F-16 that went down near the Strait of Hormuz on Friday was the result of incorrect targeting by another American aircraft. The preliminary assessment describes a friendly-fire incident rather than an Iranian shoot-down, as first suspected. The pilot ejected on Dec. 4 and was rescued by a drone boat.\n\nCENTCOM said the incident followed multiple aerial drone and missile threats launched by Iran's Revolutionary Guard toward commercial shipping and American forces in and near the strait. The preliminary finding supports an Iranian claim that a U.S. aircraft had targeted the jet. President Trump said the pilot is in great shape and that nobody knows exactly what happened to the plane.\n\nSeparately, Pentagon spokesman Sean Parnell announced that the Department of War will retire the term friendly fire, saying there is nothing friendly about it and that the fog of conflict can be chaotic. CENTCOM also said U.S. forces disabled the Iran-linked tanker M/T Fogas in the Gulf of Oman after its crew ignored repeated warnings while trying to break the U.S. blockade of Iran.\n\nThe confirmation comes as the Iran war continues across multiple fronts, including a Houthi strike on a Riyadh skyscraper the same day. The investigation is ongoing, and the assessment remains preliminary.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+      "sourceCount": 12,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-06T21:07:54.393781-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Trump Administration Plans to Use $300 Million TikTok Settlement to Fund Triumphal Arch, Washington Post Reports",
+      "summary": "The Trump administration plans to use money from the $300 million settlement TikTok reached with the Justice Department to pay for President Trump's triumphal arch and other construction projects in Washington, according to a Washington Post report published Sunday. The government has been channeling money paid by defendants in federal lawsuit settlements into the president's projects in the capital.\n\nThe report adds a funding detail to a project already facing legal challenges. A second federal judge recently blocked construction of the arch. Critics argue that directing settlement proceeds to a presidential priority raises questions about how such funds are normally used and about congressional oversight of spending.\n\nSupporters of the president have defended his beautification and construction agenda in the capital as a legitimate use of executive authority and as a way to fund monuments without new taxpayer appropriations. The administration has not detailed the plan in the coverage available, and further reaction from Congress and the courts is expected.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-06T21:07:54.393781-07:00",
+      "slot": 21
+    },
+    {
+      "category": "business",
+      "headline": "Near-24-Hour Trading Begins on Five US Stock Exchanges",
+      "summary": "Nearly round-the-clock trading began Sunday night on five U.S. stock exchanges, including the Nasdaq. Investors can now buy and sell shares in some of the world's biggest companies 23 hours a day, five days a week. The new hours began at 21:00 ET Sunday and run until Friday at 20:00 ET, with a one-hour maintenance break each evening.\n\nThe Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X are adopting the extended sessions. The change is meant to make it easier for investors in Asian hubs such as Tokyo, Shanghai, Seoul and Hong Kong to trade U.S. shares during their own working day. The core session from 09:30 to 16:00 ET and the opening ceremonies remain unchanged.\n\nNYSE president Lynn Martin said the longer hours would meet international demand, increase liquidity and minimize volatility overall. Critics disagree: Dan Ives of Yorkville Ives and Co said it will add volatility and low liquidity at off hours. Platforms such as Robinhood and Charles Schwab already allow some trading around the clock on weekdays, so retail effects may be limited.\n\nThe launch comes amid big swings in AI-related stocks, with Nvidia shares down as much as 2.7% in choppy morning trade in Asia as investors weigh the scandal surrounding CEO Jensen Huang.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-06T21:07:54.393781-07:00",
+      "slot": 21
+    },
+    {
       "category": "other",
       "headline": "Tornado injures at least 25 in Arkansas as storm system pushes across the South",
       "summary": "A radar-confirmed tornado tore through Siloam Springs, Arkansas, near the Oklahoma state line, at about 12:26 a.m. Sunday, destroying multiple buildings, downing power lines and injuring more than two dozen people. Police Lt. DeAndra Bartley said between 25 and 30 people were taken for treatment, with an unknown number treated at the scene. No deaths have been reported.\n\nCity officials said more than 200 buildings and residences were damaged, many of them destroyed. Resident Denise Flores-Wendt described the sound as an \"ominous\" wind tunnel and said a duplex at the end of her street was \"completely gone,\" with several homes losing their roofs. Mayor Judy Nation said the town was \"very, very blessed\" to have suffered no loss of life despite the devastation.\n\nGov. Sarah Huckabee Sanders declared a state of emergency to speed aid to the affected areas and said the state would direct all necessary resources to help the city recover. A reunification center was set up at a local church, and about 34,000 homes and businesses in Arkansas were reported without power.\n\nThe tornado was part of a wider outbreak from a large storm system moving across the Plains and the South. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi, and tornado watches covered parts of Alabama, Louisiana, Mississippi and Tennessee by midday. National Weather Service survey crews were headed to Siloam Springs to determine the tornado's strength and damage path, while the system threatens heavy rain, large hail and damaging winds.",
