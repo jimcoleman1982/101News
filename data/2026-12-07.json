@@ -3,6 +3,48 @@
   "dateFormatted": "Monday, December 7, 2026",
   "stories": [
     {
+      "category": "science_health",
+      "headline": "NASA Unveils First Images From Nancy Grace Roman Space Telescope",
+      "summary": "NASA on Monday released the first images from the Nancy Grace Roman Space Telescope, which launched in August. The images include a new view of the Carina Nebula's Cosmic Cliffs, a dense field of hundreds of millions of stars at the heart of the Milky Way, and a section of the cosmic web around the galaxy cluster Abell 3128, about 800 million light-years away.\n\nThe Carina Nebula image was presented as a zoom-out panorama at a resolution of more than 1 billion pixels. The Cosmic Cliffs region was first captured by the James Webb Space Telescope five years ago. NASA Administrator Jared Isaacman said the image is relatively modest by Roman's standards. He told reporters, \"The images we are sharing today are less a measure of Roman's limits than an introduction to the scale of work ahead.\"\n\nScientists also pointed Roman at the Large Magellanic Cloud, a dwarf galaxy more than 160,000 light-years away, to calibrate its instruments. Capturing that image took about a day, according to Nicky Fox of NASA's Science Mission Directorate. Mark Clampin, NASA's deputy associate administrator for science, said everyone on the project was \"blown away\" by the telescope's performance.\n\nThe mission is named for NASA's first chief astronomer. It is designed to study dark matter, dark energy, the expansion of the universe and the evolution of galaxies, and to conduct one of the most comprehensive surveys yet of exoplanets in the Milky Way.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/science/watch-live-nasa-unveils-nancy-grace-roman-space-telescopes-first-images-of-the-cosmos",
+      "sourceCount": 5,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:28 PM MT",
+      "addedAtISO": "2026-12-07T17:28:40.475950-07:00",
+      "slot": 18
+    },
+    {
+      "category": "other",
+      "headline": "Two Cleveland Guardians Pitchers Convicted in Gambling Conspiracy",
+      "summary": "Cleveland Guardians closer Emmanuel Clase was convicted Monday in federal court in Brooklyn of conspiring with sports gamblers to help them win bets by deliberately throwing pitches outside the strike zone. He was found guilty on all four conspiracy charges. Teammate Luis Ortiz was convicted of money laundering conspiracy but acquitted of three other conspiracy charges.\n\nThe verdict ended a one-month trial that showed the influence gamblers can have over athletes as Major League Baseball embraces sports betting sites. The case centered on 20 pitches thrown from 2023 to 2025, 18 by Clase and two by Ortiz in 2025. Small-time gamblers testified that they bet on inside information about those pitches. They said Clase shared tips with members of his inner circle, including Robinson Vasquez, a third defendant who was convicted of wire fraud conspiracy. The wagers were a form of prop betting on individual player performance.\n\nOrtiz's attorney, Paul Flannery, said the jury rejected the government's allegation that Ortiz ever threw a rigged pitch. He said the team would challenge the conviction before the trial judge and then on appeal. U.S. Attorney Joseph Nocella Jr. said the verdict proves the pitchers \"betrayed our great national pastime.\"\n\nBoth men face possible prison sentences that are unlikely to exceed several years, despite maximum penalties that would stretch for decades.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "5:28 PM MT",
+      "addedAtISO": "2026-12-07T17:28:40.475950-07:00",
+      "slot": 18
+    },
+    {
+      "category": "technology",
+      "headline": "Update: Altman Says US Government Wants Closer Oversight of AI Cryptography Work",
+      "summary": "OpenAI chief executive Sam Altman said the US government wants to oversee AI companies' work on cryptography, which would require \"a new level of closeness\" between government and industry. On a podcast released Sunday, he said it was a decision \"the government correctly has decided they get to make.\" He added that he expects the government to \"set the plan and the rules of engagement.\"\n\nThe comments follow a joint statement Saturday by OpenAI and Anthropic that their unreleased models identified weaknesses in systems that protect sensitive data. The National Security Agency and technology companies urged organizations to update security systems as soon as possible, though the NSA said there was no \"immediate and widespread threat.\" Reuters reported Sunday that the NSA is weighing sweeping restrictions on AI-powered cryptography research, possibly including government-issued security clearances for sensitive work by AI industry staff.\n\nAltman said he expects many models worldwide to become very good at math and to find serious flaws in current cryptographic systems. He said he knows of no impending immediate crisis but called the transition \"a hard move.\" Experts have long warned that quantum computers could eventually break current encryption, and the NSA has urged migration to post-quantum cryptography. The new findings have heightened fears that AI could find mathematical shortcuts well before practical quantum machines exist.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:28 PM MT",
+      "addedAtISO": "2026-12-07T17:28:40.475950-07:00",
+      "slot": 18
+    },
+    {
       "category": "politics",
       "headline": "Trump Says a Shutdown Would Force Troop Withdrawals and Aid Cuts; Pentagon Guidance Differs",
       "summary": "President Trump warned on Monday that if Congress lets government funding lapse at the Friday deadline, the United States would be forced to move troops out of Asia, Europe (including Ukraine and NATO) and Africa, and would curtail foreign aid and assistance to immigrants. He said the U.S. would 'not be in a position' to provide aid to Ukraine if Democrats force a shutdown.\n\nAxios reported that Pentagon guidance on shutdowns does not require such actions. A funding lapse typically furloughs some civilian personnel and halts non-essential services, while military operations and overseas deployments generally continue. The gap between the president's statement and the guidance has drawn scrutiny from reporters and lawmakers.\n\nThe warning comes as the funding fight is intertwined with disputes over the war with Iran and other policy questions. Axios noted that House Democrats are largely steering clear of using a shutdown threat as leverage to end the war. Other issues, including a dispute over a hemp THC ban, have also complicated negotiations ahead of the Dec. 11 deadline.\n\nSupporters of the president's approach argue that he is putting pressure on Democrats by spelling out the consequences of a lapse. Democrats and some analysts counter that the threatened withdrawals are a policy choice rather than a legal necessity of a shutdown. Lawmakers have until Friday to pass a spending measure or extend current funding.",
