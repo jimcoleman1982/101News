@@ -3,6 +3,48 @@
   "dateFormatted": "Monday, December 7, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Update: House Committees Release Transcript of Nvidia General Counsel's Closed-Door Testimony",
+      "summary": "House lawmakers on Monday released a 183-page transcript of a closed-door briefing with Nvidia general counsel Tim Teter. Teter spoke Wednesday with the chairs and ranking members of the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party. Lawmakers said the session left them with \"more questions\" even as they acknowledged the lawyer's \"candor.\"\n\nThe testimony covered how Nvidia vetted the computing firm Megaspeed, a customer that has drawn scrutiny over possible diversion of advanced chips to China. The release adds to a widening congressional probe of the company that has already included a lengthy House interview with CEO Jensen Huang and questions about the company's delayed financial filing.\n\nThe matter has divided lawmakers in both parties. Some Republicans have broken ranks with President Trump, who has stood by Huang, while Democrats have pressed for tougher consequences, including threats to withhold Commerce Department funding. Attorney General Todd Blanche has said the Justice Department has no evidence Nvidia broke export laws. Supporters of the company argue it has complied with the rules, while critics say its vetting of resellers was too weak.\n\nThe transcript is likely to shape the next stage of the committees' inquiry, including whether additional witnesses or documents are requested. Eight outlets across the political spectrum covered the release.",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
+      "sourceCount": 8,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:26 PM MT",
+      "addedAtISO": "2026-12-07T20:26:01.755777-07:00",
+      "slot": 21
+    },
+    {
+      "category": "world",
+      "headline": "Update: Iranian Officials Mock US F-16 Loss as Pentagon Adopts 'Incorrect Targeting' Term",
+      "summary": "The US military says an F-16 that went down near the Strait of Hormuz on Friday appears to have been targeted by another American aircraft. Central Command said the pilot ejected \"due to incorrect targeting by another US aircraft.\" A drone boat rescued the pilot, who remains in good condition, and a full investigation is ongoing.\n\nPentagon spokesman Sean Parnell said the department will now use the term \"incorrect targeting\" instead of \"friendly fire,\" a decision made after consultation with President Trump. He wrote that there is \"nothing 'friendly' about so-called friendly fire.\" Central Command noted the incident came amid multiple Iranian drone and missile threats toward commercial shipping and American forces.\n\nIran's foreign ministry spokesman Esmail Baghaei mocked the episode on Monday, saying Tehran would not claim credit for \"this display of skill\" and hoping it would be repeated. Central Command also said it disabled an Angola-flagged commercial tanker in the Gulf of Oman that had disregarded US directions while trying to violate the naval blockade, with no reported injuries.\n\nThe war began February 28 with a joint US-Israeli attack on Iran. A preliminary deal in June to reopen the strait collapsed within weeks after Iranian attacks on shipping resumed and the US reinstated its blockade of Iranian ports.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "8:26 PM MT",
+      "addedAtISO": "2026-12-07T20:26:01.755777-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
+      "headline": "Vance Warns Frontier AI Firms Could Supercharge Political Censorship",
+      "summary": "Vice President JD Vance warned Monday that closed-door frontier AI models risk accelerating the political censorship seen on social media platforms in 2021 and 2022. Speaking to reporters at a healthcare fraud news conference, he said he was \"really worried that in the age of superintelligence\" some AI companies \"will take corporate censorship to an unfathomable degree.\"\n\nVance urged congressional Republicans to focus on ensuring large technology companies do not censor people based on political speech. He said policymakers must balance keeping the technology from \"the wrong hands\" with preventing censorship of Americans, adding that they have to \"walk and chew gum at the same time.\" He also warned that Democrats could weaponize AI oversight the way he says government pressure on social media was used during the pandemic, and that Republicans \"may never win another national election again\" if that happens.\n\nThe remarks come as the administration weighs closer oversight of AI cryptography work after Anthropic and OpenAI said their models found cryptographic weaknesses. Fox News also reported that Anthropic's CEO now concedes China is unlikely to abide by a global AI pause. Democrats and many AI-safety advocates have generally pressed for stronger guardrails on AI developers, while Vance and other Republicans emphasize free speech and competition with China.",
+      "source": "Fox News",
+      "url": "https://foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:26 PM MT",
+      "addedAtISO": "2026-12-07T20:26:01.755777-07:00",
+      "slot": 21
+    },
+    {
       "category": "science_health",
       "headline": "NASA Unveils First Images From Nancy Grace Roman Space Telescope",
       "summary": "NASA on Monday released the first images from the Nancy Grace Roman Space Telescope, which launched in August. The images include a new view of the Carina Nebula's Cosmic Cliffs, a dense field of hundreds of millions of stars at the heart of the Milky Way, and a section of the cosmic web around the galaxy cluster Abell 3128, about 800 million light-years away.\n\nThe Carina Nebula image was presented as a zoom-out panorama at a resolution of more than 1 billion pixels. The Cosmic Cliffs region was first captured by the James Webb Space Telescope five years ago. NASA Administrator Jared Isaacman said the image is relatively modest by Roman's standards. He told reporters, \"The images we are sharing today are less a measure of Roman's limits than an introduction to the scale of work ahead.\"\n\nScientists also pointed Roman at the Large Magellanic Cloud, a dwarf galaxy more than 160,000 light-years away, to calibrate its instruments. Capturing that image took about a day, according to Nicky Fox of NASA's Science Mission Directorate. Mark Clampin, NASA's deputy associate administrator for science, said everyone on the project was \"blown away\" by the telescope's performance.\n\nThe mission is named for NASA's first chief astronomer. It is designed to study dark matter, dark energy, the expansion of the universe and the evolution of galaxies, and to conduct one of the most comprehensive surveys yet of exoplanets in the Milky Way.",
