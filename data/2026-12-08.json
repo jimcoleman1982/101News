@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "dateFormatted": "Tuesday, December 8, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: Pentagon Drafts Directive to Pull Troops From Europe and Halt Ukraine Support if Government Shuts Down",
+      "summary": "Defense Secretary Pete Hegseth has drafted a directive that would suspend American support for Ukraine and begin redeploying U.S. troops from European countries if the federal government shuts down. The memo, first reported by the Wall Street Journal and seen by Reuters, directs a suspension of \"all activities in support of Ukraine\" by U.S. European Command and all Defense Department components. It cites \"insufficient funding\" and the need to meet the highest U.S. defense priorities.\n\nThe draft also orders European Command, which covers about 50 countries and territories, to \"begin redeployment\" of some forces. It does not say how many troops or which countries would be affected. The U.S. is believed to have roughly 80,000 to 100,000 military personnel in Europe. The memo follows a Truth Social post by President Trump on Monday saying that if Democrats force a shutdown, the U.S. would move troops from Asia, Europe (including Ukraine and NATO), Africa and elsewhere, and would give no further foreign aid, including to Ukraine.\n\nFunding runs out at midnight Friday. Democrats want to restrict future funding for the Iran war, while Republicans, who control both chambers, have not agreed among themselves on the contents and size of a spending package. The administration describes the move as pressure on both parties to reach a deal, and Trump has blamed Democrats for any shutdown. Essential services such as active-duty military and air traffic control would continue, but other federal employees would go unpaid.\n\nThe president has authority to direct troop withdrawals, though it is unclear whether a redeployment would violate agreements with other countries or affect NATO commitments. The administration has been working to reduce troop numbers in Europe under a \"NATO 3.0\" vision that asks European allies to take on more responsibility. The BBC has sought comment from the Pentagon.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 6,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:52 AM MT",
+      "addedAtISO": "2026-12-08T03:52:01.820728-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Schumer Outlines Democratic Agenda for New Senate Majority a Day After Announcing Retirement",
+      "summary": "Incoming Senate Majority Leader Chuck Schumer said Monday that Democrats will open their new majority with bills to lower costs and combat corruption. The first package includes a ban on stock trading by government officials, restoration of Affordable Care Act tax credits, and repeal of President Trump's tariff hikes. It would also seek to raise the minimum wage and, in Schumer's words, \"maybe we can get Dreamers done.\"\n\nIn an interview with the Associated Press and a Senate floor speech, Schumer said the party also wants to \"stop funding that damn war\" in Iran and lower gas prices. He described the agenda as \"economic populism, but with a middle American flavor,\" organized in three \"buckets\": affordability, more competent government, and a longer-term vision. A second group of medium-term bills, including guardrails on artificial intelligence, would need more committee work. Democrats will try to pass every bill \"with or without the Republicans,\" he said.\n\nThe agenda comes a day after Schumer announced he will retire when his term ends in two years. He was reelected Democratic leader last week after fending off a challenge from Maryland Sen. Chris Van Hollen, who argued the caucus needs change. Democrats will hold 56 seats with nine incoming freshmen, and have clinched a House majority of at least 258 seats, the largest since 1992.\n\nTrump has floated working across the aisle once Democrats control both chambers, while Republicans are expected to oppose repeal of the tariffs and the Iran funding limits. Exit polling showed voters backed Democrats but remained frustrated with both parties, with roughly 2 in 10 saying neither was better equipped on the economy, foreign policy, health care, taxes and immigration. Schumer acknowledged Democrats still have \"work to do\" to win voters' trust.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:52 AM MT",
+      "addedAtISO": "2026-12-08T03:52:01.820728-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Britain to Supply Ukraine With 'Significant Package' of Long-Range Cruise Missiles",
+      "summary": "Britain said it will supply Kyiv with a \"significant package\" of long-range cruise missiles beginning next month, according to the Associated Press. The announcement came as Ukrainian officials visited London for talks on defense support.\n\nThe pledge comes as the Pentagon has drafted contingency plans to halt U.S. support for Ukraine in the event of a government shutdown, and as President Trump has said he would cut off foreign aid including to Ukraine if funding lapses. European governments have been under pressure to carry more of the burden of supporting Kyiv.\n\nFurther details on the number and type of missiles, and any conditions on their use, were not available in the excerpt provided. The first deliveries are scheduled for January.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:52 AM MT",
+      "addedAtISO": "2026-12-08T03:52:01.820728-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Israel Says Hamas Military Wing Chief Nafez Sabih Killed as Eisenkot Prepares for Confidence Vote",
+      "summary": "The Israel Defense Forces said Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed,\" according to BBC Middle East coverage. The announcement is a significant development in Israel's campaign against Hamas, though further details on the operation were not provided in the available text.\n\nSeparately, Gadi Eisenkot told President Isaac Herzog he is ready to form a government after weeks of negotiating with former coalition partners of Benjamin Netanyahu. The divided Knesset must approve the new government in a confidence vote within the next seven days, which the BBC describes as precarious, with several hurdles remaining.\n\nThe region remains tense on other fronts. Houthi attacks on Saudi targets continue as part of the wider Iran war, and the BBC reports political tensions escalating in Lebanon after days of protests by Hezbollah supporters. Syrian officials told Reuters that people were killed in a Houthi strike, while the Houthis say they attacked two Saudi bases.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/world/middle_east",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:52 AM MT",
+      "addedAtISO": "2026-12-08T03:52:01.820728-07:00",
+      "slot": 5
+    }
+  ]
+}
