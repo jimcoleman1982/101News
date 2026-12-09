@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "dateFormatted": "Wednesday, December 9, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: Senate releases text of stopgap funding bill with health care provisions as Friday shutdown deadline nears",
+      "summary": "Senate leaders on Tuesday night released legislative text for a short-term continuing resolution to keep the federal government funded, adding to the House Republican measure unveiled earlier that would fund the government through March 19. The Senate version also contains some health care provisions, making it broader than the narrower House approach.\n\nLawmakers are racing to assemble a bipartisan agreement on funding extensions and additional measures before the Friday deadline, when current money runs out and a shutdown would begin over the weekend. Senators had discussed attaching other major legislation to the package, which could complicate its passage and require reconciliation with the House version.\n\nThe differences between the two chambers' approaches leave open how quickly a final bill can reach the president's desk. Earlier coverage has noted that the administration and the Pentagon have discussed the consequences of a shutdown, including possible effects on troop deployments and foreign aid. Lawmakers from both parties face pressure to avert a lapse in funding, while disagreements persist over what additional provisions should be included.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:08 AM MT",
+      "addedAtISO": "2026-12-09T04:08:24.884432-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "White House Communications Director Steven Cheung to leave at start of new year",
+      "summary": "White House Communications Director Steven Cheung announced Tuesday on X that he will step down at the start of the new year to return to the private sector and focus on outside projects. The departure ends two years inside the current White House and about a decade working alongside President Donald Trump across campaign and administration roles.\n\nIn his post, Cheung called it an honor and a privilege to serve, describing the president's term so far as historic and transformational, and said he expects many more successes in the next two years. He closed with: \"It's never 'goodbye.' It's 'see you down the road.'\"\n\nTrump praised Cheung on Truth Social, saying he \"has contributed so much Talent and Good to the Trump Administration\" and will leave public service at the end of the month. Vice President JD Vance said there is \"no better communications person in this business,\" and incoming Chief of Staff Stephen Miller called him \"an extraordinary asset to President, the White House and the nation.\" The exit comes as the administration enters the second half of its term amid other staffing changes, including reports that Mike Waltz has been tapped for the press secretary role.",
+      "source": "Fox News Politics",
+      "url": "https://www.foxnews.com/politics/steven-cheung-leave-white-house-private-sector-start-new-year",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:08 AM MT",
+      "addedAtISO": "2026-12-09T04:08:24.884432-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Iran declares nationwide public shutdown over flu outbreak and gas shortages",
+      "summary": "Tens of millions of people across Iran are observing an impromptu shutdown declared by the government, citing fuel shortages worsened by war with the United States and Israel and a surge in flu cases. Government spokeswoman Fatemeh Mohajerani said the closures were needed to conserve fuel and curb the spread of infection.\n\nThe one-day shutdown on Wednesday covers all government offices and public institutions, and schools and universities have been told to move to online classes. Military, police, essential services and designated banks remain operating. Flu cases surged in November and December, prompting earlier school closures, and President Masoud Pezeshkian warned this week that winter would be worse because of attacks on Iran's gas infrastructure.\n\nThe war began on 28 February with a joint US-Israeli attack on Iran. A preliminary agreement in June collapsed within weeks after Iranian attacks on shipping resumed and the US reinstated a naval blockade of Iranian ports, which has also restricted access to vaccines and medicines. Treasury Secretary Scott Bessent said the US campaign, called Operation Economic Outcast, passed 100 days on Tuesday and is accelerating Iran's economic collapse to force concessions. Mohajerani blamed Tehran's enemies and described a \"hybrid war,\" while Pezeshkian said efforts to destabilise the country had failed.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:08 AM MT",
+      "addedAtISO": "2026-12-09T04:08:24.884432-07:00",
+      "slot": 5
+    },
+    {
+      "category": "science_health",
+      "headline": "Two die of Nipah virus in southern India, two more deaths likely linked",
+      "summary": "At least two people have died after contracting the Nipah virus in southern India, and authorities said on Tuesday that two more deaths are likely linked to the outbreak, according to Reuters. The reported toll of at least four dead has raised concern about a suspected cluster of the deadly virus.\n\nNipah is a zoonotic virus that can spread from animals, particularly fruit bats, to humans and between people, and it carries a high fatality rate. Southern India has seen previous outbreaks, which have typically prompted contact tracing, isolation of patients and containment zones.\n\nAuthorities are expected to continue testing to confirm whether the two additional deaths were caused by Nipah and to trace people who had contact with the victims. Further details on the location and response were not available in the initial report.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/least-4-dead-southern-india-suspected-nipah-outbreak-2026-12-08/",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:08 AM MT",
+      "addedAtISO": "2026-12-09T04:08:24.884432-07:00",
+      "slot": 5
+    }
+  ]
+}
