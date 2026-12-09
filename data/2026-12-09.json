@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Supreme Court Hears Challenge to Trump Policy of Deporting Migrants to Third Countries",
+      "summary": "The Supreme Court on Wednesday heard oral arguments on the legality of the Trump administration's policy of deporting migrants to countries where they have no ties, one of the biggest legal tests of the president's immigration crackdown. Arguments began at 10 a.m. ET. The justices must decide whether due process requires that deportees be given a greater opportunity to argue that they could face persecution or torture in the third country before removal.\n\nAdvocates say more than 29,000 immigrants have been sent to at least 31 countries other than their own since January 2025. Senate Democrats revealed Tuesday that the administration told Congress it does not track people deported to third countries, even as some migrants report beatings and months of confinement. Immigration advocates warn the policy exposes people to torture and abuse.\n\nThe administration defends the practice as central to its mass deportation campaign and argues that judges should not have a role in deciding where migrants are sent. Supporters say the tactic is necessary to remove people whose home countries refuse to take them back and that existing procedures are adequate. Critics on the left call it a dangerous departure from due process protections. A ruling is expected by the end of the court's term.",
+      "source": "NPR",
+      "url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
+      "sourceCount": 10,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-09T08:08:00.900603-07:00",
+      "slot": 8
+    },
+    {
+      "category": "politics",
+      "headline": "Justice Department Drops Grand Jury Subpoenas to Former FBI Staff in Mar-a-Lago Probe",
+      "summary": "The Justice Department on Tuesday rescinded grand jury subpoenas for former FBI agents and analysts who worked on the 2022 search of President Trump's Mar-a-Lago estate. In a filing to U.S. District Judge Aileen Cannon, Acting Deputy Attorney General Trent McCotter and U.S. Attorney Yara Klukas said the government has no current plans or scheduled dates for those testimonies. The step signals a refocusing of the broader investigation.\n\nThe subpoenas were issued in September as part of a probe into whether federal officials engaged in a 'grand conspiracy' against Trump, reaching back to the 2016 campaign and including special counsel Jack Smith's classified documents and 2020 election cases. The former FBI staffers had asked Cannon whether testifying would violate her standing order barring disclosure of details of the defunct case. Their attorneys dropped that request as moot but reserved the right to return to court if new demands are issued.\n\nThe inquiry has seen heavy turnover: lead investigator Joe diGenova left in September after clashes with department leadership, attorney Kurt Olsen departed, and the Southern District of Florida U.S. Attorney resigned last month. Prosecutor Bill Essayli was brought in to help oversee it. A DOJ spokeswoman said it remains an active criminal investigation, and a DOJ source said the subpoenas were not necessary in the first place. No charges have been filed. Trump allies describe the search as a weaponization of government, while critics have questioned the probe's legal basis.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/doj-rescinds-grand-jury-subpoenas-fbi-employees-related-mar-a-lago-search",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-09T08:08:00.900603-07:00",
+      "slot": 8
+    },
+    {
+      "category": "technology",
+      "headline": "Flights Cancelled Across Japan After Outage at Travel Software Firm Amadeus",
+      "summary": "More than 110 flights were cancelled in Japan on Wednesday after computer glitches in airline boarding and baggage systems disrupted dozens of airports. Five airlines were affected, including Japan Airlines and All Nippon Airways. More than 50 airports and about 14,000 travelers were hit, including Tokyo's Haneda, the country's busiest hub, as the year-end holiday season begins.\n\nSpanish travel technology company Amadeus said the outage was not caused by a cyber incident or security breach. It said monitoring processes found an issue with an infrastructure configuration change that affected some customers, and later said systems had fully recovered and apologized. Japan Airlines cancelled 84 flights and ANA cancelled two; Solaseed, Air Do and StarFlyer also reported malfunctions.\n\nBoth major airlines said the glitches were resolved but warned that delays and cancellations could continue for days. Haneda departure halls saw long queues of stranded passengers trying to secure refunds or rebooking, with travelers worried about missed work and finding accommodation. Amadeus serves more than 400 airlines worldwide, and the incident highlights how dependent global aviation is on a small number of software providers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-09T08:08:00.900603-07:00",
+      "slot": 8
+    },
+    {
+      "category": "politics",
       "headline": "Update: Senate releases text of stopgap funding bill with health care provisions as Friday shutdown deadline nears",
       "summary": "Senate leaders on Tuesday night released legislative text for a short-term continuing resolution to keep the federal government funded, adding to the House Republican measure unveiled earlier that would fund the government through March 19. The Senate version also contains some health care provisions, making it broader than the narrower House approach.\n\nLawmakers are racing to assemble a bipartisan agreement on funding extensions and additional measures before the Friday deadline, when current money runs out and a shutdown would begin over the weekend. Senators had discussed attaching other major legislation to the package, which could complicate its passage and require reconciliation with the House version.\n\nThe differences between the two chambers' approaches leave open how quickly a final bill can reach the president's desk. Earlier coverage has noted that the administration and the Pentagon have discussed the consequences of a shutdown, including possible effects on troop deployments and foreign aid. Lawmakers from both parties face pressure to avert a lapse in funding, while disagreements persist over what additional provisions should be included.",
       "source": "The Hill",
