@@ -3,6 +3,48 @@
   "dateFormatted": "Wednesday, December 9, 2026",
   "stories": [
     {
+      "category": "business",
+      "headline": "Federal Reserve Raises Rates a Quarter Point, Signals More Hikes in 2027",
+      "summary": "The Federal Reserve voted unanimously on Wednesday to raise its benchmark interest rate by a quarter percentage point, to a range of 4% to 4.25%. It is the second increase this year and was widely expected. The decision came at the central bank's final policy meeting of 2026 and in the face of public pressure from the White House to cut borrowing costs.\n\nAccompanying projections showed nearly all of the Fed's top officials think at least two more rate hikes will be needed in 2027. Officials said the economy is growing but inflation remains too high, following nearly six years of rapid price increases. Fed Chair Kevin Warsh said the bank is alert to the risk of artificial intelligence attacks on the financial system. He also said AI advances are having a significant effect on the U.S. and foreign economies, and he suggested changes to the Fed's communications strategy may lie ahead.\n\nPresident Trump had called for a large cut. He has argued that high rates are unfair, stifle growth and make it harder for the government to pay down its debt. After the vote he wrote on Truth Social that the Fed was \"doing everything possible to kill the potentially Greatest Economy in the History of America.\" Few economists endorsed his argument that high rates threaten a fiscal disaster. Many said inflation must be brought under control first. Higher rates will soon raise costs on certain consumer debt, and the housing market has already been weighed down by elevated mortgage rates.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6270442-haley-stevens-dodges-admin-rumors/",
+      "sourceCount": 30,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "6:08 PM MT",
+      "addedAtISO": "2026-12-09T18:08:39.279524-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "Update: Houthi Strike Hits Kingdom Tower in Riyadh, Injuring 13",
+      "summary": "Yemen's Iran-backed Houthi rebels struck Kingdom Tower, one of Saudi Arabia's most prominent skyscrapers, in the early hours of Wednesday. At least 13 people were injured, according to Saudi authorities. The tower, known for its inverted arch shaped like a bottle opener, sits in the capital, Riyadh.\n\nIt was the second strike on a skyscraper in the Saudi capital in a week. The Houthis had warned they were preparing to hit the building. The attack comes as the group expands its control in neighboring Yemen and as the kingdom struggles to fend off an escalating wave of strikes.\n\nThe attack unfolded against the wider US-Israeli war on Iran and the regional crisis. Bahrain said it was also attacked by Iran after a U.S. air strike on the Iranian island of Qeshm on Tuesday. Secretary of State Marco Rubio has said economic pressure on Iran, including restrictions on its energy exports, will continue for the foreseeable future. Iranian officials have dismissed new U.S. sanctions as fantasies.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6270442-haley-stevens-dodges-admin-rumors/",
+      "sourceCount": 30,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "6:08 PM MT",
+      "addedAtISO": "2026-12-09T18:08:39.279524-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Education Department Strips American Bar Association of Law School Accreditor Status",
+      "summary": "The U.S. Department of Education on Wednesday ended the American Bar Association's 74-year run as the federally recognized accreditor of U.S. law schools, effective immediately. The department said the ABA's accreditation division was not sufficiently independent of affiliated groups, as statute requires of accrediting agencies. Under Secretary Nicholas Kent communicated the finding in a letter to the ABA.\n\nThe ABA has accredited nearly 200 law schools nationwide. Schools can still receive accreditation from the ABA, but they may need alternative accreditors to qualify for federal student aid. The change could affect how future lawyers qualify for bar admission in states that rely on ABA accreditation.\n\nThe administration frames the action as enforcing legal requirements on accreditor independence. Critics, including many in the legal community, describe it as a blow to the nation's largest legal organization and another step in the Trump administration's efforts to reshape higher education. The ABA is expected to weigh its options, and it is not yet clear which bodies could take over accreditation.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6270442-haley-stevens-dodges-admin-rumors/",
+      "sourceCount": 30,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "6:08 PM MT",
+      "addedAtISO": "2026-12-09T18:08:39.279524-07:00",
+      "slot": 18
+    },
+    {
       "category": "politics",
       "headline": "FBI Director Kash Patel Made Unusual Visit to Moscow, Sources Say",
       "summary": "FBI Director Kash Patel traveled to Moscow on Sunday and met with Russian officials, according to four sources with knowledge of the matter cited by Axios. He arrived on a U.S. government plane and departed Tuesday, and flight-tracking data confirmed that a Justice Department aircraft previously used by the FBI for foreign trips flew that route. It is the first visit to Moscow by an FBI director since Robert Mueller went in 2013.\n\nThe trip is notable because the FBI itself describes the Russian government and its state-directed proxies as a significant counterintelligence threat to the United States. Patel's visit was originally planned for October but was postponed. The substance of the meetings and the identities of the Russian officials involved have not been disclosed.\n\nSecretary of State Marco Rubio declined to comment on the reporting at a Wednesday news conference. He said it was not unusual for U.S. law enforcement officials to meet with their foreign counterparts. Further details on the purpose of the visit, and any reaction from Congress, are expected to emerge in the coming days.",
