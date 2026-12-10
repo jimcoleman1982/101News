@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-10",
+  "dateFormatted": "Thursday, December 10, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Israeli Parliament Votes on Eisenkot Government to Replace Netanyahu",
+      "summary": "Israel's parliament is scheduled to hold a confidence vote on Thursday on a new government led by opposition leader Gadi Eisenkot. He needs only a simple majority to oust Benjamin Netanyahu, Israel's longest-serving prime minister. The vote follows Eisenkot's announcement to President Isaac Herzog that he is ready to form a government.\n\nThe BBC describes the vote as precarious, given a divided parliament and several hurdles that remain before a coalition can be confirmed. Parliament must approve the new government within a seven-day window. Eisenkot's bid comes as Israel's military has said it killed Nafez Sabih, head of Hamas's military wing, an operation the Israel Defense Forces said was meant to remove the threat he posed.\n\nThe outcome will shape Israel's approach to the war in Gaza, the West Bank, where rights groups and others have reported a surge in settler violence, and the wider confrontation with Iran. Eisenkot, a former military chief of staff, would succeed Netanyahu if the vote passes. Results are expected after Thursday's session, and a failure could prolong political uncertainty.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/world/middle_east",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-10T05:08:19.097162-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Gunmen Kill Teacher, Abduct at Least 25 Students in Nigeria School Raid",
+      "summary": "Gunmen killed a teacher and abducted at least 25 students in an attack on Agunbelewo Secondary School in Kogi State, north-central Nigeria, police said. The raid took place on Tuesday but only became public on Wednesday. Police spokesperson Saliu Oyiza Afusat said 14 girls and 11 boys were taken, though the exact number was still being established. The school had 85 students enrolled.\n\nPolice identified the slain teacher as Seun Abraham. Additional security personnel have been deployed and a search operation is under way to rescue the students and arrest those responsible. No group has claimed responsibility, and it is unclear whether the attackers were criminal gangs seeking ransom or Islamist militants.\n\nMass kidnappings have become a recurring threat in Nigeria, where armed groups have repeatedly targeted schools, churches and remote communities. More than 40 schoolchildren abducted in Borno State have remained in captivity since May. Insecurity has become a major political issue ahead of the 2027 general election, in which President Bola Tinubu is expected to seek a second term.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-10T05:08:19.097162-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "North Korea Fires Ballistic Missiles for Second Straight Day",
+      "summary": "North Korea fired several short-range ballistic missiles toward its eastern waters on Thursday, the second consecutive day of launches, South Korea's Joint Chiefs of Staff said. The missiles were launched from the capital region, and South Korea said it had bolstered its surveillance posture. Japan's Defense Ministry also detected a suspected ballistic missile launch.\n\nOn Wednesday, North Korea fired a similar number of missiles that flew more than 800 kilometers (500 miles). Those were the North's first ballistic weapons tests in about 40 days. US Pacific Command said Wednesday's launches posed no immediate threat to US personnel, territory or allies, and reaffirmed US commitment to regional defense.\n\nThe launches came days after Kim Jong Un concluded his first state visit to China since taking office in 2011, during which he and President Xi Jinping pledged to strengthen cooperation. Kim has rebuffed President Trump's repeated offers to restore diplomacy, saying he could return to talks if the US respects North Korea as a nuclear state and drops its hostile policy. Analysts say Kim believes expanded nuclear capability and closer ties with Russia and China give him leverage to win concessions from Washington.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/10/world-news/north-korea-performs-ballistic-missile-tests-for-second-consecutive-day/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-10T05:08:19.097162-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "Data of 1.7 Million Passengers Stolen in Singapore Changi Airport Hack",
+      "summary": "Personal data of about 1.7 million passengers who passed through Singapore's Changi Airport was stolen in a hack on the airport's support systems, officials said. The data relates to flight bookings and includes passport information. No credit card or banking details were leaked, and no critical airport systems were affected.\n\nChangi officials said the breach, first detected on 6 December, involved unauthorised access to a cloud-based computing environment hosting support systems. Flight operations continued as normal with no impact on safety. Asked why it took four days to announce, a spokesperson said the airport first needed to complete an internal assessment and notify authorities. The airport could not say when the affected passengers traveled, citing the ongoing investigation.\n\nPassengers have been warned to watch for phishing emails, calls or messages, especially those claiming to come from airlines, airport operators or government agencies. The incident is unprecedented for Changi, which handles about six million passengers a month and is a key hub on the Europe-Australia route. The BBC understands it is unrelated to the Amadeus software outage that disrupted Japanese flights on Wednesday.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-10T05:08:19.097162-07:00",
+      "slot": 5
+    }
+  ]
+}
