@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "world",
+      "headline": "Trump Announces Holiday Ceasefires and Large Prisoner Exchange Between Russia and Ukraine After Call With Putin",
+      "summary": "President Donald Trump said Friday that Russian President Vladimir Putin agreed during a phone call to two holiday ceasefires in the war in Ukraine. The first would run from Dec. 31 through Jan. 2, marking the New Year, and the second from Jan. 6 to 8, around Orthodox Christmas. Trump also said arrangements were completed for an exchange of thousands of Russian and Ukrainian prisoners next week. The Kremlin separately announced the temporary truce and details of the swap.\n\nThe announcement comes amid sharp escalation. Russia has intensified its aerial bombardment of Ukraine, including a missile strike on a bus in the southeast that killed about 20 people, and a car bombing in Kyiv this week killed three senior Ukrainian military figures. The United Nations has warned of a steep rise in civilian casualties. Ukrainian President Volodymyr Zelenskyy has described a recent incident in Zaporizhzhia as deliberate and savage.\n\nThe ceasefires are short and do not amount to a broader settlement. Putin used a year-end news conference to claim Russia is winning on the battlefield and said little about peace talks. The U.S. special envoy has said the Trump administration is looking to restart negotiations, and the holiday truce and prisoner swap may be tested as an early step. Neither side has indicated whether it would extend the pauses into a wider halt in fighting.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/",
+      "sourceCount": 17,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "1:44 PM MT",
+      "addedAtISO": "2026-12-11T13:44:58.046076-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
+      "headline": "Appeals Court Blocks Pentagon From Punishing Sen. Mark Kelly Over 'Illegal Orders' Video",
+      "summary": "A federal appeals court on Friday blocked the Pentagon's effort to punish Sen. Mark Kelly, an Arizona Democrat and retired Navy captain, for telling service members they can refuse illegal orders. By a 2-to-1 vote, a three-judge panel of the U.S. Court of Appeals for the District of Columbia backed a lower-court judge who had barred Defense Secretary Pete Hegseth from retaliating against Kelly. The panel found the senator's message was not a directive to disobey lawful orders and that the move likely violated constitutional free speech protections.\n\nThe case centers on a video featuring Kelly and other Democratic lawmakers. President Trump called it \"SEDITIOUS BEHAVIOR, punishable by DEATH,\" and the disciplinary action was widely seen as stemming from his anger over it. Kelly is considered a potential 2028 presidential contender.\n\nSupporters of the administration have argued that a retired military officer's comments to troops can undermine discipline and that the Pentagon has authority over retirees. Kelly's defenders and many Democrats say the action was retaliation for protected political speech by a sitting senator. The ruling is a significant check on the Defense Department's reach over retired service members, and the administration could seek further review.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:44 PM MT",
+      "addedAtISO": "2026-12-11T13:44:58.046076-07:00",
+      "slot": 14
+    },
+    {
+      "category": "other",
+      "headline": "Multiple Victims Reported in Shooting at Milwaukee Islamic Center",
+      "summary": "A gunman opened fire at the Islamic Dawa Center in Milwaukee on Friday, leaving what officials described as multiple victims. Jeff Fleming, a spokesperson for Mayor Cavalier Johnson, said there appeared to be multiple victims and that authorities were still sorting out many issues. The scene remained active Friday afternoon.\n\nIt was not immediately clear whether the shooter had been taken into custody. The Milwaukee County Sheriff's Office was called in to assist Milwaukee police. A police spokesperson, James Burnett, said medical aid was administered to at least one person at the scene.\n\nNo information was available on the number of dead or injured, the identity of the suspect, or a motive. The shooting is a developing story, and officials are expected to provide further details as the investigation proceeds.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/11/us-news/multiple-victims-in-shooting-at-milwaukee-islamic-center/",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "1:44 PM MT",
+      "addedAtISO": "2026-12-11T13:44:58.046076-07:00",
+      "slot": 14
+    },
+    {
+      "category": "world",
       "headline": "Update: Ukraine Strike Collapses Section of Bridge to Crimea as Russia Hits Kyiv and Dnipro With Ballistic Missiles",
       "summary": "Ukraine struck the bridge linking Russia to occupied Crimea, collapsing a section of a structure Russian President Vladimir Putin has prized. President Volodymyr Zelenskyy said Thursday that Russia struck Kyiv and Dnipro with 16 ballistic missiles and hit other Ukrainian cities.\n\nThe fighting continues alongside diplomatic maneuvering. President Donald Trump said Putin agreed to a holiday ceasefire following a phone call, coming after at least 25 people were killed in Russian strikes on two cities. A Russian strike on a bus in a southeastern Ukrainian city killed 20 people, and prosecutors called a car bombing in central Kyiv that killed four people a terror attack.\n\nAt his year-end news conference, Putin said the pace of the war is accelerating and that the conquest of the eastern Donbas is inevitable, while offering little on peace talks. Ukrainian authorities, meanwhile, are intensifying military call-ups, including targeting school dropouts and men in their 70s. Whether the proposed holiday ceasefire takes effect, and how Moscow responds to the bridge damage, are the key questions ahead.",
       "source": "CNN",
