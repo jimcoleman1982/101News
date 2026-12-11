@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "dateFormatted": "Friday, December 11, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: US and Iran Remain in Standoff as Strikes Renew and Bahrain Reports Second Iranian Attack",
+      "summary": "The conflict between the United States, Israel and Iran continued this week with renewed strikes. Bahrain said it was attacked by Iran following a US air strike on the Iranian island of Qeshm in the Gulf on Tuesday. It was the second attack on Bahrain in three days, and it came as Washington and Tehran remain locked in a standoff over the Strait of Hormuz.\n\nBBC analysis says that none of the choices facing Iran's leaders offers a clear path to victory, and it asks whether either side has an exit strategy. The coverage also notes the funeral of Ayatollah Ali Khamenei and the question of what Iran's new leadership wants. Iranian leaders have warned the public that this winter will be harder because US attacks damaged the country's gas infrastructure. The International Atomic Energy Agency says it has never been able to visit a uranium enrichment plant at Isfahan that Iran announced more than a year ago.\n\nThe economic effects reach well beyond the region. Petrol and diesel prices, although lower than their peak, remain much higher than before the conflict. A large drop in liquefied natural gas supplies from the Middle East is pushing up household fuel bills in Britain and elsewhere. President Trump has repeatedly raised the prospect of renewed strikes on Iran's nuclear facilities, and the topic remains contested in Washington. Supporters of the administration describe the strikes as necessary pressure on Tehran, while critics in Congress, including those who backed war powers resolutions, argue the conflict lacks a defined endgame.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 26,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:08 AM MT",
+      "addedAtISO": "2026-12-11T03:08:53.420510-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Justice Department Asks Supreme Court to Pause Ruling Restoring Venezuela TPS",
+      "summary": "The Trump administration on Thursday asked the Supreme Court to intervene in the fight over Temporary Protected Status for Venezuelans. Solicitor General D. John Sauer accused appeals judges of ignoring the high court by ruling that the Department of Homeland Security unlawfully terminated protections for hundreds of thousands of Venezuelans. He called the decision \"obviously wrong,\" arguing that the Supreme Court has previously said judges have no authority to review many of these decisions.\n\nThe government is asking the justices to pause the ruling that restored the protections. It warns that DHS could be forced to release about 2,000 detainees if the ruling stands. The case is the latest in a series of emergency applications over the administration's immigration policies.\n\nThe administration and its supporters say the statute gives the executive branch broad discretion to end temporary designations and that lower courts are overreaching. Immigrant advocates and many Democrats counter that the terminations were arbitrary and that they put people who have built lives in the United States at risk of deportation to Venezuela. The court is also weighing a separate challenge to the policy of deporting migrants to third countries, which it heard on Wednesday.",
+      "source": "The Hill",
+      "url": "https://thehill.com/regulation/court-battles/6273317-temporary-protected-status-venezuela-supreme-court/",
+      "sourceCount": 10,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:08 AM MT",
+      "addedAtISO": "2026-12-11T03:08:53.420510-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "Update: Nvidia's Huang Says Company Will Overhaul Chip Sales Model After Smuggling Concerns",
+      "summary": "Nvidia chief executive Jensen Huang told the House Intelligence Committee on Thursday that the company will change how it supplies AI systems to overseas markets in order to stop chip diversion. In prepared remarks for a closed-door classified hearing, he said Nvidia will supply complete, integrated systems and retain ownership of them for their entire useful life. That would give the company visibility into where every system is and who is using it.\n\nThe hearing was Huang's third congressional appearance in little more than a week. It followed his public admission that Nvidia chips were smuggled into China. He also apologized for an affair with a woman suspected of being a Chinese spy and for leaving his devices unmonitored with her in China. China has denied that she was a spy. Huang stepped down as CEO when the affair came to light and was reinstated 11 days later, and Nvidia has cut his pay to $1.\n\nLawmakers of both parties were unconvinced. Republican Rep. Pat Fallon said he was questioning whether there was \"criminal activity or just incredible negligence.\" Democratic Rep. Ami Bera said the testimony \"raises more questions than answers\" and that more Nvidia officials will be called. Congress is moving toward new AI chip export controls, though some critics argue the restrictions alienate allies without containing China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 5,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:08 AM MT",
+      "addedAtISO": "2026-12-11T03:08:53.420510-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Trump Plan to Use $300 Million TikTok Settlement Money for Washington Projects Draws Criticism",
+      "summary": "President Trump's plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for construction projects in Washington has drawn objections. Critics say the transfer of money to a National Park Service account was made in secret and is illegal. They add that it comes as the parks maintenance backlog has grown.\n\nNational parks advocates say the money would be better spent on deferred maintenance at parks across the country. Opponents also argue that Congress, not the executive branch, holds the power of the purse and that settlement funds cannot simply be redirected to presidential priorities.\n\nThe administration has defended its use of available funds to complete projects in the capital. Supporters say the president is delivering on infrastructure and beautification goals without new appropriations. The dispute could prompt congressional inquiries or legal challenges over how the settlement funds were moved.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/live/trump-congress-politics-news-updates-12-10-2026",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:08 AM MT",
+      "addedAtISO": "2026-12-11T03:08:53.420510-07:00",
+      "slot": 5
+    }
+  ]
+}
