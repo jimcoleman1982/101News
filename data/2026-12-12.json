@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "dateFormatted": "Saturday, December 12, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Gunman Wearing Swastika Armor Kills One at Milwaukee Mosque Before Being Shot Dead",
+      "summary": "A 19-year-old gunman wearing ballistic armor emblazoned with a swastika opened fire outside the Milwaukee Islamic Da'wa Center on Friday at about 1:15 p.m. One person was killed and another wounded. An armed bystander shot the attacker, who died after being taken to a hospital, according to police.\n\nPolice described the shooting as a targeted attack on the Muslim community. The suspect, from the small Wisconsin town of Edgerton, was carrying multiple guns. A document obtained by the Associated Press indicated he held race-based grievances and believed demographic changes were harming the \"white race.\" The attack occurred as the mosque's weekly services were under way, and the incident shocked those who knew him.\n\nThe shooting follows a string of recent attacks and threats against Islamic institutions in the United States. On Wednesday, the Council on American-Islamic Relations called on federal law enforcement to investigate threatening emails sent to dozens of mosques and Islamic private schools across at least 14 states. New York City Mayor Zohran Mamdani said the city would increase police patrols around mosques and other sensitive locations, though he noted there was no known threat to New York.\n\nInvestigators are continuing to examine the suspect's motives and background. Leaders of the Islamic Society of Milwaukee have responded to the deadly attack, and federal authorities are expected to be involved in assessing whether it is connected to the wider wave of threats.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
+      "sourceCount": 12,
+      "disposition": "update",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "3:30 AM MT",
+      "addedAtISO": "2026-12-12T03:30:17.816219-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Israel's Eisenkot Government Takes Office as Trump Extends White House Invitation",
+      "summary": "Gadi Eisenkot, Israel's former military chief, has replaced Benjamin Netanyahu as prime minister after leading what is described as the most diverse coalition in Israel's history. He vowed to \"change the course\" of the country as his government took office, ending the tenure of Israel's longest-serving prime minister.\n\nThe new development is that the U.S. president has invited Eisenkot to visit the White House, signaling early engagement between Washington and the new Israeli government. Netanyahu's long political career was defined by the mantra \"we don't resign, we fight,\" as BBC analysis noted.\n\nThe transition comes amid heightened regional tension. The U.S. and Iran remain in a standoff, Iranian leaders have warned of a harsher winter because of U.S. attacks on gas infrastructure, and Yemen's Houthis have launched attacks on Saudi Arabia, including a warning about a strike on the Kingdom Tower. Eisenkot's coalition will face immediate pressure on security policy, the Gaza situation and relations with Washington.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/world/middle_east",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:30 AM MT",
+      "addedAtISO": "2026-12-12T03:30:17.816219-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "Update: Ryanair, Jet2 Hit by Data Breach Affecting 575,000 Passengers as Cyberattacks Spread",
+      "summary": "Ryanair said Friday that a breach at third-party payment service Apexx affected the personal information of about 500,000 passengers, though no payment information was accessed. Jet2 said 75,000 customers had limited personal data affected, and 23 customers had payment details accessed and have been contacted. Apexx said it identified a security incident that was quickly contained.\n\nRyanair said the compromised data includes names, contact details and booking reference numbers, and that its own IT systems were not affected. It halted payment processing through Apexx pending a full resolution. Gumtree also reported a security incident on Friday, and Premier Inn said it was investigating unauthorized access to booking information, which it said was unrelated to the Apexx breach.\n\nThe incidents add to a wave of attacks worldwide. This week Woolworths in Australia and Australia Post reported attacks affecting millions of customers, Singapore's Changi airport said data on 1.7 million passengers was stolen, and Wizz Air and Nestle confirmed incidents. Earlier breaches hit the UK Department for Work and Pensions, Hargreaves Lansdown and Travis Perkins.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:30 AM MT",
+      "addedAtISO": "2026-12-12T03:30:17.816219-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Mississippi Legislature Approves GOP-Backed State Legislative Maps Eliminating Black-Majority Districts",
+      "summary": "Mississippi lawmakers on Friday approved new redistricting plans for the state Legislature designed to give Republicans an edge. The House passed its plan Wednesday and the Senate passed its own map Thursday, and each chamber then cleared the other's map.\n\nThe plan is expected to eliminate three majority-Black districts in the 144-seat Legislature, diluting Black-majority districts to draw more seats expected to elect Republicans. Republican supporters have backed the maps as a legitimate exercise of the legislature's redistricting authority.\n\nCritics, including voting rights advocates and Democrats, argue the plan weakens Black voters' representation. Legal challenges are possible given the maps' effect on majority-Black districts.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:30 AM MT",
+      "addedAtISO": "2026-12-12T03:30:17.816219-07:00",
+      "slot": 5
+    }
+  ]
+}
