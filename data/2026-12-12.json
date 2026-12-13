@@ -3,6 +3,48 @@
   "dateFormatted": "Saturday, December 12, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Republicans Win Final Two House Runoffs in Louisiana, Completing 2026 Midterm Results",
+      "summary": "Republicans won both of the last outstanding U.S. House races of the 2026 midterms on Saturday, finalizing the balance of power in Congress. State Rep. Gabe Firment defeated Democratic state Rep. Pat Moore in Louisiana's 5th District, the seat vacated by Sen.-elect Julia Letlow. Decision Desk HQ projected Firment with about 56 percent to Moore's 44 percent, and the Associated Press called the race at 10:27 p.m.\n\nIn the 6th District, Republican state Sen. Blake Miguez defeated Democrat Chauna Banks, a former Baton Rouge Metro Council member. The seat was previously held by Democratic Rep. Cleo Fields, who chose not to seek reelection after Republican-led redistricting made the district more Republican. Fields won a state Senate seat in a separate contest the same day.\n\nThe two victories were described as small gains in an otherwise strong Democratic cycle. Democrats flipped control of the House, which will be split 260-175 in their favor, according to one outlet's tally. Republicans pointed to the wins as a late boost and a sign of the effect of their redistricting efforts. Democrats and Black lawmakers have criticized the new maps as weakening Black voters' ability to elect candidates of their choice, while Republicans have defended them as partisan rather than racial gerrymanders.\n\nThe new House members will take their seats when the new Congress convenes in January, with Democrats holding the majority.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+      "sourceCount": 11,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-12T21:07:54.454499-07:00",
+      "slot": 21
+    },
+    {
+      "category": "technology",
+      "headline": "Bill Gates Warns of 'Heightened Level' of AI-Fueled Cyberattacks Within the Next Year",
+      "summary": "Microsoft co-founder Bill Gates said Friday that the volume of cyberattacks is likely to rise sharply over the next year, describing a possible \"nightmare scenario\" of weekly AI-fueled attacks. Speaking to CNBC's Andrew Ross Sorkin, he said, \"In the next year, the amount of cyberattack will be at a heightened level.\"\n\nGates said more attacks are likely if lawmakers do not move to pass additional AI regulation. His comments follow a flurry of cyberattacks on multiple federal agencies over the past three weeks.\n\nThe warning comes amid a wave of suspected AI-driven attacks on state systems, including payroll and unemployment portals, and a Maryland state of emergency over attacks on government websites. President Trump has ordered a federal cybersecurity review. Debate continues over how much regulation is appropriate, with some officials favoring stricter rules and others cautioning against measures that could slow AI development.",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-12T21:07:54.454499-07:00",
+      "slot": 21
+    },
+    {
+      "category": "world",
+      "headline": "Gaza Doctors Save Baby Delivered After Mother Killed in Israeli Strike",
+      "summary": "Doctors at Nasser Hospital in Khan Younis said they successfully delivered a baby from the womb of Rawya Abu Musa, 37, shortly after she died in an Israeli air strike. Her husband, Tawfiq Abu Musa, 38, was also killed and is believed to have been the target. The strike hit a makeshift home in the al-Mawasi area.\n\nThe newborn was injured by shrapnel and is in critical condition in the neonatal intensive care unit, with a risk of infection, according to Dr. Haider Abu-Sinai. The Israeli military told AFP it targeted \"military operatives.\"\n\nThe strikes came on Gadi Eisenkot's first two full days as Israeli prime minister and killed at least 15 people, rescuers said. Eisenkot has pledged to destroy Hamas as a military and governing power, while Hamas said Palestinians would continue their resistance. The attacks have dimmed hopes among Palestinians that new leadership could help preserve the ceasefire. More than 74,800 people have been killed in Gaza since the war began, including 1,736 since the October ceasefire, according to Gaza officials.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-12T21:07:54.454499-07:00",
+      "slot": 21
+    },
+    {
       "category": "other",
       "headline": "Rallies in dozens of cities honor Chinese immigrant chef killed in New York subway beating",
       "summary": "More than 100 rallies, marches and vigils were held Saturday in at least 84 U.S. cities to honor Liang Jie Cai, known as Jacky, a 42-year-old Chinese immigrant and chef. He was beaten by a group of youths at a New York City subway station late last month and died after nine days in the hospital. Demonstrators called for accountability for the killing and for better public safety.\n\nCommunity groups also planned a 42-second moment of silence in his memory, one second for each year of his life. Restaurants are offering specials honoring him, with proceeds going to a fundraiser for his family. Several of the gatherings were organized to combat anti-Asian hate.\n\nPresident Donald Trump thanked Chinese President Xi Jinping on Saturday for helping bring Liang's family to the United States for his funeral, calling it a great honor. The case has drawn outrage in the United States and abroad, and has become a focal point in debates over subway safety and violence against Asian Americans. Supporters of the rallies have emphasized public safety and accountability, while the Chinese and U.S. governments have both engaged publicly on the case.",
