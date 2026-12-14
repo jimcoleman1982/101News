@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "dateFormatted": "Monday, December 14, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Iran Says It Struck US Drone Communications Center at Kuwaiti Air Base",
+      "summary": "Iran said it launched attacks on a US drone communications center at an air base in Kuwait, according to Bloomberg. The strike comes a few weeks after a similar attack on the Gulf state that killed two Italians. Al Jazeera is also covering the development.\n\nExperts cited in the report say Tehran is targeting US military infrastructure in order to disrupt efforts to bypass its restrictions on the Strait of Hormuz. Iran's stated justification was that the facility aided what it called 'oil smuggling.' The claim has not been independently verified in the material available, and the extent of damage or casualties from the latest strike was not specified.\n\nThe attack adds to a regional escalation that has also touched Saudi Arabia, where Houthi rebels warned they were preparing to strike the Kingdom Tower before an attack on Tuesday night, and Saudi authorities have told residents not to film or share images of attacks. Saudi Arabia's defense minister is due to meet President Trump in Miami to urge de-escalation with Iran. The G20 summit, which opens at Trump National Doral Miami, is expected to be shadowed by the conflicts involving Iran and Ukraine, along with trade tensions and artificial intelligence.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/iran-targets-us-center-at-kuwait-base-for-aiding-oil-smuggling",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-12-14T05:07:59.264050-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Israel's New Government Moves Toward Oct. 7 Inquiry as Eisenkot Prepares for Trump Meeting",
+      "summary": "Israel's new government under Prime Minister Gadi Eisenkot is moving ahead with the country's first investigation into the authorities' failures that enabled the deadly Hamas-led attack of Oct. 7. The former military chief took office after leading what BBC describes as the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power. He has vowed to 'change the course' of the country.\n\nPresident Trump has invited Eisenkot to the White House, which would be their first meeting since Eisenkot won enough support from Israeli lawmakers to form a government. In his first major speech as foreign minister, Yair Lapid said the plight of Palestinians in Gaza 'contributed nothing to Israel's security.'\n\nThe early days of the new government have been marked by violence. BBC reports that the latest attacks have shattered a sense of cautious optimism at Eisenkot's arrival, and Israeli strikes in Gaza have killed at least 15 people. Netanyahu has vowed a 'relentless struggle,' and right-wing protesters have shut down a Tel Aviv highway. Separately, Palestinians in the West Bank are trying to prevent settler attacks on olive harvesters after a surge in violence this year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/world/middle_east",
+      "sourceCount": 24,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-12-14T05:07:59.264050-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Mamdani Says Republicans Silent After Milwaukee Mosque Shooting",
+      "summary": "New York City Mayor Zohran Mamdani said on NBC's 'Meet the Press' that prominent Republicans have been silent after Friday's shooting at a Milwaukee Islamic center by a gunman wearing a swastika. Mamdani, the city's first Muslim mayor, described a 'normalization of bigotry in general' and criticized the lack of response from GOP leaders.\n\nThe man killed in the attack was a volunteer working security at the mosque, according to a local Muslim leader and the man's aunt. His older brother, David Alston, 21, called him 'a beautiful soul.' The gunman was shot dead by responders after the attack.\n\nMamdani's remarks have drawn a partisan frame to the shooting, with Democrats pressing Republicans to condemn it more forcefully. The Republican response was not detailed in the available coverage, and the criticism comes amid a broader national debate over political rhetoric and extremist violence. Separately, police in Bloomington, Indiana, said one person was killed in a shooting at College Mall on Sunday afternoon, and the investigation is ongoing.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6277334-mamdani-condemns-gop-silence/",
+      "sourceCount": 4,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-12-14T05:07:59.264050-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "Meta Restores Instagram, Facebook and WhatsApp After Hours-Long Outage",
+      "summary": "Meta said it has resolved an outage that took down Instagram, Facebook and WhatsApp in the early hours of Monday. Downdetector received more than 30,000 reports of problems shortly after 05:00 GMT, with disruptions largely occurring between 04:00 and 08:00 GMT. Outages were reported in several countries, including the United States and India, two of Meta's largest markets.\n\nInstagram stopped loading entirely for some users, while others had trouble sending or receiving WhatsApp messages. Some users also reported problems with Meta AI and its agent, Muse. Meta's business status page said advertisers had trouble creating or editing ads, and reported 'high disruptions' to WhatsApp's business platform.\n\nA Meta spokesperson said a technical issue disrupted some services, apologized, and did not specify a cause. Some small businesses in India said sales dropped sharply during the outage. The incident follows a mid-November disruption to Microsoft services such as Outlook and Teams that affected millions of users for more than 24 hours, highlighting reliance on a small number of platforms.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:07 AM MT",
+      "addedAtISO": "2026-12-14T05:07:59.264050-07:00",
+      "slot": 5
+    }
+  ]
+}
