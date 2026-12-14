@@ -4,6 +4,34 @@
   "stories": [
     {
       "category": "world",
+      "headline": "Britain Blames Russia's FSB for June Cyberattack on UK Energy Sector, Imposes Sanctions",
+      "summary": "British Prime Minister Andy Burnham said Monday that the UK is \"almost certain\" Russia's FSB domestic security service was behind a June cyberattack on the British energy sector, calling it \"the first Russian state-inspired attack on U.K. energy infrastructure.\" The UK sanctioned FSB Center 16 in response. Kremlin spokesman Dmitry Peskov called the allegations \"absolutely groundless.\"\n\nThe government gave few details, saying the attack had limited impact and did not threaten energy supply. Security Minister Dan Jarvis said the target was a \"small-scale target in our energy sector.\" Burnham said the same unit was likely behind a December 2025 attack on Poland's energy system, which the UK and EU blamed on Center 16 in July and which could have cut power to 500,000 people had it succeeded.\n\nThe announcement coincided with a declassified Joint Intelligence Committee assessment concluding that Russia does not want war with the West but is likely to intensify hybrid attacks in Europe in 2027. Chief of the Defence Staff Richard Knighton said Britain must become a \"harder target.\" Burnham, flying to the G20 in Miami, said he would \"stay in the room and unequivocally call out Russia's illegal invasion of Ukraine\" if Putin joins by video. He said Putin will not be welcome at next year's G20 in Manchester and that Britain does \"not seek escalation with Russia\" but will defend its interests robustly.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-14T08:08:00.163186-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
+      "headline": "Update: Russia Agrees to Another Holiday Ceasefire With Ukraine for Catholic Christmas",
+      "summary": "Russia declared a holiday ceasefire on Monday that Ukraine appears set to accept, as President Trump pushes to end the conflict. Moscow said it would observe a truce over Catholic Christmas after both sides had earlier supported temporarily halting fighting for the winter holidays.\n\nThe announcement comes as world leaders gather at the G20 summit in Miami, where Putin is to participate by video and Ukraine's president has been sidelined from the in-person proceedings. The ceasefire follows earlier holiday pauses in the war, which have typically been short and have been marked by mutual accusations of violations.\n\nIt is not yet clear how long the truce will last or whether it could lead to broader negotiations. Recent days have seen continued violence, including a Kyiv car bomb that killed four people, among them a senior military commander, and a Russian bus attack that killed 20. Trump has said he wants a deal to end the war, while European leaders including Britain's Andy Burnham say they seek resolution but will press Russia over its invasion.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-14T08:08:00.163186-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
       "headline": "Update: Iran Says It Struck US Drone Communications Center at Kuwaiti Air Base",
       "summary": "Iran said it launched attacks on a US drone communications center at an air base in Kuwait, according to Bloomberg. The strike comes a few weeks after a similar attack on the Gulf state that killed two Italians. Al Jazeera is also covering the development.\n\nExperts cited in the report say Tehran is targeting US military infrastructure in order to disrupt efforts to bypass its restrictions on the Strait of Hormuz. Iran's stated justification was that the facility aided what it called 'oil smuggling.' The claim has not been independently verified in the material available, and the extent of damage or casualties from the latest strike was not specified.\n\nThe attack adds to a regional escalation that has also touched Saudi Arabia, where Houthi rebels warned they were preparing to strike the Kingdom Tower before an attack on Tuesday night, and Saudi authorities have told residents not to film or share images of attacks. Saudi Arabia's defense minister is due to meet President Trump in Miami to urge de-escalation with Iran. The G20 summit, which opens at Trump National Doral Miami, is expected to be shadowed by the conflicts involving Iran and Ukraine, along with trade tensions and artificial intelligence.",
       "source": "Bloomberg Politics",
