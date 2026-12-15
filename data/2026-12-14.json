@@ -3,6 +3,48 @@
   "dateFormatted": "Monday, December 14, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Judge Dismisses Third Attempt to Prosecute James Comey Over Alleged 2016 Leak",
+      "summary": "A federal judge on Monday dismissed the Justice Department's case against former FBI Director James Comey, ruling that prosecutors waited too long to bring charges over an alleged 2016 leak of classified information to a reporter. U.S. District Judge Trevor McFadden, a Trump appointee, held that the 10-year statute of limitations applies to grand jury indictments and could not be met by the department's \"criminal information\" filing.\n\nIt was the third attempt by the Trump administration to prosecute Comey. The case alleged he authorized the sharing of national defense information with a journalist through one or more co-conspirators. Earlier efforts to prosecute him were unsuccessful.\n\nComey has denounced the case as an abuse of power and has said he is the target of political retribution. Critics of the administration, including coverage in outlets such as The Guardian, describe the prosecution as part of a campaign against the president's foes. Trump has pledged to refile the charges, and supporters of the Justice Department's effort argue that allegations of leaking classified material warrant prosecution regardless of the political identity of the defendant.\n\nIt is not yet clear whether the department will appeal the ruling or attempt a new filing, which would face the same time-limit obstacle. Separately on Monday, the administration reached a proposed settlement with unions, nonprofits and local governments in a nearly two-year lawsuit over federal workforce reductions, subject to court approval.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+      "sourceCount": 8,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "6:08 PM MT",
+      "addedAtISO": "2026-12-14T18:08:01.946341-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "At Least 13 Killed in Armed Attack on Village in Colombia's Cauca Region",
+      "summary": "At least 13 people were killed and seven injured when armed men attacked a village in southwestern Colombia on Monday, President Abelardo de la Espriella said. Early reports said several gunmen arrived in two pickup trucks at a house in Yarumales, south of Cali, where a meeting was taking place, and opened fire on those present.\n\nNo armed group has claimed responsibility. A local official said there was no clear indication who was behind the attack, and local media reports suggested a possible territorial dispute between armed groups. The area is a stronghold of the Estado Mayor Central rebel group, which is involved in cocaine production and trafficking.\n\nThe attack follows a wave of violence in recent days, including two drone strikes on Sunday that killed six soldiers and wounded nine in northern Colombia. The army said preliminary reports may link one strike to the ELN guerrilla group. Last week, de la Espriella said his helicopter was targeted by a drone near the Ecuador border; four suspects have been arrested and the government has begun procedures to extradite them to the United States.\n\nDe la Espriella, elected in August on a pledge to crack down on \"narcoterrorism,\" has ordered an offensive against armed groups, reversing predecessor Gustavo Petro's \"total peace\" negotiation strategy. Armed gangs appear to be retaliating. \"We are at war with narcoterrorism and we are winning,\" he said.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "6:08 PM MT",
+      "addedAtISO": "2026-12-14T18:08:01.946341-07:00",
+      "slot": 18
+    },
+    {
+      "category": "science_health",
+      "headline": "Update: Ohio Reports First Measles Death in More Than Four Decades; US Toll Reaches at Least 18",
+      "summary": "Ohio health officials announced the state's first measles-associated death since 1982, involving an unvaccinated 17-year-old from Wayne County. The death raises the national measles toll to at least 18, up from 17 as most recently reported by the CDC.\n\nGov. Mike DeWine, a Republican, urged parents at a news conference to vaccinate their children, noting that Ohio had not recorded a measles death in decades. The state health department said the teenager had not received the vaccine.\n\nThe death comes amid a measles outbreak spreading across the United States. Public health officials have long said high vaccination coverage is needed to prevent the highly contagious virus from spreading, and the recent rise in deaths has renewed attention on childhood immunization rates and vaccine policy debates nationally.\n\nHealth authorities are expected to continue urging vaccination, particularly ahead of holiday travel and gatherings, when transmission can increase.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6279717-ohio-first-measles-death-decades/",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "6:08 PM MT",
+      "addedAtISO": "2026-12-14T18:08:01.946341-07:00",
+      "slot": 18
+    },
+    {
       "category": "world",
       "headline": "Update: Trump Opens G20 Summit in Florida as Xi Attends and Putin Joins by Video",
       "summary": "President Donald Trump opened the 2026 Group of 20 summit at his Trump National Doral resort near Miami on Monday, chairing a gathering that includes Chinese President Xi Jinping, French President Emmanuel Macron and Brazilian President Luiz Inacio Lula da Silva. Russian President Vladimir Putin joined by video link, while Saudi Arabia's crown prince is absent and Trump barred South Africa's president, Cyril Ramaphosa. Washington says the summit will return the G20 to its core mission of economic growth, though artificial intelligence and cyberattacks have emerged as dominant themes.\n\nTrump told leaders he has settled eight wars and called the Russia-Ukraine conflict \"ridiculous,\" saying hatred between Putin and Ukrainian President Volodymyr Zelensky makes a deal difficult but that he believes the sides will get there. Finnish President Alexander Stubb warned leaders to expect an AI-caused \"catastrophe\" within six months. Trump is scheduled to host Xi for a private dinner Tuesday, which a senior U.S. official described as a fairly unscripted meeting, as the U.S.-China trade truce nears expiration. Trump also said he is working on a deal to send U.S. oil to China for refining.\n\nThe summit has drawn criticism and controversy. A golden Trump statue greets visitors at the resort, and residents of Doral, home to the nation's largest Venezuelan population, have faced road closures and checkpoints along with worries about immigration enforcement. Supporters of the president frame the event as a showcase of American economic strength and diplomatic leverage, while critics argue that hosting at his own property and allowing Putin to participate undermine the gathering. The summit continues Tuesday.",
