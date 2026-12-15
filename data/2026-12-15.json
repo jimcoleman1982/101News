@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "dateFormatted": "Tuesday, December 15, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Indian Miners Trapped After Suspected Methane Blast at West Bengal Coal Mine",
+      "summary": "Families of more than 50 miners are waiting for rescuers to reach workers trapped since Sunday evening in the Chinakuri-III coal mine in Paschim Bardhaman district, West Bengal. Preliminary investigations suggest a methane build-up may have caused a blast, though the exact cause is not yet known. Rescuers are struggling with poor visibility and high levels of toxic gases, which they are trying to dilute with fresh air as they move deeper underground.\n\nWest Bengal Chief Minister Suvendhu Adhikari said on Monday that one miner had died and 58 others remained trapped, most of them from West Bengal and neighboring Jharkhand. Earlier, Eastern Coalfields Limited chairman Satish Jha had said five miners were rescued and two of them had died. The discrepancy leaves the exact casualty count unclear. The workers are believed to be trapped between the 30th and 32nd support pillars of a mine with 63 such pillars.\n\nPolice have registered a case of negligence against the private operator, which worked under an agreement with state-owned Eastern Coalfields, and two company officials have been arrested. Relatives have gathered at the site and set up makeshift camps, and some have accused the operator of negligence and the authorities of withholding information on the rescue. There have been reports of scuffles with police as patience wears thin.\n\nThe outcome of the rescue effort remains uncertain, and the death toll could rise as crews work through hazardous conditions.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "4:16 AM MT",
+      "addedAtISO": "2026-12-15T04:16:35.643164-07:00",
+      "slot": 5
+    },
+    {
+      "category": "business",
+      "headline": "India and US Finalize Interim Trade Agreement, Targeting $500 Billion in Trade by 2030",
+      "summary": "India and the United States finalized an interim trade agreement on Monday, which Reuters described as a reset in relations after months of tariff tensions. The deal sets a goal of reaching $500 billion in bilateral trade by 2030. President Trump had said earlier, around the G20 summit in Florida, that he would sign trade deals with India and Vietnam.\n\nIndian Home Minister Amit Shah welcomed the agreement, saying it would boost exports, strengthen small businesses and start-ups, create opportunities for young people, and expand energy and technology cooperation. He also said it would safeguard the interests of Indian farmers, a politically sensitive issue in past trade negotiations between the two countries.\n\nThe agreement is described as interim, meaning further negotiation is likely on a fuller arrangement. It follows a period of strained ties driven by tariffs, and comes as India has also concluded trade talks with Canada to cut or eliminate tariffs on most goods. Details of tariff levels and sector-by-sector terms were not included in the initial reports.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:16 AM MT",
+      "addedAtISO": "2026-12-15T04:16:35.643164-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Trump Says Turkey Agreed to Remove Russian S-400 System in Exchange for F-35 Jets",
+      "summary": "President Trump said Monday that Turkey has agreed to offload the Russian-made S-400 air defense system in order to purchase American F-35 fighter jets. He made the remarks on the sidelines of the Group of 20 summit at his Doral golf resort in Florida, shortly after meeting Turkish President Recep Tayyip Erdogan.\n\nBloomberg reported that Turkey has started the disposal of the S-400, removing a key obstacle to its pursuit of F-35 deliveries. Turkey was removed from the F-35 program in 2019 after it bought the Russian system, which the United States and NATO allies argued posed a security risk to the stealth aircraft.\n\nIf carried through, the arrangement would resolve one of the longest-running disputes between Washington and Ankara, two NATO allies. Details on timing, how the system would be removed, and the terms of any F-35 sale were not immediately provided, and the claims so far come from Trump's remarks and Bloomberg's reporting.",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:16 AM MT",
+      "addedAtISO": "2026-12-15T04:16:35.643164-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Venezuela's Rodríguez Pardons More Than 1,000 People Tied to Political Unrest",
+      "summary": "Venezuelan acting President Delcy Rodríguez pardoned more than 1,000 people who were prosecuted or convicted in connection with political unrest. Bloomberg described the move as the latest step in a US-backed political opening that followed the capture of Nicolás Maduro nearly a year ago.\n\nAl Jazeera reported emotional reunions across Venezuela after the government freed hundreds of political detainees. Families who had waited long periods for news of imprisoned relatives gathered as releases proceeded.\n\nThe pardon marks a significant concession by the government and a test of the transition under Rodríguez. It remains to be seen how far the opening will extend, including whether further detainees are freed and whether broader political reforms follow.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/rodriguez-issues-mass-pardon-to-advance-venezuela-s-political-opening",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:16 AM MT",
+      "addedAtISO": "2026-12-15T04:16:35.643164-07:00",
+      "slot": 5
+    }
+  ]
+}
