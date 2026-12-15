@@ -3,6 +3,48 @@
   "dateFormatted": "Tuesday, December 15, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Congress Passes Bipartisan Energy and Permitting Bill, Sending It to Trump",
+      "summary": "The House passed the Bipartisan American Affordability and Jobs Act of 2026 by a vote of 249-176 on Tuesday, with 46 Democrats joining Republicans. The measure now goes to President Donald Trump's desk. The Senate approved it 62-33 on Nov. 19 after months of negotiations backed by the administration.\n\nThe bill aims to lower electric bills and speed up infrastructure construction. Projects such as oil pipelines and power plants, which can spend years in government reviews and court challenges, would get a faster path to approval. It would also write into law Trump's Ratepayer Protection Pledge, requiring data centers that draw at least 20 megawatts of power to pay for their own added energy and infrastructure needs rather than shifting costs to households.\n\nThe White House projects the legislation could unlock up to $1.5 trillion in new investment, along with up to $922 in annual wage gains and $366 in yearly savings per household. Trump called it a major bipartisan victory on Truth Social, and communications director Steven Cheung described it as the biggest domestic policy achievement in generations. Those figures are administration projections and have not been independently verified.\n\nHouse Minority Leader Hakeem Jeffries opposed the bill and urged Democrats to vote against it, citing concerns including its potential effect on tribal sovereignty. The vote reflects continuing debate over how to balance faster permitting and energy development against environmental and tribal consultation concerns. The coverage here comes from a single outlet, and the bill's text and effects will draw further scrutiny once signed.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "7:58 AM MT",
+      "addedAtISO": "2026-12-15T07:58:20.610386-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
+      "headline": "Ghana's Parliament Passes Anti-LGBT Bill for Third Time, Sending It to President Mahama",
+      "summary": "Ghana's parliament on Monday passed for a third time a bill imposing some of the toughest restrictions on LGBT rights in Africa. An earlier vote was reversed in November after inconsistencies were found between approved amendments and the final text. The bill now goes to President John Mahama, who has previously pledged to sign it.\n\nFormally the Human Sexual Rights and Family Values Bill, it provides for up to three years in prison, a fine or both for same-sex sexual activity, and similar penalties for people who identify as LGBT. Those who fund, sponsor or promote LGBT activities could face three to five years, and up to 10 years for certain offences involving promotion to children. Gay sex between men is already punishable by up to three years under a colonial-era law.\n\nSupporters say the bill preserves Ghanaian culture and traditional family values. Communications Minister Samuel Nartey George, a leading proponent, said its main aim is to target promotion, sponsorship and organization of LGBT activities rather than punish individuals. The revised text exempts lawyers, medical professionals providing care and counselling, and journalists reporting in a professional capacity, which some opposition MPs argued weakens the bill.\n\nLocal and international human rights groups have condemned the measure as discriminatory. Rightify Ghana called the vote a painful day and warned that families, landlords and organizations supporting LGBT people could face prosecution, urging Mahama not to sign it. The bill was first introduced in 2021 and first passed in February 2024, and it has faced legal challenges.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "7:58 AM MT",
+      "addedAtISO": "2026-12-15T07:58:20.610386-07:00",
+      "slot": 8
+    },
+    {
+      "category": "technology",
+      "headline": "EU Governments Approve Tesla's Driver-Assist System for Entire Bloc",
+      "summary": "Tesla's assisted driving system has won approval from European Union governments, allowing it to be rolled out across the whole bloc. The software, which can steer, accelerate and brake a car, is currently permitted in 12 European countries after Dutch authorities approved it in April. Drivers need not hold the wheel but must stay alert and ready to take control.\n\nKnown as Full Self-Driving Supervised in the United States, it has been renamed Tesla Assisted Driving in Europe after German authorities said the earlier name could mislead. Countries already allowing it include the Netherlands, Belgium, Croatia, the Czech Republic, Denmark, Estonia, Finland, Italy, Latvia, Lithuania, Slovakia and Slovenia. The feature is sold on a subscription basis. Tesla said there is no announcement on a UK release but called the decision a positive step.\n\nSafety campaigners object. The European Transport Safety Council said road users were being opted into an experiment they did not choose, noting the system covers motorways as well as urban and rural roads with pedestrians, cyclists and roundabouts. Tests in Belgium earlier this year found a car using it regularly exceeded speed limits and tried to overtake cyclists where banned.\n\nThe council's Frank Mütze said there is no independent published evidence that hands-off systems improve safety, and called for Dutch authorities to publish safety data and for an EU-level incident reporting system like the one in the US. Approval was difficult because the system allows maneuvers, such as hands-free lane changes on motorways, not covered by existing rules, and France initially opposed it.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "7:58 AM MT",
+      "addedAtISO": "2026-12-15T07:58:20.610386-07:00",
+      "slot": 8
+    },
+    {
       "category": "world",
       "headline": "Indian Miners Trapped After Suspected Methane Blast at West Bengal Coal Mine",
       "summary": "Families of more than 50 miners are waiting for rescuers to reach workers trapped since Sunday evening in the Chinakuri-III coal mine in Paschim Bardhaman district, West Bengal. Preliminary investigations suggest a methane build-up may have caused a blast, though the exact cause is not yet known. Rescuers are struggling with poor visibility and high levels of toxic gases, which they are trying to dilute with fresh air as they move deeper underground.\n\nWest Bengal Chief Minister Suvendhu Adhikari said on Monday that one miner had died and 58 others remained trapped, most of them from West Bengal and neighboring Jharkhand. Earlier, Eastern Coalfields Limited chairman Satish Jha had said five miners were rescued and two of them had died. The discrepancy leaves the exact casualty count unclear. The workers are believed to be trapped between the 30th and 32nd support pillars of a mine with 63 such pillars.\n\nPolice have registered a case of negligence against the private operator, which worked under an agreement with state-owned Eastern Coalfields, and two company officials have been arrested. Relatives have gathered at the site and set up makeshift camps, and some have accused the operator of negligence and the authorities of withholding information on the rescue. There have been reports of scuffles with police as patience wears thin.\n\nThe outcome of the rescue effort remains uncertain, and the death toll could rise as crews work through hazardous conditions.",
