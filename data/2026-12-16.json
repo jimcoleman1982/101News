@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "dateFormatted": "Wednesday, December 16, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: House Defense Bill Stalls for Second Time as Congress Races to Finish Business Before Holiday Recess",
+      "summary": "Four House Republicans joined all Democrats on Tuesday to defeat a procedural rule needed to advance the roughly $1.15 trillion National Defense Authorization Act, the second such failure in two weeks. Reps. Tim Burchett of Tennessee, Warren Davidson of Ohio, Thomas Massie of Kentucky and Victoria Spartz of Indiana voted against their leadership. Congress has passed the annual defense policy bill on a bipartisan basis for 65 consecutive years, and that streak is now in jeopardy.\n\nHouse Republican leaders said they would make a long-shot attempt on Wednesday to pass the defense bill and a reauthorization of foreign surveillance powers through a fast-track process. Leaders also pulled the surveillance bill from the floor on Tuesday, which could push the issue into January, when Democrats take control of the House after their midterm victories. Lawmakers are due to leave Washington for the holidays later this week.\n\nSeparately, the House passed the revised Protect College Sports Act by 218 to 205 on Tuesday, less than a week after rejecting an earlier version. The changes, made to win over GOP holdouts, include limits on international athletes, restrictions on coaches' contract buyouts, transfer portal limits and a federal standard for athlete name, image and likeness compensation. The bill returns to the Senate, which faces a tight deadline to approve the amended measure.\n\nThe votes come as Democrats prepare to assume House control. Oversight Committee Democrats said they would use every tool available to pursue additional Jeffrey Epstein files, which they say the White House has covered up. Republicans have framed the intraparty defections as a fight over spending and process.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/elections/2026/midterm-results/house",
+      "sourceCount": 21,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:42 AM MT",
+      "addedAtISO": "2026-12-16T04:42:21.290666-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "U.S. Plans to Send Hundreds of Troops to Guantanamo Bay for Training Amid Cuba Pressure",
+      "summary": "The Pentagon is planning to move potentially hundreds of U.S. servicemembers to the Guantanamo Bay naval base in Cuba for training exercises over the next few weeks, two U.S. officials confirmed to CBS News on Tuesday. NBC News first reported the plan. Officials did not detail the units involved or the exercises planned.\n\nThe move comes as President Trump and Secretary of State Marco Rubio have escalated pressure on Cuba's communist government through an embargo and sanctions that have contributed to an energy crisis on the island, with blackouts, price increases and shortages. In October the U.S. intercepted about $3 million in fuel shipments bound for Cuba. CBS has previously reported that military planners examined options for possible action against Cuba, and that the Army Reserve assessed whether it could supply Southern Command with police, medical and support units within four months.\n\nTrump has repeatedly suggested military action against Cuba is possible. In March he said he could have the honor of taking Cuba, saying he could do anything he wanted with it. At a press conference Tuesday after the G20 summit, he predicted something very positive would happen with Cuba over the next two years.\n\nThe administration has described Cuba as a failed nation. Critics of the pressure campaign argue it deepens humanitarian hardship, while supporters say it is aimed at the Cuban government. The troop deployment is likely to draw scrutiny in Congress.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:42 AM MT",
+      "addedAtISO": "2026-12-16T04:42:21.290666-07:00",
+      "slot": 5
+    },
+    {
+      "category": "business",
+      "headline": "Nvidia CEO Told Lawmakers of More Relationships With Foreign Women; Lutnick Faces Senate Grilling Thursday",
+      "summary": "Nvidia CEO Jensen Huang told lawmakers in a classified briefing last week that he had sexual relationships with more foreign nationals than he had previously acknowledged publicly, The New York Times reported Tuesday. According to people familiar with the briefing, he admitted a relationship with a woman in Taiwan and at least one other foreign woman. The disclosures raise questions about apparent discrepancies with his earlier testimony to congressional committees.\n\nHuang gave bruising public testimony earlier this month before the Senate Banking Committee over Nvidia's chip exports to China. Commerce Secretary Howard Lutnick is scheduled to appear before the same panel on Thursday and is expected to face bipartisan questioning over whether his department ignored chip smuggling that gave China access to advanced technology.\n\nFormer Commerce Secretary Gina Raimondo told PBS NewsHour that Lutnick compromised national security by unwinding Biden-era controls, including allowing sales of Nvidia's H200 chip to China in exchange for a government cut. She said he also dismantled global tracking rules without replacing them, allowing a sophisticated Chinese smuggling network to grow. The Washington Examiner reported Lutnick denied that an attorney who issued a statement on his behalf is his personal lawyer.\n\nThe controversy comes as Presidents Trump and Xi agreed to cooperate on chips, according to Chinese state media, while Congress pushes new export controls.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:42 AM MT",
+      "addedAtISO": "2026-12-16T04:42:21.290666-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Minnesota Charges Immigration Agent Jesus Ochoa With Murder in Alex Pretti Killing",
+      "summary": "Minnesota prosecutors on Tuesday charged federal immigration agent Jesus Ochoa with murder in the January shooting death of Alex Pretti, a Minneapolis nurse. Hennepin County Attorney Mary Moriarty and Minnesota Attorney General Keith Ellison outlined the charges at a news conference. Ochoa was one of the agents who shot Pretti.\n\nThe criminal complaint details the rapid sequence of events in the shooting. Legal analysts note the case confronts one of the toughest challenges for a prosecutor: charging a federal agent for conduct during official duties, which typically invites claims of federal immunity and questions of jurisdiction.\n\nThe case is likely to be contested heavily. Supporters of the charges say they reflect accountability for a fatal shooting, while defenders of federal immigration enforcement have argued agents must be able to act without fear of state prosecution. Further court proceedings are expected to determine whether the case can proceed in state court.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/live/cm5ynpw6k33yt",
+      "sourceCount": 8,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:42 AM MT",
+      "addedAtISO": "2026-12-16T04:42:21.290666-07:00",
+      "slot": 5
+    }
+  ]
+}
