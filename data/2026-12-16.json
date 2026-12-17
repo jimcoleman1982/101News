@@ -3,6 +3,48 @@
   "dateFormatted": "Wednesday, December 16, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Update: Trump and Xi Dinner Yields Chip Cooperation Claim From Beijing as Congress Weighs Export Controls",
+      "summary": "Chinese state media reported that President Donald Trump and Chinese leader Xi Jinping agreed to cooperate on semiconductors during a dinner in Miami on Tuesday, their fourth meeting of the year. Beijing's account also said Trump delivered wins on Taiwan, including Beijing's claims to the island. The Chinese characterization has not been independently confirmed by the White House in the material available.\n\nAfter the dinner, Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The remarks follow the close of the G20 summit, after which Xi stayed behind as the one leader to remain in Florida. The meeting comes as a trade truce between the two countries approaches expiry.\n\nThe comments land as Congress pushes to pass new export controls on advanced chips. The administration is expected to face bipartisan criticism at a key congressional hearing, where lawmakers from both parties have voiced concern about loosening technology access for America's chief strategic rival. Supporters of a more open approach argue that selling lower-end chips can preserve market share and secure trade concessions.\n\nThe gap between Beijing's readout and any U.S. confirmation, along with the congressional hearing, will shape whether the reported chip cooperation translates into policy.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-16T21:08:29.715001-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
+      "headline": "Ossoff Releases Report Alleging Human Rights Abuses at Florida's 'Alligator Alcatraz'; DeSantis Pushes Back",
+      "summary": "Sen. Jon Ossoff, D-Ga., released a 30-page report on Tuesday detailing what his office called \"shocking and severe human rights abuses\" at Florida's now-shuttered immigration detention facility known as \"Alligator Alcatraz.\" The report alleges beatings, denial of medical care and other mistreatment of detainees.\n\nOssoff is demanding answers from Florida Gov. Ron DeSantis, a Republican, over the allegations. DeSantis and Ossoff traded fire over the findings, with the governor's side disputing the characterization of conditions at the facility.\n\nThe facility was a centerpiece of Florida's state-run immigration enforcement efforts and drew sustained criticism from Democrats and rights groups. Republicans have defended it as a necessary part of immigration enforcement. The report adds to scrutiny of detention conditions nationwide and may fuel further congressional oversight demands.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6286185-ossoff-demands-desantis-answers/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-16T21:08:29.715001-07:00",
+      "slot": 21
+    },
+    {
+      "category": "other",
+      "headline": "NTSB Report Says Learjet Hit Ice and Severe Turbulence Before Deadly Florida Crash",
+      "summary": "A new National Transportation Safety Board report said the Learjet that crashed in Florida last month, killing nine people, had turned to avoid the worst of the weather on its original path. The aircraft encountered ice and severe turbulence before the crash.\n\nThe findings come as high winds and dangerous turbulence delayed hundreds of takeoffs on Tuesday, with at least five aircraft declaring mid-flight emergencies because of rough air.\n\nThe investigation is continuing, and the report is preliminary in nature. Investigators will continue examining the crew's decisions, weather information available to the pilots and the aircraft's condition before issuing a final determination of probable cause.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/florida-learjet-crash-ntsb-investigation-pilot-audio-1698d54452daedace565e756e91320c4",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-16T21:08:29.715001-07:00",
+      "slot": 21
+    },
+    {
       "category": "technology",
       "headline": "Trump Administration Launches Initiative to Track How AI Is Changing Jobs",
       "summary": "The Trump administration on Wednesday launched an initiative to monitor how artificial intelligence is reshaping the U.S. economy. The effort is meant to reassure a skeptical public about the technology's potential benefits for workers. AP reported the program is designed to track AI's effects on employment and to address growing public anxiety about job losses.\n\nThe announcement comes as AI policy has become a major political issue. Earlier this week, four state attorneys general sued leading AI labs, and President Trump rejected international AI oversight at the G20 summit. Democrats, who take control of Congress in January, are preparing their own approach: incoming House Speaker Hakeem Jeffries unveiled an \"AI Bill of Rights\" to keep the technology under human control, and 66 House Democrats have urged him to back a Joint Select Committee on AI.\n\nThe administration frames the initiative as evidence that it is attentive to workers' concerns while supporting rapid AI development. Critics, including many Democrats, say monitoring alone falls short of regulation or worker protections. How the data will be collected and published, and whether it will shape policy, has not been fully detailed.",
