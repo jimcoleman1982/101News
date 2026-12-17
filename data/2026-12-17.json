@@ -3,6 +3,48 @@
   "dateFormatted": "Thursday, December 17, 2026",
   "stories": [
     {
+      "category": "technology",
+      "headline": "Anthropic Releases Index of AI-Identified Biological Targets, Offers $100 Million for Follow-Up Research",
+      "summary": "Anthropic released an index of hundreds of biological sequences identified by its Claude AI agents on Thursday. The company said the targets could unlock advances in medicine and science, and it is offering $100 million in funding for researchers who pursue them.\n\nThe company said it used Claude agents to sift through millions of molecular targets and surface research candidates that could lead to new cures. Some of the findings, it said, could even challenge basic assumptions in biology. Anthropic is inviting scientists to explore what it calls \"conjectures\" proposed by the model and to test them through research and experimentation.\n\nThe release is part of a broader push by frontier AI laboratories to show that generative AI can contribute directly to scientific discovery rather than only to commercial software products. The index also puts the model's proposals before outside researchers, who can try to confirm or refute them.\n\nIt is not yet clear how many of the AI-generated conjectures will hold up under laboratory testing. Anthropic's funding is aimed at supporting that follow-up work, and the results of any experiments will determine whether the approach delivers practical medical advances.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "2:08 PM MT",
+      "addedAtISO": "2026-12-17T14:08:17.696931-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
+      "headline": "Democratic Governors Could Complicate Trump's National Guard Deployments",
+      "summary": "A wave of newly empowered Democratic governors could complicate President Trump's National Guard deployments, from the nation's capital to the U.S.-Mexico border, according to Axios. Trump has relied on Republican governors to send troops into Democratic-led cities, expanding the military's role in civilian policing and immigration enforcement.\n\nSix Republican-led states have sent National Guard members to support the deployments. In at least one case, South Carolina, led by a Republican governor, has sent more guardsmen to fill a void left by other contributors. Incoming Democratic governors could withdraw their states' troops or decline to take part, giving the party a new check on the president.\n\nSupporters of the deployments argue they help restore order, assist federal immigration enforcement and protect federal property and personnel. Critics, including many Democratic officials, say using the Guard for domestic policing blurs the line between military and civilian authority and is imposed on communities that did not ask for it.\n\nThe outcome will depend on how many states change hands and whether Republican governors continue to supply troops. The shift in state capitals could test how far the administration can sustain its approach without cooperation from Democratic-led states.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "2:08 PM MT",
+      "addedAtISO": "2026-12-17T14:08:17.696931-07:00",
+      "slot": 14
+    },
+    {
+      "category": "world",
+      "headline": "Former Marine Pilot Daniel Duggan Extradited From Australia to US Over Training Chinese Pilots",
+      "summary": "Daniel Duggan, a 57-year-old former US Marine fighter pilot, has been extradited from Australia to the United States, his wife said Thursday. He is accused of illegally training Chinese fighter pilots in South Africa between 2010 and 2012, in violation of US arms-trafficking laws.\n\nDuggan, an Australian citizen who renounced his US citizenship, was arrested in Orange, New South Wales, in October 2022 at Washington's request. He denies the allegations and faces up to 65 years in prison if convicted. US court documents allege he did not seek US government permission before providing military training to Chinese forces.\n\nHis lawyers argued the alleged conduct was not an equivalent offense under Australian law, a requirement for extradition, and he faces no charges in Australia. Then-Attorney General Mark Dreyfus approved the extradition in 2024, and a Federal Court judge dismissed his challenge in April. His wife, Saffrine Duggan, said Australia's Extradition Act prevents courts from hearing evidence and left them unable to stop the removal.\n\nThe Attorney-General's Department declined to comment on operational matters. The case now moves to US courts, where the family says it hopes he can return to Australia soon.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "2:08 PM MT",
+      "addedAtISO": "2026-12-17T14:08:17.696931-07:00",
+      "slot": 14
+    },
+    {
       "category": "world",
       "headline": "Russia Grooming Vulnerable Teenage Girls to Poison and Kill Ukrainian Soldiers, Police Say",
       "summary": "Ukrainian investigators say Russian security agents have recruited vulnerable teenage girls online to drug and kill Ukrainian soldiers. Police say 60 Ukrainian soldiers have died this way, and seven of the suspects were children at the time. The inquiry began after a 27-year-old soldier, Serhiy, was found strangled in a rented flat in the western city of Rivne earlier this year.\n\nA girl barely 14 was arrested and found to have taken orders from a Russian handler she met on Telegram. Police allege she strangled Serhiy with a phone-charging cable while on a video call with the handler, later identified as a member of Russia's FSB. The handler allegedly used her photo to lure the soldier, who thought he was going on a date, then rented the flat and sent a drug to a post office for her to put in his drink. She had been promised money and had already set fire to a military vehicle two months earlier.\n\nOther cases have emerged. In October a serviceman was reportedly poisoned by a 16-year-old in Kyiv, and in Kharkiv a Colombian national serving with the Ukrainian National Guard was killed by two underage girls, again allegedly directed by a Russian agent over video call. Sabotage involving minors is not new in this war, and Russia's FSB says eight minors aged 14 to 17 carried out crimes such as arson this autumn under an adversary's influence, but recruiting children online to kill appears to be a recent development.\n\nThe girl's lawyer said the handler communicated with her for hours daily, giving her gifts and attention until she saw him as the most important person in her life. Forensic psychologist Anna Kozlova said recruiters understand juvenile psychology well and exploit it skilfully.",
