@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-17",
+  "dateFormatted": "Thursday, December 17, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Philippine Senate Convicts Vice President Sara Duterte, Removing Her From Office and Barring Her From Politics",
+      "summary": "The Philippine Senate on Thursday convicted Vice President Sara Duterte of violating the constitution, removing her from office and barring her from politics for life. She is the highest elected official in the country's history to be unseated through impeachment. Bloomberg reported that the conviction centered on allegations that she amassed unexplained wealth.\n\nDuterte comes from one of the Philippines' most powerful political families. Her father, former President Rodrigo Duterte, led the country for six years, and the family has long been a dominant force in national politics. The lifetime ban ends her ability to run for any office, including the presidency, which she had been widely seen as positioned to seek.\n\nThe verdict is expected to reshape the Philippine political landscape ahead of the next national election cycle and to deepen the rift between the Duterte camp and the administration of President Ferdinand Marcos Jr. Supporters of Duterte have characterized the proceedings as politically motivated, while backers of the impeachment say the case concerned accountability for public funds. Details on any potential legal challenge to the ruling were not immediately available.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/duterte-poised-to-be-ousted-as-philippine-vice-president-barred-from-politics",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2026-12-17T03:54:33.544000-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Iran Conflict Continues as Leaders Weigh Exit Options and Oil Prices Ease",
+      "summary": "The US-Israel war with Iran remains unresolved, with analysts saying none of the choices facing Iran's leaders offers a clear path to victory. BBC coverage this week asked whether either side has an exit strategy after renewed strikes. Bahrain said it was attacked by Iran for the second time in three days, following a US air strike on the Iranian island of Qeshm in the Gulf on Tuesday.\n\nThe United States and Iran remain locked in a standoff over the Strait of Hormuz, a key route for global energy shipments. Benchmark oil prices fell after developments in the US and Israel prompted hopes of easing hostilities, though petrol and diesel prices remain well above pre-conflict levels. A sharp drop in liquefied natural gas supplies from the Middle East has also pushed up fuel bills in Europe.\n\nInside Iran, leaders have warned citizens that this winter will be harder because of US attacks on the country's gas infrastructure. The funeral of Ayatollah Khamenei has underscored how much the country's leadership has changed, raising questions about what the new leadership wants. The international nuclear watchdog also said it has never been able to visit a uranium enrichment plant at Isfahan that Iran announced more than a year ago.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 7,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2026-12-17T03:54:33.544000-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Putin Tells G20 Russia Is Open to Ukraine Settlement; Zelensky Says Trump Is 'Taking Russia's Side'",
+      "summary": "Russian President Vladimir Putin told the world's top economies that Moscow is open to a peaceful settlement with Ukraine, drawing criticism from European leaders. The message came as the G20 summit in Miami wrapped up. Ukrainian President Volodymyr Zelensky said remarks by President Trump at the summit showed he was \"taking Russia's side.\"\n\nOn Wednesday, Trump thanked Putin, Zelensky and special envoys Steve Witkoff and Jared Kushner for the largest prisoner swap of the war. He said that over two days, 2,004 prisoners of war were exchanged, calling it \"a beautiful day for thousands of families in Ukraine and Russia.\"\n\nThe exchange has been welcomed as a humanitarian step, but the diplomatic picture remains divided. Supporters of the administration's approach say direct engagement with Moscow is producing concrete results, while European governments and Kyiv argue that Putin's openness to talks has not been matched by concessions on the battlefield or at the negotiating table. Whether the prisoner swap leads to broader negotiations remains unclear.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2026-12-17T03:54:33.544000-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Jeffries Fends Off Left-Wing Challenge as House Democrats Settle Leadership Dispute",
+      "summary": "Speaker-designate Hakeem Jeffries of New York appears to have defused an effort by the party's left flank to challenge his leadership, according to Axios. Critics who had sought to pressure him ended up accepting a deal that required him to give up little. One moderate Democrat said the left \"had this play to kill the king and they missed,\" adding, \"All they did was shoot themselves.\"\n\nThe outcome sets Jeffries up for a strong start to his speakership, as Democrats prepare to take control of the House. Progressives and members aligned with the Democratic Socialists of America had been seen as a potential bloc that could complicate his tenure, but the reporting suggests that threat has weakened before the new Congress convenes.\n\nThe story is being covered across the spectrum. Fox News frames it as evidence of internal Democratic turmoil, while Democratic leadership allies describe it as proof of party unity and discipline. How durable the truce proves will depend on votes on spending, oversight and immigration once the new majority is seated.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/17/house-democrats-left-dsa-bloc-jeffries-speaker",
+      "sourceCount": 5,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2026-12-17T03:54:33.544000-07:00",
+      "slot": 5
+    }
+  ]
+}
