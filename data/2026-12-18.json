@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-18",
+  "dateFormatted": "Friday, December 18, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: Lutnick Grilled by Senators on Nvidia Chip Smuggling as Top Democrat Opens Probe of DOJ, FBI",
+      "summary": "Commerce Secretary Howard Lutnick faced sharp questioning from senators of both parties at a Senate Banking Committee hearing on Thursday over how advanced Nvidia AI chips ended up in China. Senators pressed him on why the administration did not act sooner against suspected smuggling and on whether his department's policy decisions benefited his family or his former firm. Lutnick defended his handling of chip export controls but was criticized for placing blame on others, including officials inside and outside his department.\n\nAt the hearing, Lutnick said Alice Huang could face federal indictment very soon, while Deputy Attorney General Todd Blanche said charges would come if appropriate. Republican Sen. Jim Banks, a vocal critic of both Nvidia and the administration, asked why officials did not move earlier and whether Nvidia CEO Jensen Huang should face scrutiny from federal investigators. Democratic Sen. Andy Kim also pressed Lutnick, and senators signaled that their investigation into export-control policy is far from over.\n\nSeparately, a top Democratic lawmaker announced a new inquiry into whether the Justice Department and FBI suppressed or shielded Nvidia's CEO in the chip-smuggling case. The administration and its allies have denied wrongdoing, while Democrats argue the episode shows political favoritism and weak enforcement. The bipartisan nature of the criticism leaves open further hearings, document demands and possible charges in the coming weeks.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
+      "sourceCount": 13,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:28 AM MT",
+      "addedAtISO": "2026-12-18T03:28:52.582453-07:00",
+      "slot": 5
+    },
+    {
+      "category": "business",
+      "headline": "Bank of Japan Raises Rate to 1.5%, Its Third Hike of the Year",
+      "summary": "The Bank of Japan raised its policy rate to 1.5% from 1.25% on Friday, its third increase this year following hikes in June and September. It is the first time in 37 years the central bank has raised borrowing costs three times in a single calendar year. The decision, widely expected by markets, passed on a 7-2 vote of the board.\n\nThe bank has been lifting rates since 2024, when the rate stood at minus 0.1%, and has now hiked seven times as it exits a decades-long ultra-low-rate strategy. Inflation has hovered consistently above the 2% target, driven in part by a surge in global energy prices following the Iran war. In its statement, the bank said Japan's economy has recovered moderately, though with some weakness partly due to the situation in the Middle East, and flagged risks from AI-related demand and rising energy and semiconductor prices.\n\nGovernor Kazuo Ueda said the bank would keep making appropriate decisions based on conditions such as wages and that the direction of policy is toward further increases, though timing and pace are not set. The move follows the US Federal Reserve's decision earlier this month to raise rates and signal more increases next year. Because investors have long borrowed in yen to invest in higher-yielding assets, Japanese rate changes carry implications for global markets, and a higher rate is also seen as a way to support the weak yen.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:28 AM MT",
+      "addedAtISO": "2026-12-18T03:28:52.582453-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Luigi Mangione to Be Sentenced Friday in Killing of UnitedHealthcare Executive",
+      "summary": "Luigi Mangione is scheduled to be sentenced Friday morning in federal court in New York for the December 2024 killing of UnitedHealthcare executive Brian Thompson. He pleaded guilty in August to stalking and cyberstalking charges, both of which carry potential life sentences. At that hearing he said: \"I shot Mr Thompson in Manhattan and he died.\"\n\nProsecutors have asked US District Judge Margaret Garnett to impose life in prison, arguing in a filing that the case is about a murder carried out after months of planning, not the defendant's own pain. They included Mangione's writings and a letter from Thompson's widow, Paulette Thompson, who wrote that her sons lost their father. The defense proposed 25 years in an 81-page memo, citing Mangione's chronic, debilitating pain as relevant to sentencing factors while saying it does not excuse his conduct. The US Probation Office recommended 24 to 30 years.\n\nThe sentencing closes one chapter of a case that dominated headlines for two years and became a flashpoint in the national debate over healthcare costs. Mangione still faces separate New York state murder and weapons charges, with a trial slated for next year, though his attorneys are seeking to have that case dismissed.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:28 AM MT",
+      "addedAtISO": "2026-12-18T03:28:52.582453-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Ukraine Strikes Crimea Bridge Again a Month After Collapse of Road Section",
+      "summary": "Ukraine attacked the Kerch Strait bridge linking Russia to occupied Crimea, according to Sergei Aksyonov, the Russian-installed head of the region. Russia's transport ministry said no injuries were reported and that services were temporarily suspended, with specialists inspecting the structure and traffic expected to resume within hours. Ukraine had not commented, and the extent of the damage is unclear.\n\nThe strike comes a month after Ukraine destroyed the road section of the 12-mile bridge, built after Russia's 2014 annexation and opened by Vladimir Putin in 2018. That attack unfolded over several days beginning November 16, culminating in the collapse of a major road span on November 17. Putin pledged to retaliate, while Kremlin spokesman Dmitry Peskov said the bridge would be rebuilt even better. The bridge is a vital route for moving troops, fuel and weapons between Crimea and southern Ukraine and was previously damaged in 2022 and 2023.\n\nThe renewed attack comes a week before a temporary Russia-Ukraine ceasefire is due to take effect over Christmas and New Year, and amid US-led diplomatic efforts that included a prisoner exchange this week.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:28 AM MT",
+      "addedAtISO": "2026-12-18T03:28:52.582453-07:00",
+      "slot": 5
+    }
+  ]
+}
