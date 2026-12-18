@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Update: Blanche Says Justice Department Will Fight Epstein Legislation in Court After Trump Veto",
+      "summary": "Attorney General Todd Blanche said in a wide-ranging interview with reporters that the Justice Department will contest the Epstein Files Transparency Act II in court, offering a sweeping defense of the department he leads. His remarks came a day after President Trump vetoed the bill, which would require greater disclosure of Justice Department files on Jeffrey Epstein. The House planned an override vote on Thursday, which requires a two-thirds majority in both chambers.\n\nThe bill, introduced by Massachusetts Democrat Jim McGovern as H.R. 185, passed the House 419 to 4 on December 1 and cleared the Senate by unanimous consent the next day. Its provisions include requiring the department to explain the justification for redactions and ensuring victims can obtain full, unredacted records of anything involving themselves. The veto therefore sets the White House against near-unanimous congressional support.\n\nReaction has split in notable ways. Some Republicans criticized the veto sharply: Tennessee Rep. Tim Burchett described his reaction as \"disgust\" and said, \"We don't need to be protecting pedophiles.\" Right-leaning commentators such as National Review argued the veto was politically self-damaging, noting that Trump and Vice President JD Vance had promised on the 2024 campaign trail to release Epstein material. Administration defenders have argued that earlier document releases produced little new and that public expectations of an \"Epstein list\" are unrealistic. Democrats have framed the veto as an effort to shield powerful people.\n\nThe override vote and any Senate action will determine whether the bill becomes law over the president's objection. If it does, the Justice Department's stated plan to fight it in court would set up a separation-of-powers dispute over what the executive branch must disclose.",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/17/blanche-says-interview-doj-will-fight-epstein-legislation-court/",
+      "sourceCount": 21,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-17T21:08:21.150749-07:00",
+      "slot": 21
+    },
+    {
+      "category": "world",
+      "headline": "Seven Missing After Saudi-Linked Tanker Hit Off Djibouti, Houthi Attack Suspected",
+      "summary": "Seven people are missing and 19 have been rescued after a fire broke out aboard the Dominica-flagged, Saudi-linked tanker Lilac in the Gulf of Aden, Djibouti's finance minister Ilyas Dawaleh said. The vessel had unloaded its cargo at the port of Djibouti and was sailing in international waters toward Fujairah in the United Arab Emirates, with 23 sailors and three security personnel aboard. Dawaleh said the cause was unknown.\n\nIndia said the ship was attacked on Wednesday and that two of the missing are Indian nationals. The UK Maritime Trade Operations centre reported a tanker was hit by a projectile about 33 nautical miles northeast of the port, causing multiple casualties and the vessel's sinking. The Indian Navy, Djibouti's navy and coastguard, and French forces based in Djibouti are taking part in the search and rescue.\n\nA maritime security analyst told AFP the tanker was likely attacked by Yemen's Iran-backed Houthi movement, which controls territory overlooking the Bab al-Mandab Strait. The Houthis announced a \"maritime embargo\" on Saudi Arabia in July and threatened Saudi-linked ships. The Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run conglomerate.\n\nIndia's foreign ministry called the continuing attacks on commercial shipping \"deeply worrisome\" and urged that free navigation be restored. The incident adds to shipping risks in a region already strained by the wider Iran conflict.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-17T21:08:21.150749-07:00",
+      "slot": 21
+    },
+    {
+      "category": "business",
+      "headline": "New York City Council Passes Bill Barring Amazon From Using Outside Delivery Contractors",
+      "summary": "The New York City Council passed the Delivery Protection Act 48 to 8 on Thursday, prohibiting Amazon from hiring outside companies to deliver its goods unless they meet the law's requirements. The measure restricts outsourcing of package deliveries to third-party contractors that do not comply with its standards.\n\nAmazon had warned for several weeks that the move would raise prices for consumers and cost jobs. The company said it works with 40 delivery companies that collectively employ more than 5,000 people, and that it has used a network of independent contractors during busy periods such as Christmas for more than a decade.\n\nSupporters framed the bill as a worker-protection measure, while critics, including right-leaning outlets covering the vote, described it as controversial and a threat to a delivery model that keeps costs down. Possible legal challenges and the bill's implementation timeline remain to be seen, and the law could influence similar proposals in other cities.",
+      "source": "National Review",
+      "url": "https://www.nationalreview.com/news/new-york-city-passes-controversial-bill-restricting-amazon-deliveries",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-17T21:08:21.150749-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
       "headline": "Update: Census Bureau Reports Net Immigration Negative for First Time Since the 1930s",
       "summary": "The U.S. Census Bureau reported Thursday that more people left the country than arrived over the past year, making net international migration negative for the first time since the Great Depression. The finding marks a sharp reversal from recent years, when immigration was the main driver of U.S. population growth.\n\nThe figures arrive amid an administration campaign of stepped-up immigration enforcement, deportations and restrictions on legal entry. Supporters of the administration's approach have pointed to falling border crossings and rising departures as evidence that its policies are working. Critics, including many Democrats and business groups, warn that shrinking immigration could worsen labor shortages, slow economic growth and strain an aging workforce.\n\nDemographers note that net-negative migration, combined with a low birth rate, could slow overall population growth significantly. The Census Bureau's estimates feed into decisions on federal funding and, eventually, congressional apportionment, so the trend carries long-term political and economic consequences. The report was covered by The New York Times and The Washington Times, which framed its implications differently along familiar partisan lines.\n\nThe data is expected to feed into the debate over immigration policy and labor-market needs as Congress and the administration weigh further changes. Economists will be watching whether the decline persists and how it affects sectors that rely heavily on immigrant labor, including agriculture, construction and health care.",
       "source": "New York Times",
