@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "dateFormatted": "Saturday, December 19, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Japan Approves Record Defense Spending Boost, Names China Its 'Greatest Strategic Challenge'",
+      "summary": "Japan's government has approved a five-year defense plan totaling 66.3 trillion yen (about 321 billion pounds), a 54% increase over the current 2022 plan. The plan is part of a broader overhaul of the national security strategy. It would bring total security-related spending to 3% of GDP by 2031, up from the current 2%, which was itself roughly double the preceding level.\n\nPrime Minister Sanae Takaichi said the move came from a \"strong sense of crisis\" and that existing strategies \"no longer safeguard Japan's national interests in a rapidly changing world.\" The plan sets a target of producing 75% of Japan's weapons domestically and prioritizes combat drones and artificial intelligence. It also warns the public of possible wartime shortages of daily necessities and fuel, and says the government will discuss acquiring nuclear-powered submarines. Takaichi said Tokyo had not changed its \"basic stance\" on its three non-nuclear principles.\n\nThe document names China as Japan's \"greatest strategic challenge.\" Beijing responded by accusing Tokyo of threatening regional peace and violating its pacifist postwar constitution. Relations have been tense since Takaichi said last year that a Chinese attack on Taiwan could constitute an existential threat to Japan. The build-up is Japan's largest since World War Two and responds to growing threats from Russia, North Korea and China, as well as deepening military cooperation among the three.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-19T05:08:00.599703-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Hegseth Outlines 'Bibles, Babies, Borders and Bullets' Vision at Turning Point USA Conference",
+      "summary": "Defense Secretary Pete Hegseth used a Friday appearance at Turning Point USA's AmericaFest conference in Phoenix to lay out his vision for the country, which he summarized as \"Bibles, babies, borders and bullets.\" The speech ran nearly 25 minutes and did not mention the ongoing Iran war. The Hill noted he addressed the crowd more like a political candidate than a Pentagon chief.\n\nAccording to The Guardian, Hegseth also criticized transgender rights and called a university education \"a scam.\" The audience consisted largely of supporters of the late Charlie Kirk, the conservative activist who founded the organization.\n\nSupporters of Hegseth view such appearances as an unapologetic defense of traditional values and a strong national defense, and as a message that resonates with the administration's base. Critics, including the Guardian's coverage, characterized the remarks as eccentric and questioned whether a sitting defense secretary should deliver overtly political and religious rhetoric, particularly while the US is engaged in a conflict with Iran. The Pentagon has not signaled any change in his public schedule.",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/defense/6292235-pentagon-sec-religious-rhetoric-speech/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-19T05:08:00.599703-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Fiji Extends National State of Disaster as Record El Niño Drought Deepens",
+      "summary": "Fiji has extended its nationwide state of disaster for another 30 days, through January 16, as the strongest El Niño on record fuels a severe drought across the South Pacific. Prime Minister Sitiveni Rabuka announced the extension Friday after cabinet approved it on the advice of the National Disaster Risk Management Council. The government said the drought has \"reached crisis thresholds\"; the original declaration was made on November 18.\n\nWater supplies are under growing strain. More than 65% of monitored sources are at critical levels, and 29 of 44 monitored sources are under \"significant pressure,\" up from 19 in early November. The town of Ba recorded no rain in November, a first since 1914. Rabuka said the Fiji Meteorological Service expects below-normal rainfall through February, with significant relief unlikely before March 2027.\n\nThe government is fast-tracking water treatment and desalination units and expanding emergency water deliveries to communities. Farmers describe unprecedented conditions during what should be the wet season. Tonga declared a national state of disaster last month and the Solomon Islands has reported water shortages. The El Niño has also contributed to fires in Indonesia, drought in Central America and flooding in western South America.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-19T05:08:00.599703-07:00",
+      "slot": 5
+    },
+    {
+      "category": "other",
+      "headline": "Dune: Part Three Premiere Cancelled in China After Costume Designer's Dalai Lama Remark",
+      "summary": "The Chinese distributor of Dune: Part Three, Legendary East, apologized after the film's Beijing premiere was cancelled over comments by costume designer Jacqueline West. In a W magazine interview published December 11, West said an outfit worn by Timothée Chalamet was inspired by the Dalai Lama, whom Beijing condemns as a separatist. The distributor called it her \"personal artistic interpretation\" that does not reflect the film's stance.\n\nCinemas in Beijing, Shanghai and Shenzhen told the BBC that all of this weekend's advance screenings were cancelled and tickets refunded, though none gave a reason. The Hollywood Reporter, citing unnamed sources, said regulators told cinemas that a \"red line\" had been crossed. A Weibo hashtag about the cancellations reportedly reached the top of the trending list before vanishing. Director Denis Villeneuve had been due to travel to China for the premiere events, which were scheduled for Monday and Tuesday.\n\nThe official Chinese release is set for December 31, and tickets remain on sale. Legendary East said it was \"actively communicating with relevant parties\" to finalize arrangements and that it respects China's laws and audience sentiments. The episode illustrates the sensitivities Hollywood studios face in the Chinese market, where Beijing is highly sensitive to any recognition of the Dalai Lama, who fled Tibet in 1959.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "5:08 AM MT",
+      "addedAtISO": "2026-12-19T05:08:00.599703-07:00",
+      "slot": 5
+    }
+  ]
+}
