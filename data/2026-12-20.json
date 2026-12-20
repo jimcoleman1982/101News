@@ -3,6 +3,34 @@
   "dateFormatted": "Sunday, December 20, 2026",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Update: Senate Wraps 119th Congress With Overnight Votes on Spy Powers, Health Care and Chip Export Controls",
+      "summary": "Senators worked through the night into early Sunday to conclude the Republican-led 119th Congress, passing several major bills and confirming a group of controversial nominees that were among President Trump's highest priorities for the lame-duck session. Democrats take control of the chamber in January, meaning Trump will face a fully Democratic-controlled Congress for the first time as president.\n\nAmong the measures passed, the Senate approved 73-25 a House-brokered bill renewing Section 702 of the Foreign Intelligence Surveillance Act, the warrantless surveillance authority, in exchange for greater detail on the administration's use of Justice Department settlement funds. Senators also passed bipartisan health legislation boosting price transparency, protecting physician pay and reforming pharmacy middlemen, sending it to the president's desk. By unanimous consent, they approved an export controls package of bills aimed at cracking down on China's access to advanced AI chips, and they adopted a rule banning sexual relationships between senators and their staff, proposed by Sens. Katie Britt and Adam Schiff.\n\nThe chip measures follow the Nvidia smuggling scandal and Commerce Secretary Howard Lutnick's Thursday testimony before the Senate Banking Committee. Banking Chair Tim Scott said on NBC's Meet the Press he was unsure Lutnick offered the whole truth, while Sen. John Kennedy said on CBS that Lutnick is likely to be asked back to testify, adding that he is good at dodging and weaving but that lawmakers will find out what happened. Democrat Andy Kim said he hopes Lutnick is out of a job by the new year, accusing the administration of selling out national security.\n\nThe Commerce Department has not been quoted in the available reporting responding to the senators' remarks. Lawmakers from both parties have signaled that oversight of the chip export episode will continue into the next Congress.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/",
+      "sourceCount": 9,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "1:33 PM MT",
+      "addedAtISO": "2026-12-20T13:33:47.523965-07:00",
+      "slot": 14
+    },
+    {
+      "category": "politics",
+      "headline": "Supreme Court Hires Outside Counsel in Fight With Justice Department Over Dobbs Leak Probe",
+      "summary": "The Supreme Court has retained outside counsel Beth Wilkinson as it moves to limit a Justice Department investigation into the leak of the draft opinion in Dobbs v. Jackson Women's Health Organization, which overturned Roe v. Wade, according to a New York Times report. The step escalates an unusual legal tug-of-war between the nation's highest court and the executive branch.\n\nThe draft opinion was published in 2022, and the court's own internal inquiry did not publicly identify the leaker. The new federal investigation has raised questions about how far the Justice Department can reach into the court's internal records and personnel, and about separation-of-powers limits on such an inquiry.\n\nSupporters of the investigation argue the leak was a serious breach of the court's confidentiality and that those responsible should be identified. Critics, including some legal observers, worry that an executive branch probe of the judiciary's internal deliberations sets a troubling precedent. The court has not publicly detailed its legal position, and it is unclear what specific limits Wilkinson will seek.\n\nThe dispute is expected to play out in negotiations or filings in the coming weeks, and could test where the executive branch's investigative authority ends when it confronts the court itself.",
+      "source": "The Hill",
+      "url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+      "sourceCount": 7,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "1:33 PM MT",
+      "addedAtISO": "2026-12-20T13:33:47.523965-07:00",
+      "slot": 14
+    },
+    {
       "category": "world",
       "headline": "Jordan Executes Nine Men, Including Three Convicted in Deadly Church Shooting",
       "summary": "Jordan executed nine men at dawn on Sunday, including three convicted of carrying out the October 23 mass shooting at a Greek Orthodox church in Karak governorate. That attack killed 10 people and wounded dozens who had gathered for a Christian funeral. Government spokesman Mohammad al-Momani said the executions covered five separate cases, making it the country's largest mass execution since 15 people were put to death in March 2017.\n\nThe three men, two Jordanian brothers and their brother-in-law, were convicted of committing terrorist acts, possessing weapons, promoting the ideas of a terrorist organization and conspiracy. They fled the scene of St George's church in the village of Hmoud but were arrested three days later after a shootout in an abandoned house, in which all three were wounded. They were sentenced to death by hanging last month. Among the six others executed was a man convicted over a 2016 car bomb attack near the Syrian border at Rukban, which killed seven Jordanian soldiers.\n\nIt remains unclear why the attackers chose that church. King Abdullah II vowed after the attack that it would be met with the harshest retaliation. A week later, Jordan struck what it called terrorist organizations in Syria's southern Daraa province, and Syrian health officials said five civilians were killed. Jordan said it had coordinated with Damascus, which said it had not been notified in advance.\n\nKarak is home to a sizeable Christian community in the Muslim-majority kingdom, and the attack was among the deadliest on Christians in Jordan in years.",
