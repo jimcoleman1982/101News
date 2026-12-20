@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Senate confirms Nicole Saphier as surgeon general, ending nearly two-year vacancy",
+      "summary": "The Senate confirmed Nicole Saphier as surgeon general on Sunday by a 50-47 vote, filling a post that had been vacant for nearly two years after the chamber rejected earlier nominees. Saphier is director of breast imaging at Memorial Sloan Kettering Cancer Center-Monmouth and a former Fox News contributor. She was one of 103 Trump nominees confirmed in a rushed weekend slate before the Republican-controlled Congress expires.\n\nThe package also included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission and five U.S. attorneys. Not every nomination succeeded. Seven Republican senators, including Susan Collins, Lisa Murkowski, Thom Tillis and Roger Wicker, voted against Nate Morris, Trump's pick for ambassador to Colombia, following his attacks on Sen. Mitch McConnell. Eric Ueland's nomination as comptroller general of the GAO was sunk after Democrats warned it was an attempt to weaken the agency and Tillis spoke out against it. The Senate also rejected Trump's Federal Trade Commission pick, giving Democrats a chance to return the agency to a bipartisan commission next year.\n\nThe annual $1.15 trillion defense authorization bill failed in the Senate after Democrats and the White House could not agree on language about presidential authority over military operations against Iran. Sen. John Kennedy said Trump did not approve of the Democratic language, while Sen. Bernie Sanders said he would not apologize for voting against the bill. The Senate also passed a short-term FISA renewal, chip export controls and a college sports bill, and adopted a rule barring sexual relationships between senators and staff. Democrats take control of Congress in two weeks.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+      "sourceCount": 15,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:27 PM MT",
+      "addedAtISO": "2026-12-20T16:27:54.339197-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "Iran ramps up tanker attacks in Strait of Hormuz, with eight vessels hit in 24 hours",
+      "summary": "Iran has intensified attacks on tankers in the Strait of Hormuz, with eight vessels reportedly hit in the past 24 hours, according to Fox News chief foreign correspondent Trey Yingst, who reported on the attacks Sunday on Fox News Sunday. The strait is one of the world's most important oil shipping routes.\n\nThe attacks come amid the U.S.-Israeli war with Iran, which began in February and has become a source of deep division in American politics, including within the conservative movement. A U.S. naval blockade and natural gas shortages are straining Iran's energy supply heading into winter. Iran's Cabinet approved closing all government offices nationwide on Tuesday to save energy, state TV reported.\n\nThe war also stalled the annual defense authorization bill in the Senate, where Democrats and the White House could not agree on language about Trump's authority over military operations against Iran. Fars News Agency separately reported that a pickup truck explosion near Tehran killed two people, claiming it was a targeted assassination, though a local governor urged caution. Further details on the vessels hit, casualties and any U.S. response were not immediately available.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/video/6409957725112",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:27 PM MT",
+      "addedAtISO": "2026-12-20T16:27:54.339197-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Rubio says a free Cuba will not come overnight as Trump hints at regime change",
+      "summary": "Secretary of State Marco Rubio said Saturday that a free Cuba would not happen overnight but that the Trump administration will do everything it can to accelerate change on the island. Speaking on Lara Trump's program, he called Cuba a failed state and said change would be a process rather than a singular event, unlike in Venezuela, since the Cuban system has been in place for 60 to 70 years.\n\nRubio said the Cuban government wants to open its economy just enough to survive without empowering people to the point of losing control. He said the challenge is to convince or compel Havana to allow citizens to own businesses and challenge the political system. His remarks followed Friday's announcement of new sanctions on five people and 11 organizations tied to Cuba's economy.\n\nPresident Trump, speaking to reporters Friday, hinted at regime change without detailing plans. He said some governments are going to topple and will not have a choice, and predicted something very dramatic and positive would happen with Cuba within two years. Supporters of the approach say sustained pressure is needed to end decades of communist rule, while critics of such measures, including some outside commentators, have questioned the effectiveness and humanitarian cost of sanctions and military pressure.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:27 PM MT",
+      "addedAtISO": "2026-12-20T16:27:54.339197-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
       "headline": "Update: Senate Wraps 119th Congress With Overnight Votes on Spy Powers, Health Care and Chip Export Controls",
       "summary": "Senators worked through the night into early Sunday to conclude the Republican-led 119th Congress, passing several major bills and confirming a group of controversial nominees that were among President Trump's highest priorities for the lame-duck session. Democrats take control of the chamber in January, meaning Trump will face a fully Democratic-controlled Congress for the first time as president.\n\nAmong the measures passed, the Senate approved 73-25 a House-brokered bill renewing Section 702 of the Foreign Intelligence Surveillance Act, the warrantless surveillance authority, in exchange for greater detail on the administration's use of Justice Department settlement funds. Senators also passed bipartisan health legislation boosting price transparency, protecting physician pay and reforming pharmacy middlemen, sending it to the president's desk. By unanimous consent, they approved an export controls package of bills aimed at cracking down on China's access to advanced AI chips, and they adopted a rule banning sexual relationships between senators and their staff, proposed by Sens. Katie Britt and Adam Schiff.\n\nThe chip measures follow the Nvidia smuggling scandal and Commerce Secretary Howard Lutnick's Thursday testimony before the Senate Banking Committee. Banking Chair Tim Scott said on NBC's Meet the Press he was unsure Lutnick offered the whole truth, while Sen. John Kennedy said on CBS that Lutnick is likely to be asked back to testify, adding that he is good at dodging and weaving but that lawmakers will find out what happened. Democrat Andy Kim said he hopes Lutnick is out of a job by the new year, accusing the administration of selling out national security.\n\nThe Commerce Department has not been quoted in the available reporting responding to the senators' remarks. Lawmakers from both parties have signaled that oversight of the chip export episode will continue into the next Congress.",
       "source": "The Hill",
