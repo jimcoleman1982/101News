@@ -3,6 +3,48 @@
   "dateFormatted": "Sunday, December 20, 2026",
   "stories": [
     {
+      "category": "world",
+      "headline": "Update: Ukraine Strikes Crimean Bridge for Second Time in Days as Russian Attacks Kill Four in Zaporizhzhia",
+      "summary": "Ukraine launched another significant drone and missile attack on the Kerch Bridge, the only structure connecting Russia to the occupied Crimean Peninsula, on Saturday night. Russian officials said it was the second attack on the key crossing in days. Services across the bridge were suspended while officials inspected the structure for damage.\n\nRussian attacks on Ukrainian cities, including Zaporizhzhia in the southeast, killed at least four people and wounded 65, according to Ukrainian officials and President Volodymyr Zelenskyy. Destroying the bridge, which is prized by Russian President Vladimir Putin, has long been one of Ukraine's main military objectives. The latest strikes come less than a week before a temporary holiday ceasefire is scheduled to begin.\n\nSeparately, the New York Times reported that an explosives factory in Serbia, where 16 people died and more than 1,700 were injured in a series of blasts last weekend, appeared on a Russian intelligence list of potential targets, according to people briefed on the matter. Serbia has sought international help with its investigation.\n\nThe new strikes raise questions about whether the holiday truce will hold and how Moscow will respond to renewed pressure on its main supply link to Crimea. Neither side has indicated it will scale back operations before the ceasefire takes effect.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/world/europe/ukraine",
+      "sourceCount": 9,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-20T21:08:03.557986-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
+      "headline": "Ohio Supreme Court Upholds State Ban on Gender-Affirming Care for Minors",
+      "summary": "The Ohio Supreme Court on Saturday upheld the state's ban on gender-affirming care for minors, overturning a lower-court ruling that had found it unconstitutional. The 6-1 decision, written by Justice Pat DeWine for the Republican majority, held that while citizens may have a right to access health care, the state retains authority to decide what care is legal.\n\nHouse Bill 68 bars doctors from prescribing hormone therapy or puberty blockers to patients under 18 for gender transitions, prohibits transition surgeries for minors, and bars transgender girls and women from girls' and women's school and college sports teams. Two trans youth and their parents sued in 2024, and an appeals court struck down the medication provision under the state Constitution's due process and health care guarantees. The Supreme Court had allowed the law to take effect while the appeal proceeded.\n\nThe ACLU of Ohio, which represented the plaintiffs, called the ruling devastating. Chief legal officer Freda Levenson said families and their doctors, not politicians, should decide what is right for transgender youth. Aaron Baer of the Center for Christian Virtue, which filed a brief supporting the state, called it a major victory for common sense and for the children of Ohio.\n\nRepublican Gov. Mike DeWine, the justice's father, vetoed the bill in December 2023 after visiting children's hospitals, but lawmakers overrode him. At least 27 states have adopted laws restricting or banning such care, and the U.S. Supreme Court upheld a similar Tennessee ban last year.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-20T21:08:03.557986-07:00",
+      "slot": 21
+    },
+    {
+      "category": "world",
+      "headline": "Update: Iranian Commander Says US Warships Are 'Highly Vulnerable' as Tanker Attacks Continue",
+      "summary": "Maj. Gen. Mostafa Izadi, deputy commander of Iran's Revolutionary Guard, warned Sunday that U.S. warships in the Middle East are highly vulnerable because they lack access to regional ports. He said Iran's military reach now extends more than 600 kilometers beyond the region, in remarks carried by the Mehr News Agency.\n\nIranian state television also aired what it said was first-time footage of IRGC speedboats laying sea mines at night in the Strait of Hormuz. Attacks on vessels continued Sunday near southern Iraq. The UK Maritime Trade Operations center received a distress report from a tanker struck by an unknown projectile about 22.5 nautical miles south of Al Faw, and Iraqi officials said a drone hit the Marshall Islands-flagged tanker SHT2 near Basra.\n\nThe Washington Institute for Near East Policy counts 14 vessels struck since Dec. 13. U.S. Central Command has said American forces are blockading ships entering and leaving Iranian ports. The war between the U.S., Israel and Iran began in February, and the threats add to concern over shipping and energy supplies in the Gulf.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-20T21:08:03.557986-07:00",
+      "slot": 21
+    },
+    {
       "category": "politics",
       "headline": "Senate confirms Nicole Saphier as surgeon general, ending nearly two-year vacancy",
       "summary": "The Senate confirmed Nicole Saphier as surgeon general on Sunday by a 50-47 vote, filling a post that had been vacant for nearly two years after the chamber rejected earlier nominees. Saphier is director of breast imaging at Memorial Sloan Kettering Cancer Center-Monmouth and a former Fox News contributor. She was one of 103 Trump nominees confirmed in a rushed weekend slate before the Republican-controlled Congress expires.\n\nThe package also included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission and five U.S. attorneys. Not every nomination succeeded. Seven Republican senators, including Susan Collins, Lisa Murkowski, Thom Tillis and Roger Wicker, voted against Nate Morris, Trump's pick for ambassador to Colombia, following his attacks on Sen. Mitch McConnell. Eric Ueland's nomination as comptroller general of the GAO was sunk after Democrats warned it was an attempt to weaken the agency and Tillis spoke out against it. The Senate also rejected Trump's Federal Trade Commission pick, giving Democrats a chance to return the agency to a bipartisan commission next year.\n\nThe annual $1.15 trillion defense authorization bill failed in the Senate after Democrats and the White House could not agree on language about presidential authority over military operations against Iran. Sen. John Kennedy said Trump did not approve of the Democratic language, while Sen. Bernie Sanders said he would not apologize for voting against the bill. The Senate also passed a short-term FISA renewal, chip export controls and a college sports bill, and adopted a rule barring sexual relationships between senators and staff. Democrats take control of Congress in two weeks.",
