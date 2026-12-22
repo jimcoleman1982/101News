@@ -3,6 +3,48 @@
   "dateFormatted": "Tuesday, December 22, 2026",
   "stories": [
     {
+      "category": "business",
+      "headline": "FTC Sues Roblox and Its CEO Over Child Safety Claims",
+      "summary": "The U.S. Federal Trade Commission has sued Roblox and its chief executive, David Baszucki, alleging the company made \"deliberate\" design choices that \"prioritised revenue and user interaction over child safety.\" The partially redacted complaint, filed in federal court in Utah, says Roblox made \"empty promises\" about protecting children, with \"devastating\" consequences.\n\nThe agency alleges Roblox violated the Children's Online Privacy Protection Act by allowing children under 13 to publicly share personal information in chat, including voice chat, without first obtaining parental consent. The complaint says child and teen users have been subjected to \"appalling harms,\" including sexual exploitation, grooming and kidnapping.\n\nRoblox said it disagrees with the FTC's \"flawed claims.\" A spokesperson said the company is certified by an FTC-approved program focused on children's online privacy and was among the first in the industry to require a real age check before users can chat. In January, the platform fully rolled out mandatory age checks, so children can no longer chat with adult strangers. The company says it will keep adding protections for younger users.\n\nThe lawsuit follows a May request from the advocacy groups Fairplay and the National Center on Sexual Exploitation for an FTC investigation. Fairplay's Haley Hinkle called the suit an \"important step\" toward accountability. Roblox already faces more than 200 lawsuits in the United States, including cases brought by several states alleging the platform exposes children to grooming and contact from adult predators.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "10:57 AM MT",
+      "addedAtISO": "2026-12-22T10:57:14.492592-07:00",
+      "slot": 11
+    },
+    {
+      "category": "politics",
+      "headline": "Update: Reed Warns Cuba Invasion Would Be 'Invitation to Disaster' as McCaul Predicts Military Action",
+      "summary": "Sen. Jack Reed, the Democrat who will chair the Senate Armed Services Committee when Democrats take control of Congress on January 3, told the BBC that any U.S. military operation in Cuba would be \"an invitation to disaster.\" He warned of resistance that could \"spiral into a guerrilla war\" and compared the prospect to the 2003 invasion of Iraq, which he said led to \"20 years of expensive occupation.\"\n\nReed said an operation would produce a huge humanitarian crisis and cost billions of dollars, noting that Cuba has no oil to sell to pay for food. His committee could slow or block funding and summon military officials to testify. Outgoing Rep. Michael McCaul, a Texas Republican and former chair of the House Foreign Affairs Committee, said by contrast that he believes the United States will take military action against Cuba \"in the near future,\" resembling the operation that captured Venezuelan President Nicolas Maduro in January. He pointed to the Justice Department's indictment of former Cuban President Raul Castro.\n\nThe comments come as U.S. Southern Command confirmed maritime and amphibious training exercises near Cuba and elsewhere in the Caribbean. President Trump said on December 18 that some governments \"are going to topple\" and \"won't have a choice.\" Cuban President Miguel Diaz-Canel said his country has prepared a \"theatre of operations\" and would be \"hell on earth for any invader,\" while Mexico's president, Claudia Sheinbaum, cautioned against threats to Cuban sovereignty.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ckddd7d41nljo",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "10:57 AM MT",
+      "addedAtISO": "2026-12-22T10:57:14.492592-07:00",
+      "slot": 11
+    },
+    {
+      "category": "world",
+      "headline": "Kushner Says Europe Must Reach Security Framework With Russia Before US Weighs Ukraine Guarantee",
+      "summary": "Jared Kushner, President Trump's peace envoy leading U.S. mediation, told Politico that Washington can decide whether to offer Ukraine a security guarantee only once Europe and Russia agree on a new framework to prevent future conflict. He said a U.S. guarantee is \"a significant and consequential commitment\" that \"cannot be determined in a vacuum.\"\n\nKushner said the United States must first understand the security environment, the commitments Ukraine and European partners are prepared to make, and the arrangements reachable with Russia on de-escalation and deconfliction. These elements, he said, must be developed in parallel, and only then can the U.S. assess whether a guarantee serves its national interests.\n\nThe statement follows criticism that Kushner acted as a spokesperson for Vladimir Putin after praising him as a \"political grandmaster.\" Kyiv has long sought firm assurances of military aid, sanctions and a NATO-style mutual defence clause. Moscow has reportedly demanded that NATO withdraw troops, bases and missiles from 16 of its 32 member states, scrap the Anglo-French nuclear umbrella and bar Ukraine from the alliance. A British Foreign Office spokesperson said the UK supports U.S.-led diplomacy and that any settlement must strengthen Euro-Atlantic security, while holding that Moscow is the sole blocker to peace.",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/security-demands-europe-russia-b3106857.html",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "10:57 AM MT",
+      "addedAtISO": "2026-12-22T10:57:14.492592-07:00",
+      "slot": 11
+    },
+    {
       "category": "world",
       "headline": "Iran Blames US for Deadly Drone Strike in Iraq, Vows 'Painful Revenge'",
       "summary": "Iran has blamed the United States for a drone strike in southern Iraq that killed three Iranians and an Iraqi said to be a senior commander of the Iranian-backed militia Kataib Hezbollah. Iraqi authorities said the strike hit a car on the Basra-Baghdad road in Dhi Qar province on Monday. Four charred bodies were recovered from the wreckage, according to Lt Gen Saad Maan, head of Iraq's Security Media Cell.\n\nIraqi Prime Minister Ali al-Zaidi denounced what he called a \"heinous attack that violated Iraq's sovereignty.\" Iran's foreign ministry condemned \"the terrorist attack by criminal Americans,\" and security chief Mohsen Rezai vowed \"painful revenge.\" The US has not publicly commented, but Axios cited an American official as saying US forces carried out the strike. Iraqi security sources told AFP that the Iranians were members of the Islamic Revolutionary Guard Corps, and that two belonged to an intelligence unit.\n\nIran has been at war with the United States and Israel since February, when a joint attack killed Supreme Leader Ayatollah Ali Khamenei and other top officials. The conflict spread across the region as Iran fired missiles and drones at Israel and at Arab states hosting US forces. Monday's strike was reportedly the first targeting Iran-backed militiamen or Iranians in Iraq since July, when the US and Saudi Arabia bombed bases of the Popular Mobilisation Forces.\n\nThe strike raises the risk of renewed escalation in Iraq, where militias have previously attacked US military and diplomatic facilities. Iran said it would use \"all its capabilities and tools\" to defend its nationals and interests. The episode follows a recent surge in Iranian tanker attacks in the Strait of Hormuz.",
