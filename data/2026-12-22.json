@@ -3,6 +3,48 @@
   "dateFormatted": "Tuesday, December 22, 2026",
   "stories": [
     {
+      "category": "world",
+      "headline": "Iran Blames US for Deadly Drone Strike in Iraq, Vows 'Painful Revenge'",
+      "summary": "Iran has blamed the United States for a drone strike in southern Iraq that killed three Iranians and an Iraqi said to be a senior commander of the Iranian-backed militia Kataib Hezbollah. Iraqi authorities said the strike hit a car on the Basra-Baghdad road in Dhi Qar province on Monday. Four charred bodies were recovered from the wreckage, according to Lt Gen Saad Maan, head of Iraq's Security Media Cell.\n\nIraqi Prime Minister Ali al-Zaidi denounced what he called a \"heinous attack that violated Iraq's sovereignty.\" Iran's foreign ministry condemned \"the terrorist attack by criminal Americans,\" and security chief Mohsen Rezai vowed \"painful revenge.\" The US has not publicly commented, but Axios cited an American official as saying US forces carried out the strike. Iraqi security sources told AFP that the Iranians were members of the Islamic Revolutionary Guard Corps, and that two belonged to an intelligence unit.\n\nIran has been at war with the United States and Israel since February, when a joint attack killed Supreme Leader Ayatollah Ali Khamenei and other top officials. The conflict spread across the region as Iran fired missiles and drones at Israel and at Arab states hosting US forces. Monday's strike was reportedly the first targeting Iran-backed militiamen or Iranians in Iraq since July, when the US and Saudi Arabia bombed bases of the Popular Mobilisation Forces.\n\nThe strike raises the risk of renewed escalation in Iraq, where militias have previously attacked US military and diplomatic facilities. Iran said it would use \"all its capabilities and tools\" to defend its nationals and interests. The episode follows a recent surge in Iranian tanker attacks in the Strait of Hormuz.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 18,
+      "disposition": "new",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-22T08:08:22.130527-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
+      "headline": "Beirut Port Blast Judge Issues New Arrest Warrants and Indictment",
+      "summary": "The judge investigating the 2020 Beirut port explosion has issued new arrest warrants for several former senior officials and unveiled his long-awaited indictment. At least four people have been detained, including former Lebanese army chief Jean Kahwaji. Thirty people, including a former prime minister, had been summoned to appear before Judge Tarek Bitar.\n\nNobody had previously been charged over the blast, which killed 220 people and injured more than 6,500. Lebanese authorities say it was caused by a fire in a warehouse where hundreds of tons of ammonium nitrate fertiliser had been stored without proper supervision for years, despite warnings to senior officials. Prime Minister Nawaf Salam said a \"crucial step has been taken towards uncovering the truth and delivering justice.\"\n\nBitar suspended the investigation in January 2023 after facing legal challenges and obstruction, and was able to resume only after a new government took office last year. That followed a war with Israel that weakened Hezbollah, which had worked to hamper the inquiry. Victims' families hope justice may finally be done after six years of public anger over impunity.\n\nThe move comes amid heightened tension in Lebanon, where a showdown between Hezbollah and the government is escalating daily. Full details of the indictment are not yet clear.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-22T08:08:22.130527-07:00",
+      "slot": 8
+    },
+    {
+      "category": "technology",
+      "headline": "China and EU Criticise New US Law Restricting AI Chip Exports",
+      "summary": "China and the European Union have criticised new US legislation restricting overseas sales of America's most advanced AI chips. The House passed the package 331-0 on Monday, a day after the Senate passed it unanimously, a veto-proof margin. President Donald Trump has not said whether he will sign it.\n\nThe law requires firms to track chips to prevent smuggling and requires US allies to restrict more sales of chipmaking equipment to China. It aims to make it harder for China, Cuba, Iran, Russia and North Korea to obtain advanced chips, and would likely complicate access for Chinese tech giants such as Alibaba and ByteDance. It combines parts of three earlier bills, including the AI Overwatch Act and the Chip Security Act.\n\nChina called the rules \"egregious in nature\" and said it \"will resolutely take countermeasures.\" The EU said it would take \"necessary steps\" to protect the bloc, with spokesman Olof Gill saying Brussels was engaging forcefully with Washington to avoid unnecessary damage to trade relations. Both are already irritated by new US tariffs imposed last month over excess manufacturing capacity.\n\nLawmakers' concern grew after the Nvidia scandal, in which chief executive Jensen Huang revealed an affair with a businesswoman suspected of being a Chinese spy. Trump has defended Huang. The vote came days after Commerce Secretary Howard Lutnick was questioned by both parties over the delayed ban on a Singaporean company central to the scandal.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:08 AM MT",
+      "addedAtISO": "2026-12-22T08:08:22.130527-07:00",
+      "slot": 8
+    },
+    {
       "category": "politics",
       "headline": "Update: Houston Mayor Pushes Back as DOJ Sues City Over Immigration Enforcement Order",
       "summary": "The Department of Justice has sued the city of Houston over an executive order that limits local police cooperation with federal immigration officers. The policy was announced last month, days after Texas Democrats swept statewide offices in the midterm elections. The lawsuit comes as a report suggests the Trump administration is planning a surge of immigration enforcement in the city as soon as this week.\n\nHouston Mayor John Whitmire, a Democrat, told PBS NewsHour that he had never advocated cooperating with the administration, only avoiding a battle with it. Under the new approach, officers do not ask about immigration status during stops. Anyone who is jailable is taken to the county jail, where it is the county's responsibility to contact ICE. Whitmire said he saw a window of opportunity after the election results to return to what he considers a reasonable public safety approach.\n\nWhitmire called the lawsuit a political document and predicted the administration will lose, noting that it has lost similar fights across the country. He said Houston is the only major city that has not had turmoil on the streets, which he attributed to the tone he set. He also said Texas Gov. Greg Abbott's enforcement of Senate Bill 4, which Whitmire voted against as a state senator, and threats to withhold hundreds of millions of dollars in grants had previously constrained the city.\n\nThe administration has argued that local limits on cooperation obstruct federal immigration enforcement, and similar suits have been filed against other jurisdictions. Supporters of the policy say it focuses police resources on public safety and builds trust with immigrant communities. The case is expected to test how far cities can limit cooperation as an enforcement surge looms.",
