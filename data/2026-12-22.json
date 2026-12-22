@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "dateFormatted": "Tuesday, December 22, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: Houston Mayor Pushes Back as DOJ Sues City Over Immigration Enforcement Order",
+      "summary": "The Department of Justice has sued the city of Houston over an executive order that limits local police cooperation with federal immigration officers. The policy was announced last month, days after Texas Democrats swept statewide offices in the midterm elections. The lawsuit comes as a report suggests the Trump administration is planning a surge of immigration enforcement in the city as soon as this week.\n\nHouston Mayor John Whitmire, a Democrat, told PBS NewsHour that he had never advocated cooperating with the administration, only avoiding a battle with it. Under the new approach, officers do not ask about immigration status during stops. Anyone who is jailable is taken to the county jail, where it is the county's responsibility to contact ICE. Whitmire said he saw a window of opportunity after the election results to return to what he considers a reasonable public safety approach.\n\nWhitmire called the lawsuit a political document and predicted the administration will lose, noting that it has lost similar fights across the country. He said Houston is the only major city that has not had turmoil on the streets, which he attributed to the tone he set. He also said Texas Gov. Greg Abbott's enforcement of Senate Bill 4, which Whitmire voted against as a state senator, and threats to withhold hundreds of millions of dollars in grants had previously constrained the city.\n\nThe administration has argued that local limits on cooperation obstruct federal immigration enforcement, and similar suits have been filed against other jurisdictions. Supporters of the policy say it focuses police resources on public safety and builds trust with immigrant communities. The case is expected to test how far cities can limit cooperation as an enforcement surge looms.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:25 AM MT",
+      "addedAtISO": "2026-12-22T04:25:16.042533-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Nigeria Closes Border Crossings After Thousands Expelled From Niger Arrive",
+      "summary": "Nigeria has ordered the closure of some border crossings with Niger after the arrival of thousands of people expelled by Niger's military authorities. Many belong to the Mahamid Arab community, whose members were given until December 31 to leave Niger amid allegations of links to armed Islamist groups, which community representatives deny.\n\nYobe state recorded the arrival of almost 13,000 Mahamid Arabs across six local government areas, and others have arrived in Borno. Interior Minister Olubunmi Tunji-Ojo said Nigeria is in talks with Niger and Chad before deciding whether to relocate nearly 13,000 of them to Chad, where many trace their roots. President Bola Tinubu ordered a task force led by the Nigeria Immigration Service and coordinated by National Security Adviser Nuhu Ribadu.\n\nThe immigration service said preliminary findings suggested the people entered seeking protection, and that Nigeria has obligations under the 1951 Refugee Convention. A Chadian official told the BBC in November that Chad would not automatically accept them, arguing they are Nigerien citizens. Niger's state broadcaster alleged some community members pledged allegiance to Sudan's Rapid Support Forces leader Hemedti, citing an unverified video.\n\nThe influx raises security concerns in northeastern Nigeria, which is already grappling with Islamist insurgencies. Human rights groups have criticised the expulsions. Nigeria is expected to decide on relocation after consultations with Niger and Chad.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:25 AM MT",
+      "addedAtISO": "2026-12-22T04:25:16.042533-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Zaporizhzhia Under Relentless Russian Attack, With 49 Killed Since Start of December",
+      "summary": "Ukrainian President Volodymyr Zelensky called Zaporizhzhia a tormented city on Monday as Russian forces continued to focus on it with drones, missiles and glide bombs. Regional officials reported six more people killed and 17 injured in the previous 24 hours. According to city officials, 49 people have been killed and 373 injured since the start of the month.\n\nThe city of about 600,000 lies less than 20 miles from Russian forces, closer to the front line than any other major Ukrainian city. Russia has targeted its bridges across the Dnipro River, and two crossings are now out of action. Residents must use the last undamaged bridge, where traffic jams can last for hours.\n\nCultural sites have also been hit. A Russian strike last Friday destroyed the Church of the Intercession of the Holy Mother of God, and three 18th-century Cossack-era ships were destroyed in a nearby museum five days earlier. Foreign Minister Andrii Sybiha said the losses diminish Europe's historical and cultural heritage.\n\nBusinesses have closed or moved to remote work, and some residents have left. Residents describe daily shelling and explosions and lasting psychological strain, though cultural groups continue to hold performances.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:25 AM MT",
+      "addedAtISO": "2026-12-22T04:25:16.042533-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Ecuador Flash Flood Death Toll Rises to 19 in San Vicente",
+      "summary": "The number of people killed in Friday's flash flood in San Vicente, a fishing town on Ecuador's Pacific coast, has risen to 19, officials said. Five of the dead were children, according to police Col. William Calle. Firefighters are still searching for one resident presumed dead.\n\nTorrential rains caused rivers to overflow, covering part of the town in mud and debris and forcing the evacuation of more than 250 families. It was the second flash flood to hit San Vicente in 15 days, after one on December 5 killed six people. Rescuers are using helicopters, drones, sniffer dogs and thermal cameras.\n\nEarlier this month the government declared a nationwide state of emergency because of extreme rains linked to this year's El Nino, described as the strongest on record. Ecuador's risk management agency has recorded 85 El Nino-related deaths since August 29. President Daniel Noboa visited affected provinces on Sunday and has warned that the worst effects are expected in January and February.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:25 AM MT",
+      "addedAtISO": "2026-12-22T04:25:16.042533-07:00",
+      "slot": 5
+    }
+  ]
+}
