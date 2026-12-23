@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "dateFormatted": "Wednesday, December 23, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Iran Conflict Continues as Record Tanker Attacks Hit Hormuz and Bahrain Reports Iranian Strike",
+      "summary": "The US-Israel war with Iran continued to dominate world news, with 16 outlets reporting new developments. BBC News reported that Bahrain said it was also attacked by Iran after a US air strike on the Iranian island of Qeshm in the Gulf on Tuesday. The number of ships reporting attacks in and around the Strait of Hormuz reached a record high, with thirteen vessels, mostly oil tankers, reportedly struck in the strait and northern Gulf between 14 and 20 December.\n\nIran has accused the US of striking a car in southern Iraq on Monday, killing three Iranians and an Iraqi. The US has not yet commented on the accusation. Israel's new prime minister flew to Florida for his first meeting with President Trump since taking office, and described Trump as the \"best friend of Israel.\" The trip is expected to set the tone of the relationship between the two leaders.\n\nThe economic effects are widening. Benchmark oil prices fell on hopes of easing hostilities after events in the US and Israel, though petrol and diesel prices remain much higher than before the conflict. Iranian leaders have warned citizens that this winter will be worse because of US attacks on gas infrastructure. Fox News reported that Tehran ordered a third nationwide shutdown of offices and schools amid gas shortages and rolling blackouts. Treasury Secretary Scott Bessent said economic pressure is pushing the regime toward bankruptcy, while Iranian President Masoud Pezeshkian has blamed US pressure and said Iran welcomes talks.\n\nAnalysts cited by the BBC said that none of the choices facing Iran's leaders, following the funeral of Ayatollah Khamenei, offers a clear path to victory, and questioned whether either side has an exit strategy after this week's renewed strikes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 16,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:23 AM MT",
+      "addedAtISO": "2026-12-23T04:23:32.327686-07:00",
+      "slot": 5
+    },
+    {
+      "category": "other",
+      "headline": "Clint Eastwood, Oscar-Winning Star and Director, Dies at 96",
+      "summary": "Clint Eastwood, one of Hollywood's most enduring stars and a four-time Academy Award winner, died of natural causes at 96. According to a family spokeswoman, he died at his home in Carmel, California. ABC News confirmed the death, and multiple outlets reported it.\n\nEastwood rose from television cowboy and action star to become an acclaimed filmmaker. He was known for his Spaghetti Westerns and for the title role in \"Dirty Harry,\" and later directed and produced \"Unforgiven,\" which won him Oscars. The Associated Press described him as a rare artist who left indelible legacies on both sides of the camera.\n\nHe reigned for decades as a signature figure in moviemaking, working as an actor, director and producer well into his nineties. Tributes from across the film industry and public life are expected in the coming days.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/clint-eastwood-died-71c7109f48464406a64c1347ecdfbb63",
+      "sourceCount": 7,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "4:23 AM MT",
+      "addedAtISO": "2026-12-23T04:23:32.327686-07:00",
+      "slot": 5
+    },
+    {
+      "category": "other",
+      "headline": "NBA Awards Expansion Franchise to Las Vegas for 2029-30 Season",
+      "summary": "The NBA's board of governors voted unanimously on Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie to bring a franchise to Las Vegas. The team will begin play in the 2029-30 season. The bid includes a $10.5 billion expansion fee and $2.5 billion for construction of a new arena.\n\nThe vote produces the league's first expansion in 24 years. The last expansion came in 2002, when Charlotte was awarded a team that began play in 2004-05, bringing the league to 30 franchises. Commissioner Adam Silver called Las Vegas one of the world's most dynamic sports and entertainment markets, and said the Lauries bring valuable ownership experience and deep ties to the community.\n\nThe league's next decision is whether to return a team to Seattle, where the likely expansion fee is $8 billion. A group led by Samantha Holloway, owner of the NHL's Seattle Kraken, is the front-runner, and a vote is possible early next year. If approved, Seattle would also join for 2029-30. Las Vegas already has NFL, NHL and WNBA teams and is due to receive Major League Baseball's Athletics in 2028. An expansion draft is expected in the summer of 2029.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:23 AM MT",
+      "addedAtISO": "2026-12-23T04:23:32.327686-07:00",
+      "slot": 5
+    },
+    {
+      "category": "science_health",
+      "headline": "Kenya Declares Itself Free of Ebola After 42 Days With No New Cases",
+      "summary": "Kenya's health ministry announced the country is Ebola-free after completing the required 42-day monitoring period without further infections. Health Minister Aden Duale called it a significant milestone. The country recorded nine cases and two deaths, all linked to a first case on 6 October, a businessman who died days after arriving in Nairobi from the Democratic Republic of Congo.\n\nThe last confirmed case was recorded on 19 October, and the last patient was discharged on 11 November. The 42-day observation period began the next day and ended Tuesday, in line with World Health Organization guidelines. Duale said health teams screened more than 87,000 travellers since border surveillance was tightened, and he praised health workers, contact tracers and laboratory staff.\n\nThe outbreak in DR Congo, which began in May, has killed at least 6,800 people. It is caused by the Bundibugyo species of Ebola, which is relatively rare and has no approved vaccine or treatment, though trials are under way. Uganda and Nigeria also reported cases this year and have been declared free of the virus. The WHO said earlier this month that fighting in eastern DR Congo is actively derailing the response, and WHO head Tedros Ghebreyesus warned that containment will be difficult if the violence continues.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:23 AM MT",
+      "addedAtISO": "2026-12-23T04:23:32.327686-07:00",
+      "slot": 5
+    }
+  ]
+}
