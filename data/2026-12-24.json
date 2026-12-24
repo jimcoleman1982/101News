@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "dateFormatted": "Thursday, December 24, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Hezbollah Supporters Block Beirut Roads and Airport Access as Protests Over Disarmament Intensify",
+      "summary": "Supporters of Hezbollah closed much of Beirut on Wednesday, blocking roads with rubble and burning tires and cutting off access to the city's airport. Travelers were forced to walk for about half an hour with their luggage. Prime Minister Nawaf Salam ordered security and judicial authorities to take \"more firmness in dealing with rioters\" and to pursue those responsible.\n\nThe Iran-backed Shia militia and political party has held protests for three weeks, demanding that the government reverse decisions targeting its military activities. The government has said it will not back down and that Hezbollah must be disarmed. BBC News described it as the worst confrontation between Hezbollah and the Lebanese state in almost two decades. On Sunday, tens of thousands of supporters rallied near government headquarters, and AFP, citing an unnamed security source, put turnout at more than 150,000.\n\nThe dispute was sharpened by a government decision earlier this month to refer the seizure of half a tonne of explosives to Lebanon's top criminal court, which handles national security cases. Hezbollah members are among those charged. The group says the explosives were meant for the fight against Israel, which still occupies parts of southern Lebanon.\n\nWednesday's protests also saw vandalism, including the burning of olive trees near government headquarters and the destruction of a sculpture on the Corniche. A Christmas tree in Martyrs' Square was set on fire, though organizers denied involvement and said it happened before the protests began. The incidents raised fears that the demonstrations could turn violent and sectarian. Salam warned that such acts \"sow and nourish the seeds of strife\" and would not bring back occupied land or rebuild destroyed homes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:04 AM MT",
+      "addedAtISO": "2026-12-24T03:04:32.535370-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Pakistan and Afghanistan Trade Airstrikes as Taliban Say 12 Civilians Killed",
+      "summary": "The Afghan Taliban government said a Pakistani airstrike on three civilian homes in Afghanistan killed at least 12 people. The strike came amid heightened tensions between the neighboring countries over a mine attack, according to Reuters.\n\nAfghanistan's ministry later said its forces carried out airstrikes on a facility in northwestern Pakistan in retaliation for the Pakistani strikes. That claim was reported by Reuters alone, and details on the target and any casualties were limited.\n\nThe exchange marks a direct military escalation between two nuclear-armed South Asian neighbors whose relations have been strained by cross-border militancy. It comes as the State Department confirmed this week the death of Mahmood Habibi, an Afghan-American contractor held by the Taliban for more than four years. Whether the strikes will widen into sustained fighting, and any diplomatic response, remain to be seen.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:04 AM MT",
+      "addedAtISO": "2026-12-24T03:04:32.535370-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Peru Landslide Death Toll Rises to 54 With 60 Missing",
+      "summary": "The death toll from Monday's landslide in Peru's southern Puno region has risen to at least 54, with 60 more people missing, regional authorities said Wednesday. Mud and rock buried vehicles, including two buses carrying dozens of passengers, destroyed 19 homes and wiped out a 2 km stretch of highway about 1,400 km southeast of Lima.\n\nRelatives of the missing used picks and shovels to search for survivors among crushed vehicles in a riverbed filled with rocks and mud. The mayor of nearby San Gabán said 31 bodies had been recovered, including six children. Local emergency operations chief John Ccama called the situation \"very critical,\" with several rescue units being mobilized.\n\nThe slide followed heavy rains linked to El Niño, which is described as the strongest in decades and possibly centuries. Peru has recorded more than 100 landslides in its mountain regions this year, and a separate landslide last week killed 25 people in Huancavelica. President Keiko Fujimori canceled an upcoming trip to the United States to lead the response and relief efforts personally.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:04 AM MT",
+      "addedAtISO": "2026-12-24T03:04:32.535370-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Mike Waltz Says No Options Off Table on Cuba as He Moves to White House Press Secretary Role",
+      "summary": "Outgoing U.S. Ambassador to the United Nations Mike Waltz told Fox News Digital that the Trump administration is not taking any options off the table regarding Cuba. He is preparing to become White House press secretary. He cited national security concerns \"just 90 miles off of Florida's coast,\" pointing to Russian and Chinese intelligence sites on the island.\n\nWaltz said Cuba has used the U.N. as a propaganda platform \"to the absolute detriment of the Cuban people.\" He noted that in October, after an American diplomatic campaign, support for Cuba's annual General Assembly resolution against the U.S. embargo fell from 165 countries to 130. He also described bringing Cuban dissidents to the U.N. and holding up photographs of political prisoners, which led to a heated confrontation in the General Assembly.\n\nThe interview also touched on the deadlock over the next U.N. secretary-general and on Middle East security. Supporters of the administration's approach see pressure on Havana as a response to human rights abuses and security threats. Critics, including Democrats such as Sen. Jack Reed, have warned that military action against Cuba would be an \"invitation to disaster.\" The move to the White House puts Waltz in the role of publicly defending administration policy.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
+      "sourceCount": 5,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:04 AM MT",
+      "addedAtISO": "2026-12-24T03:04:32.535370-07:00",
+      "slot": 5
+    }
+  ]
+}
