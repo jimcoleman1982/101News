@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "dateFormatted": "Friday, December 25, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Epstein Files Bill Becomes Law as Senate and House Override Trump's Veto",
+      "summary": "A bill designed to force the release of more Jeffrey Epstein records became law Thursday after the Senate voted 98-1 and the House voted 415-5 to override President Donald Trump's veto. The override is the first of Trump's second term and came less than a day after his veto message was received, a stunning rebuke from Congress with Democrats and Republicans united against him.\n\nThe bill had passed the Senate without opposition earlier this month and the House nearly unanimously. It aims to pressure the administration to release more documents from its trove of Epstein records and exposes Justice Department officials to potential lawsuits and criminal charges if they fail to comply. The Justice Department signaled it may fight the law's provisions in court.\n\nTrump vetoed the bill just before midnight Wednesday from Palm Beach, Florida, where he is on an extended working vacation. He called the matter \"old, yesterday's news,\" said he had been \"fully exonerated, and was never even a subject of the Epstein investigation,\" and argued the Justice Department had \"already released every permissible Epstein document without violating the privacy rights of victims.\" He also said the bill would divert resources from fighting crime. On Thursday he added that the lawsuit provision would leave federal officials vulnerable to \"highly political\" prosecutors and risk \"ruining their lives.\"\n\nMany Republicans questioned the veto, and it has driven a wedge between Trump and some close allies. Rep. Ralph Norman, R-S.C., said: \"He misjudged this and he's going to pay a price for it. And I hate it.\" Lawmakers had widely expected Trump to let the bill become law without his signature. The veto was his third since returning to office in January 2025.",
+      "source": "PBS",
+      "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+      "sourceCount": 17,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:11 AM MT",
+      "addedAtISO": "2026-12-25T03:11:05.024823-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Israel's New Prime Minister Meets Trump in Florida as Iran War Continues",
+      "summary": "Israel's new prime minister flew to Florida for his first meeting with President Donald Trump, a trip expected to set the tone of their relationship. He described Trump as the \"best friend of Israel.\" The meeting comes as the US-Israel conflict with Iran continues after renewed strikes this week.\n\nBahrain said it was attacked by Iran following a US air strike on the Iranian island of Qeshm in the Gulf on Tuesday. Iran has also accused the US of striking a car in southern Iraq on Monday, killing three Iranians and an Iraqi; the US has not commented on the accusation. Analysts quoted by the BBC say neither side has a clear exit strategy.\n\nShipping in the region remains under severe threat. Thirteen vessels, mostly oil tankers, were reportedly struck in the Strait of Hormuz and northern Gulf between Dec. 14 and 20, a record. Benchmark oil prices fell on hopes that events in the US and Israel might ease hostilities, though fuel prices remain far above pre-war levels.\n\nInside Iran, leaders have warned the public that this winter will be worse because of US attacks on gas infrastructure, following shortages and blackouts. Khamenei's funeral has underscored the change in Iran's leadership, whose goals remain unclear.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 4,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:11 AM MT",
+      "addedAtISO": "2026-12-25T03:11:05.024823-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Japan Plans Record $78.5 Billion Defense Budget and 50% Increase in Payments to Host US Troops",
+      "summary": "Japan's Defense Ministry is set to spend about 12.7 trillion yen ($78.5 billion) in the fiscal year beginning in April, a record. The spending is in keeping with Prime Minister Sanae Takaichi's plans to raise security outlays to unprecedented levels amid rising regional tensions.\n\nSeparately, Japan will pay up to about 1.66 trillion yen ($10.3 billion) to host American troops over the five years through March 2032, the government said. The figure is roughly 50 percent higher than the previous contribution, a record increase.\n\nThe commitment came under heavy pressure from the Trump administration, which has pushed allies to shoulder more of the cost of defense and regional security. Japan agreed despite carrying a heavy debt load, which raises questions about how the spending will be financed.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:11 AM MT",
+      "addedAtISO": "2026-12-25T03:11:05.024823-07:00",
+      "slot": 5
+    },
+    {
+      "category": "other",
+      "headline": "Update: Severe Storm System Disrupts Christmas Day Travel Across Dozens of States",
+      "summary": "A severe storm system is bringing heavy snow, heavy rain and strong winds to dozens of states on Christmas Day, coinciding with what the Federal Aviation Administration expects to be the busiest Christmas travel period in 20 years. More than 5,000 flights have been delayed and several hundred cancelled so far today.\n\nFlooding has submerged roads in New York, Connecticut and New Jersey, and power outages have affected more than 260,000 homes and businesses. A state of emergency remains in place in New Jersey, and flood warnings cover coastal areas of the US and Canada.\n\nBlizzard conditions with winds as high as 90 mph are affecting parts of Montana and Arkansas. Towns on the Lake Ontario shoreline in upstate New York face large snow drifts through Boxing Day, and snow is also affecting parts of the Midwest. Authorities advise avoiding non-essential road travel or using extreme caution.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/live/c5m22m1k4gzet",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:11 AM MT",
+      "addedAtISO": "2026-12-25T03:11:05.024823-07:00",
+      "slot": 5
+    }
+  ]
+}
