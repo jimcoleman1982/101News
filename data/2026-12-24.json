@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Judge Orders ICE to Restore Detainee Locations to Online Tracker",
+      "summary": "A federal judge in Massachusetts ruled Thursday that U.S. Immigration and Customs Enforcement must restore information on where it holds thousands of detainees who are subject to final deportation orders. The agency abruptly stopped listing those detainees in its online locator system in September, a policy change first reported by The Associated Press. Judge Allison D. Burroughs ordered the government to halt the change, and her stay will remain in place while the lawsuit proceeds.\n\nThe suit was brought on behalf of legal advocates for immigrants. They argued that removing the listings made it far harder for lawyers and relatives to find detainees, interfering with the constitutionally guaranteed right to challenge final deportation orders. Attorneys described spending hours on the phone with the Department of Homeland Security trying to locate clients. ACLU attorney Kyle Virgien said the administration's decision to essentially disappear immigrants was as cruel as it was illegal.\n\nAttorneys for DHS argued that a judge should not interfere with the administration of the executive branch, and that other ways exist to locate detainees. Burroughs rejected that characterization, saying her order simply restored the longstanding status quo that had existed for more than 15 years. She also found that the alternatives to the online locator are often delayed, unreliable or ineffective, and that the policy risked prolonged detention, removal and the loss of meaningful opportunities to pursue legal remedies. An ICE spokesperson did not immediately respond to a request for comment.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-24T21:08:14.876659-07:00",
+      "slot": 21
+    },
+    {
+      "category": "business",
+      "headline": "Trump Signs 100 Percent Tariff on Anthracite Coal Imports",
+      "summary": "President Donald Trump said Thursday night that he has signed documents imposing a 100 percent tariff on imports of anthracite coal, a type of coal used in steelmaking. He first announced the decision Monday, when Commerce Secretary Howard Lutnick described the rationale for the move. Thursday's signing formalizes the action.\n\nIn a statement, Trump said the tariff would make American coal mines boom while providing additional national security. Supporters of the move, including domestic coal producers and allies of the administration, see it as a way to shield U.S. mines from foreign competition and strengthen domestic supply chains for steel production.\n\nThe tariff is likely to draw scrutiny from steelmakers and trade groups that rely on imported inputs, who may face higher costs, while critics of tariffs more broadly argue such levies raise prices for consumers and businesses. Details on which countries are most affected and when the tariff takes effect were not immediately available in the initial reports.",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-24T21:08:14.876659-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
+      "headline": "House Democrat Says Trump May Be Trying to Lure Party Into Impeachment",
+      "summary": "Rep. Jared Moskowitz, D-Fla., said in an interview with MeidasTouch that he believes President Donald Trump wants Democrats to impeach him early after they take control of both chambers of Congress in January. Moskowitz argued that Trump, who was impeached twice in his first term and acquitted both times by the Senate, hopes a third fight would unite a Republican Party he described as in tatters following losses in the midterm elections.\n\nMoskowitz said he thinks Trump and White House chief of staff Stephen Miller aim to draw Democrats into impeachment to bog down the House and Senate and prevent legislative work. He said Democrats could instead pursue Cabinet members such as Defense Secretary Pete Hegseth or Commerce Secretary Howard Lutnick if investigations warrant it, but stressed the party must stay focused on affordability and put bills on the president's desk.\n\nRepublicans have framed the incoming Democratic majority differently. Rep. Jim Jordan, R-Ohio, has warned that Democrats will launch weaponized oversight and try to impeach Trump again. Earlier this week, Trump celebrated that nearly all Republican lawmakers who voted to impeach him are in what he called the Trump graveyard. Former Vice President Kamala Harris has also warned Democrats that impeaching Trump is not a good idea.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/house-dem-says-trump-luring-party-impeachment-battle-ulterior-motive",
+      "sourceCount": 9,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2026-12-24T21:08:14.876659-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
       "headline": "Hegseth Approves Pentagon Support for ICE Deportation Flights in Fiscal 2027",
       "summary": "Defense Secretary Pete Hegseth has approved Pentagon assistance to U.S. Immigration and Customs Enforcement for deportation flights in fiscal year 2027, according to an internal Pentagon memo obtained by The Hill and the Associated Press. The memo, issued Monday, says military leadership approved 800 flight mission hours of aviation transportation support. The flights would carry immigrants living in the country illegally from facilities in the United States and abroad.\n\nThe arrangement extends the use of military resources in immigration enforcement, an approach the administration has defended as a way to carry out removals more quickly. Supporters of stricter enforcement argue that military airlift capacity can ease logistical limits on deportations and that border and immigration security are legitimate uses of federal assets. The Guardian described the policy as controversial.\n\nCritics, including immigrant advocacy groups and many Democrats, have questioned the cost and the use of the armed forces in domestic civil immigration work. They argue it blurs the line between military and law enforcement roles. Democrats are set to take control of Congress in January and have signaled plans for oversight of Pentagon operations, so the program could draw scrutiny in hearings. The memo does not, in the text available, detail the cost or the specific destinations of the flights.",
       "source": "The Hill",
