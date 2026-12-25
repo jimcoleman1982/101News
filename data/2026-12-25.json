@@ -3,6 +3,48 @@
   "dateFormatted": "Friday, December 25, 2026",
   "stories": [
     {
+      "category": "technology",
+      "headline": "Social Security Administration Cuts Connections to State Unemployment Systems After Wave of AI-Driven Cyberattacks",
+      "summary": "The Social Security Administration has temporarily suspended computer connections with state unemployment insurance systems after a wave of cyberattacks across the country. The agency said the step was a precaution to protect the sensitive personal information it holds on millions of Americans, and that it is working with federal partners to restore the connections safely.\n\nSince Dec. 4, attacks have disrupted government computer systems nationwide. More than a dozen states have confirmed to The Associated Press that attackers affected at least one online portal. Cybersecurity experts believe the hackers used artificial intelligence to carry out the attacks faster and at much larger scale. Some state payment systems and health insurance exchanges have also been affected, and the federal government has opened a criminal investigation. Kansas Gov. Laura Kelly declared a state of disaster after an AI-driven breach of the state's $43 million unemployment system exposed personal and banking data going back eight years.\n\nThe SSA maintains records on everyone with a Social Security number, along with the country's primary database of deaths, which raises the stakes of any breach. In a statement, an SSA spokesperson said the agency suspended the connections \"to ensure that no cyber incident can penetrate beyond its originating\" point. There is no publicly reported indication so far that monthly Social Security or Supplemental Security Income payments have been disrupted, though some states have reported interruptions to unemployment benefits.\n\nBeneficiaries and applicants can check the status of Social Security applications online, and unemployment claimants can consult their state agency websites for updates on possible delays. The timeline for restoring the connections has not been announced.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:54 PM MT",
+      "addedAtISO": "2026-12-25T16:54:51.590988-07:00",
+      "slot": 18
+    },
+    {
+      "category": "business",
+      "headline": "Canadian Banks Report Cash Shortages After Government Urges Residents to Keep Cash on Hand",
+      "summary": "Some Canadians have had trouble withdrawing money this week after Ottawa told residents to keep a modest amount of cash at home in case a cyberattack disrupts online banking. The Bank of Canada confirmed that demand for cash has surged \"over and above regular holiday demand,\" leaving some branches short of physical currency.\n\nCanadian media reported that customers were unable to withdraw exact amounts or were told there was not enough cash, particularly in small notes. The Desjardins Group said it has seen higher demand at certain locations, likening cash on hand to a food and water supply for a power outage while cautioning that holding large sums at home carries theft risks. A series of cyberattacks and outages in recent weeks has raised concerns about the security of Canadians' financial assets.\n\nThe Canadian Bankers Association said banks routinely forecast cash demand and that the situation is part of normal operations. Four of the six major banks, including RBC, Scotiabank, BMO and CIBC, referred questions to that statement. Bill Eaton, president of ATM operator RapidCash, which runs about 2,000 machines, said there has been \"a clear increase\" in withdrawals but stressed that \"this is not a bank run and it is not a solvency issue. It is a logistics issue,\" with $5, $10 and $20 bills running short first.\n\nThe Bank of Canada said it is working to meet demand, and deliveries of cash are expected to catch up after the Christmas week.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:54 PM MT",
+      "addedAtISO": "2026-12-25T16:54:51.590988-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "Update: Trump Weighs Military Options on Cuba as Tensions Escalate Under 'Maximum Pressure' Campaign",
+      "summary": "President Trump has repeatedly suggested military action to topple Cuba's communist government, which his administration portrays as a national security threat. On Dec. 22 he told Politico there was no \"immediate situation\" requiring military action but said plans could change. Two days later he told NBC News he would review whether action is needed and decide \"over the next couple of weeks.\"\n\nWashington's \"maximum pressure\" campaign includes an oil blockade imposed in January that has deepened the island's economic crisis. A January executive order alleged Havana supports hostile governments including Russia and Iran and shares defense and intelligence capabilities with China. Speculation has grown after reports in late December of U.S. military training exercises near Cuban waters, and the threats have drawn renewed attention since the administration seized Venezuelan President Nicolas Maduro in Caracas in January.\n\nMr. Trump told Politico that U.S. engagement is for now solely \"diplomatic,\" adding: \"If they have weapons of any kind, we'd probably do something.\" Secretary of State Marco Rubio, who is of Cuban descent, called Cuba \"a failed state\" that \"has to change.\" Earlier today, Mr. Trump said Rubio is speaking to Cuba and called it \"very weakened,\" and incoming press secretary Mike Waltz said no options are off the table.\n\nWhether the U.S. could pursue an operation targeting Cuba's leadership, as in Venezuela, remains unclear. Critics of the approach have warned about humanitarian costs and escalation, while supporters argue pressure is needed to force political change.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:54 PM MT",
+      "addedAtISO": "2026-12-25T16:54:51.590988-07:00",
+      "slot": 18
+    },
+    {
       "category": "world",
       "headline": "Update: Iran's Revolutionary Guard Threatens to Destroy US AI Infrastructure in Gulf if Strikes Resume",
       "summary": "A spokesman for Iran's Islamic Revolutionary Guard Corps, Brig. Gen. Hossein Mohebbi, said at a press conference in Tehran on Friday that Iran would target American artificial intelligence infrastructure across the Middle East if the United States launches another attack. He said Iran would turn that infrastructure \"into ashes\" should hostilities continue, putting hundreds of billions of dollars in U.S. investment at risk. U.S.-linked AI and cloud facilities are concentrated in the Persian Gulf states of the United Arab Emirates, Bahrain, Saudi Arabia and Qatar, as well as Israel.\n\nThe warning followed several statements this week in which President Donald Trump signaled a possible resumption of U.S. strikes. In Christmas Eve calls from Mar-a-Lago to troops in the region, Trump said the United States does not \"fight to tie.\" He later told reporters that Iran's government \"won't be around very long\" if it does not change course, while saying there is no \"immediate plan\" for new strikes. He added: \"We control the oil in Iran. We control the Hormuz Strait.\"\n\nTrump told Axios on Wednesday he is \"thinking about\" restarting major combat operations but that the decision is not urgent. Earlier this week he said he would decide his next step if Iran does not \"virtually surrender.\" Former Israeli Prime Minister Benjamin Netanyahu, now opposition leader, said he had ordered the military to prepare a large strike on Iran before the new government took office and accused successor Gadi Eisenkot of canceling it. Eisenkot denied that, and Trump said he did not think Netanyahu would have attacked without his approval.\n\nThe threat extends the conflict to commercial technology assets and raises the stakes for Gulf states hosting U.S. investments. Whether Washington moves to resume strikes remains undecided.",
