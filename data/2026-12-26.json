@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "dateFormatted": "Saturday, December 26, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Trinidad and Tobago Withdraws Diplomats From Cuba Amid Fears of U.S. Military Intervention",
+      "summary": "Trinidad and Tobago announced Thursday night that it is withdrawing diplomatic personnel from Havana and downgrading relations with Cuba, effective immediately. Prime Minister Kamla Persad-Bissessar, a vocal supporter of the Trump administration, leads the government. The two nations have had diplomatic ties since 1972, and the government said the move does not end consular relations.\n\nThe United States welcomed the decision. Philip Kern, chargé d'affaires at the U.S. Embassy in Port of Spain, said it was a \"principled stand against the Cuban dictatorship.\" Cuba's Foreign Ministry called it an \"unwarranted decision\" resulting from the government's \"complete submission\" to U.S. policy, and accused Port of Spain of being an accessory to \"aggression against the Cuban people.\"\n\nAsked Thursday whether the United States planned military action in Cuba, President Donald Trump was noncommittal. \"We'll see what happens with Cuba. We don't want them to have weapons,\" he said, adding that Washington does not want Cuba to have military capability that poses \"even a small threat\" to the United States. The remarks follow days of reporting that the administration is weighing military options under its pressure campaign.\n\nThe decision drew domestic criticism. Opposition senator and former foreign minister Amery Browne said it reflected an abandonment of any constructive role in Caribbean peace and diplomacy. In October, Trinidad and Tobago was the only member of the 15-nation CARICOM bloc to vote against a U.N. resolution calling for an end to the U.S. embargo on Cuba. Cuban medical workers are part of the country's health system, and many Trinidadian students study medicine in Cuba.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+      "sourceCount": 11,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:55 AM MT",
+      "addedAtISO": "2026-12-26T03:55:14.092574-07:00",
+      "slot": 5
+    },
+    {
+      "category": "technology",
+      "headline": "Update: China Warns of Global Supply Chain Chaos as Trump Says He Will Sign U.S. Chip Export Law",
+      "summary": "China warned that new U.S. controls on chip exports will cause \"massive disruption and chaos in international supply chains\" if they become law. President Donald Trump said \"I'll sign it\" late Thursday, after Congress passed the legislation earlier this week. The measure tightens licensing conditions for chip exports, requires tracking of where chips end up, and adds controls on chipmaking equipment.\n\nChina's Commerce Ministry issued an unusually strong statement, saying the law \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order.\" It vowed \"resolute countermeasures\" to protect its interests. Trump himself told the Wall Street Journal on Wednesday that the new laws would \"likely cause a large-scale trade war and worse.\"\n\nThe language raises doubts about the six-month extension of the U.S.-China trade truce announced earlier this week, which was meant to ease uncertainty over tariffs and Chinese rare earth shipments. Beijing controls about 90 percent of global rare earth refining capacity and has used that leverage in past talks. The extension was intended to give Washington time to build domestic supply.\n\nTrump signaled he may limit the damage, saying \"a lot of the details are up to the president\" and that \"we want to guard our elite chips, but other chips, we want to sell.\" Congress is expected to scrutinize implementation, a theme of Commerce Secretary Howard Lutnick's combative testimony last week, in which he rejected claims of lax enforcement but acknowledged that chip smuggling happens. The U.S. has banned its most advanced chips from China since 2022.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:55 AM MT",
+      "addedAtISO": "2026-12-26T03:55:14.092574-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Boko Haram Kills 56 Chadian Soldiers in Attack Near Niger Border",
+      "summary": "Boko Haram militants killed 56 Chadian soldiers and wounded more than 100 others in an attack in the Lake Chad region on Thursday, the Chadian army said. Military spokesman Gen. Chanane Issakha Acheikha said 145 soldiers were wounded, three seriously, including the area commander. The fighting lasted about five hours near the border with Niger.\n\nThe army said more than 200 militants were killed, including four senior leaders, and 79 were wounded. The toll was announced on state television the day after the attack, following an earlier statement that gave no figures. In May, an attack on a base at Barka Tolorom killed 23 Chadian soldiers.\n\nFrench President Emmanuel Macron condemned the attack, saying \"Terrorism strikes Chad once again,\" and pledged solidarity. African Union Commission chair Mahmoud Ali Youssouf called for a stronger regional response and more international support. Ties between Paris and N'Djamena soured after Chad ended its military partnership with France in 2024 but have recently improved, with French forces joining exercises earlier this month.\n\nThe Lake Chad region has been a jihadist stronghold for over a decade. Boko Haram and its breakaway faction, Islamic State West Africa Province, have waged an insurgency in northeastern Nigeria that spills into neighboring states. The Multinational Joint Task Force formed in 2015 has been weakened since Niger announced its withdrawal in March 2025.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:55 AM MT",
+      "addedAtISO": "2026-12-26T03:55:14.092574-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Trump Says No Immediate Plan for Further Military Action in Iran After Meeting Israel's Eisenkot",
+      "summary": "President Donald Trump said there is no immediate plan for further military action in Iran following his first meeting with Israeli Prime Minister Gadi Eisenkot, according to BBC News's Middle East coverage. The remarks come as the Iran conflict continues to shape regional events, and after Iran's Revolutionary Guard recently threatened U.S. AI infrastructure in the Gulf if strikes resume.\n\nRegional violence continued. Israeli strikes in Gaza killed seven people, health officials said, after Eisenkot met the Board of Peace. Attacks on ships in the Strait of Hormuz reached a new weekly record, and Iran blamed the U.S. for a deadly drone strike in Iraq. An Iran-backed militia in Iraq also claimed it targeted a U.S. base in Kuwait, per AP.\n\nIn Lebanon, Hezbollah supporters disrupted access to Beirut's airport as protests intensified, challenging the government's pledge to disarm the group. Separately, a strike in Yemen that killed 17 prompted Houthis and the Yemeni government to trade blame. Further developments will depend on whether the stated pause in U.S. action holds.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/world/middle_east",
+      "sourceCount": 4,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:55 AM MT",
+      "addedAtISO": "2026-12-26T03:55:14.092574-07:00",
+      "slot": 5
+    }
+  ]
+}
