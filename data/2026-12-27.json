@@ -4,6 +4,34 @@
   "stories": [
     {
       "category": "world",
+      "headline": "Update: US Raises Pressure on Cuba as Air Force Tankers Move to Florida",
+      "summary": "Tensions between the United States and Cuba continued to rise, with indications that both sides are preparing for a possible confrontation. More than a dozen U.S. Air Force tankers flew to Florida on Friday and Saturday, according to open-source flight-tracking accounts. The movements follow President Trump's signals that military action could come in the coming days.\n\nTrump warned Thursday that if Cuba's leaders \"don't behave, they're not going to be around too\" long. He has also told NBC News he would decide \"over the next couple of weeks,\" and told Politico there was no immediate situation requiring military action. The administration has maintained a \"maximum pressure\" campaign including an oil blockade imposed in January, and portrays Cuba as a national security threat.\n\nLawmakers from both parties have warned against action without congressional approval, and a top Democrat called a U.S. invasion an \"invitation to disaster.\" Administration officials, including Secretary of State Marco Rubio, call Cuba a failed state that must change. The Guardian reports the pressure is taking a toll on ordinary people in Havana amid severe economic crisis.",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
+      "sourceCount": 4,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:45 PM MT",
+      "addedAtISO": "2026-12-27T16:45:47.821635-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "DOJ Intensifies Criminal Probe Into Rep. Ilhan Omar's Citizenship as Relative Fights Subpoena",
+      "summary": "The Justice Department is intensifying a criminal investigation into Rep. Ilhan Omar's immigration history, as a woman connected to her fights a grand jury subpoena. Hindi Omar Mohamed, a Virginia woman in her late 60s, received a subpoena dated Nov. 12 ordering her to testify in Minnesota on Dec. 9, according to a copy obtained by The New York Times. Her attorney said she sought to withdraw it because she is being treated for a brain aneurysm, but prosecutors issued a new subpoena for testimony before a grand jury in Northern Virginia.\n\nInvestigators are examining whether Omar and relatives lied on immigration forms, whether she qualified for citizenship through her father's naturalization, and whether a 2009 marriage was a sham to help a man administration officials contend is her brother obtain a green card. The November subpoena was the 80th issued by the Minnesota U.S. attorney's office, which former prosecutors said reflects substantial resources.\n\nOmar, a Minnesota Democrat, has denied that agents told her what she is under investigation for. Her attorney's counterpart for the subpoenaed relative, Bruce Rivers, called the effort political overreach, saying prosecutors have \"their lines in the water of a fishless pond.\" Supporters of the probe say it addresses possible immigration fraud, while critics view it as politically motivated. The U.S. attorney's office and DOJ did not respond to requests for comment.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:45 PM MT",
+      "addedAtISO": "2026-12-27T16:45:47.821635-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
       "headline": "Update: Israel Confirms It Killed Hezbollah's Military Chief Bilal Abu Issa in Strike Near Beirut",
       "summary": "Israel's foreign ministry announced Sunday that it killed Hezbollah chief of staff Bilal Abu Issa in what it called a \"precise and targeted strike in Mount Lebanon\" the previous day. Earlier reports had said only that Israel attempted to assassinate Hezbollah's top military commander. An Israeli military official said Jerusalem notified the United States of the operation. Abu Issa took command of Hezbollah's military wing in November 2025, and would be the third top commander of the group killed.\n\nThe strike was the most significant carried out by the Israeli military since Prime Minister Gadi Eisenkot took office earlier this month, and the closest to the Lebanese capital in several months. Hezbollah supporters gathered for the commander's funeral. The attack comes as Hezbollah is engaged in an escalating power struggle with the Lebanese government, and as Iran-backed groups have been involved in confrontations in Saudi Arabia and Iraq over the weekend.\n\nIn Israel, Eisenkot said escalating violence and incitement accompanying anti-government protests endanger the shared future of Israelis, and vowed a firm hand. Police said 37 officers were injured and more than 100 people were arrested after protesters in Tel Aviv broke through barricades onto the city's main highway, and riot police used stun grenades. Former Prime Minister Benjamin Netanyahu said rallies would continue until the new government is ousted. Critics say some demonstrations have included strong anti-Arab sentiment, while the government says the protests have turned violent and threaten public order.",
       "source": "Associated Press",
