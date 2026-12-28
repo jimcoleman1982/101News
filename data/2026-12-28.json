@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "dateFormatted": "Monday, December 28, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Japan Executes Man Who Killed 19 in 2016 Care Home Stabbing",
+      "summary": "Japan executed two death row inmates on Monday, including Satoshi Uematsu, 36, who was convicted of stabbing 19 disabled people to death at a care home in Sagamihara, near Tokyo, in 2016. Twenty-six others were injured in the attack, one of the deadliest mass killings in the country's postwar history. Justice Minister Takashi Yamashita announced the hangings at a news conference, calling it \"a grave crime that shook society.\"\n\nThe second man executed was Shozo Nishiyama, 73, convicted of a murder-robbery in 1992. Little information is publicly available about his decades-old case. Uematsu, a former employee of the facility, admitted the stabbings but pleaded not guilty, with his lawyers arguing that marijuana abuse and mental illness affected his actions. Prosecutors said he was mentally competent and that his rampage left \"no room for leniency.\"\n\nThe Yokohama District Court sentenced Uematsu to death in 2020, and the Supreme Court rejected his requests for a retrial. In interviews, he said there was \"no point in living\" for people with severe disabilities and that he acted \"for the sake of society.\" The attack prompted a national discussion about the treatment of people with disabilities, and many victims' families reportedly kept their identities private.\n\nJapan now has 97 people on death row, according to Yamashita. The previous execution took place in August, when a man who killed five people in a 2009 arson at a gaming parlour was hanged. Japan and the United States are the only G7 countries that still carry out the death penalty.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 8,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:09 AM MT",
+      "addedAtISO": "2026-12-28T04:09:17.003433-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Hezbollah Supporters Rally in Beirut as Funeral Follows Israeli Strike on Military Commander",
+      "summary": "More than 150,000 Hezbollah supporters took part in a protest and funeral procession in Lebanon, AFP reported, citing an unnamed security source. The funeral followed Israel's assassination of Hezbollah's top military commander in an air strike south of Beirut, which BBC described as the most significant Israeli attack on the group since Gadi Eisenkot became prime minister earlier this month.\n\nBBC reported that travellers were forced to drag luggage on foot amid what it called the worst showdown between Hezbollah and the Lebanese government in years. At the heart of the standoff is a long-running dispute over Hezbollah's arsenal and who has the right to keep weapons in Lebanon.\n\nThe regional picture remains volatile. President Trump said after talks with Eisenkot that there are no immediate plans for further military action in Iran, and Eisenkot called Trump the \"best friend of Israel\" in their first meeting. Separately, a Palestinian official said Turkey told Hamas leader Khalil al-Hayya it had tracked messages indicating an Israeli plot to kill Hamas leaders there. In Israel, ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected government, whose coalition Eisenkot has described as the most diverse in the country's history.\n\nElsewhere, the Houthis say Saudi aircraft bombed a civilian camp, while the Saudi government says a Houthi ballistic missile struck the area. The US has not commented on an accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/world/middle_east",
+      "sourceCount": 10,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:09 AM MT",
+      "addedAtISO": "2026-12-28T04:09:17.003433-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Slovakia's Fico Meets Putin in Moscow in Rare Visit by EU Leader",
+      "summary": "Russian President Vladimir Putin met Slovak Prime Minister Robert Fico in Moscow on Monday, state-run Tass news service reported. The meeting is a rare visit by a European Union leader to Russia since the 2022 full-scale invasion of Ukraine.\n\nFico has been among the EU's most Russia-friendly voices, and a visit of this kind is likely to draw scrutiny from Brussels and from governments that have sought to isolate Moscow diplomatically. Details of the talks were not immediately available in the initial report.\n\nThe meeting comes as the war in Ukraine continues, with a holiday ceasefire having expired and Russian strikes ongoing. Further official readouts from Moscow and Bratislava are expected.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/putin-and-slovakia-s-fico-meet-in-moscow-in-rare-eu-leader-visit",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:09 AM MT",
+      "addedAtISO": "2026-12-28T04:09:17.003433-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Malaysia's King Backs Prime Minister Anwar Amid Coalition Power Struggle",
+      "summary": "Malaysia's monarch, Sultan Ibrahim Iskandar, gave Prime Minister Anwar Ibrahim's embattled government a crucial vote of confidence on Monday. He said the administration will remain in place and signaled that it is the premier's decision when to call a new election.\n\nThe statement comes amid a power struggle within the governing coalition, which includes the UMNO party. The king's backing strengthens Anwar's hand against rivals seeking to unseat him or force an early vote.\n\nThe move reduces immediate uncertainty over the government's survival, though tensions within the coalition remain. Timing of any election is now left to Anwar.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/malaysia-king-sultan-ibrahim-iskandar-anwar-ibrahim-government-ministers-umno",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:09 AM MT",
+      "addedAtISO": "2026-12-28T04:09:17.003433-07:00",
+      "slot": 5
+    }
+  ]
+}
