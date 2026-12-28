@@ -3,6 +3,34 @@
   "dateFormatted": "Monday, December 28, 2026",
   "stories": [
     {
+      "category": "technology",
+      "headline": "Update: Wyoming Joins Growing List of States Declaring Emergencies Over Cyberattacks",
+      "summary": "Wyoming has become the latest state to declare an emergency tied to the recent wave of cyberattacks targeting state government systems across the United States. Outgoing Gov. Mark Gordon, a Republican, signed an executive order on Monday to mobilize resources for strengthening the state's cybersecurity defenses.\n\nThe order cites the Wyoming Department of Homeland Security and the Wyoming National Guard among the resources to be deployed. The Washington Examiner and PBS NewsHour both reported on the declaration, which follows similar emergency actions in other states.\n\nThe attacks are part of a broader pattern. Earlier this week the Social Security Administration cut its connections to state unemployment systems after a wave of AI-driven cyberattacks. Emergency declarations allow states to move money and personnel quickly and to request outside assistance, including from federal agencies.\n\nThe scope of the intrusions, the identity of those responsible and the full extent of any data exposure have not been detailed in the reporting available so far. Further state declarations and federal responses are possible as officials assess the damage and work to restore affected services.",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/policy/technology/4846147/wyoming-declares-state-of-emergency-cyberattacks-governor-website-unavailable-mobilize-resources-request/",
+      "sourceCount": 2,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:42 PM MT",
+      "addedAtISO": "2026-12-28T16:42:54.959984-07:00",
+      "slot": 18
+    },
+    {
+      "category": "other",
+      "headline": "Teen Accused of Killing Father and Stabbing Mother and Sister in Christmas Day Dispute Over Phone",
+      "summary": "A 16-year-old girl is accused of fatally stabbing her father and wounding her mother and younger sister during a Christmas Day argument over her cellphone in Homestead, Florida. The Miami-Dade County Sheriff's Office said she was booked into a juvenile detention center and charged with second-degree murder and two counts of attempted murder.\n\nAccording to an arrest affidavit, the teen had been deprived of her phone and refused to hand it to her mother. During the argument she allegedly took a knife and cut her mother's neck. The mother suffered hand injuries trying to take the knife away. The affidavit says the girl then stabbed her father in the neck when he tried to intervene and cut her sister before fleeing.\n\nDeputies responded just after 11 p.m. Friday and found a 12-year-old girl with a neck laceration. Inside, they found a 53-year-old man with a stab wound to the neck. He was airlifted to a hospital and pronounced dead. The 49-year-old mother and the 12-year-old are in stable condition.\n\nThe teen was arrested at a nearby residence. Investigators found she had ongoing domestic problems with her parents, though the affidavit gave no details. It is not yet clear whether she will be charged as an adult or whether she has an attorney.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/teen-allegedly-killed-father-cellphone-dispute-rcna616599",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "4:42 PM MT",
+      "addedAtISO": "2026-12-28T16:42:54.959984-07:00",
+      "slot": 18
+    },
+    {
       "category": "politics",
       "headline": "Update: Trump Holds Press Conference Defending 'Precision Strike' on Cuban Military Targets",
       "summary": "President Donald Trump held a press conference in Florida on Monday morning to answer questions about what he called a \"precision strike\" overnight on Cuban military targets. The appearance followed his announcement of the strike and came after the Cuban government called the attack \"completely unjustified.\" The new development today is the president's public defense of the operation and his first extended questioning on it.\n\nIn a Truth Social post, Trump alleged that Cuba had been \"building, assembling, and testing\" attack drones at the targeted site, which he said could \"directly threaten the United States.\" The administration also released photographs of drones to support the claim. The Economist's Washington Bureau chief, speaking to the BBC, analyzed the images and described them as \"underwhelming\" as evidence of a direct threat.\n\nThe strike has drawn attention from lawmakers in both parties, some of whom had warned in recent days against military action on Cuba without congressional approval. Supporters of the president, including many Republican allies and right-leaning outlets, have framed the operation as a limited, targeted step to neutralize a security risk close to American shores. Critics, including Democrats and left-leaning outlets, have questioned the legal authority for the action and the strength of the public evidence.\n\nThe strike has also had diplomatic consequences, as Cuba has severed diplomatic ties with Washington. It is likely to raise further questions in Congress about war powers and about what steps the administration may take next. The story is being covered by more than 20 outlets across the political spectrum.",
