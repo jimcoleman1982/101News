@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "dateFormatted": "Wednesday, December 30, 2026",
+  "stories": [
+    {
+      "category": "politics",
+      "headline": "Update: Trump Pressed to Justify Cuba Strike as Intelligence Agencies See No Cuban Drone Threat",
+      "summary": "President Donald Trump faced mounting questions on Tuesday over the U.S. strike on a Cuban naval shipyard in Havana, as Reuters reported that U.S. intelligence agencies see no Cuban capability to attack the United States with drones. That assessment cuts against the administration's argument that the strike answered a direct threat. The administration has said the United States intends to drive communism out of Cuba.\n\nInternational criticism continued. Brazil, Canada and Mexico urged respect for Cuban sovereignty, adding to objections raised at the United Nations Security Council. NPR reported that experts have cast doubt on the president's justification and that Security Council members condemned the strike.\n\nThe administration has defended the operation as a precision response to a direct threat and released a White House fact sheet meant to make the case for it. Supporters argue the strike was a justified act of self-defense against a hostile government close to U.S. territory. Critics, including Democrats in Congress, question whether the president had legal authority to order it without congressional approval. Legal analysts have also asked what constitutional standing the United States had in launching an airstrike on Cuba and how Congress might respond.\n\nCuba has called the strike unjustified and severed diplomatic ties with Washington. Attention now turns to whether Congress will hold hearings or votes on the matter and whether the White House will present further evidence of the threat it cited.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-30T03:31:25.961573-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Russia Launches Massive Air Strike on Ukraine Hours Before New Year Ceasefire",
+      "summary": "Russia fired an air-launched Kinzhal ballistic missile as part of a massive air strike on Ukraine hours before a short New Year ceasefire was due to begin, President Volodymyr Zelenskyy said on Wednesday. The attack came as Russia also intensified assaults on Ukraine's Zaporizhzhia region ahead of the second holiday truce.\n\nThe strikes came as Moscow and Kyiv prepared to carry out a planned exchange of 1,400 prisoners, and as Kyiv warned of a major Russian strike. Ukraine has also said it struck a Russian plant using only domestically built missiles.\n\nThe holiday ceasefire is intended to be brief, and the timing of the strike raises doubts about how well it will hold. Neither side has indicated that the pause would lead to broader negotiations.\n\nThe fighting is unfolding amid wider diplomatic activity, including a rare Moscow visit by Slovakia's prime minister, Robert Fico, to meet Vladimir Putin, and European criticism of U.S. conditions on security guarantees for Ukraine. Whether the ceasefire takes hold will be an early test of the war's direction heading into the new year.",
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-30T03:31:25.961573-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "White House Releases Space Strategy Calling for Offensive Operations Against Enemy Threats",
+      "summary": "A new 12-page White House space strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Axios described it as some of the most aggressive space-focused rhetoric from the Trump administration to date.\n\nUnlike the national security space strategy released in 2025, this year's document calls directly for offensive operations against other nations if necessary. It describes U.S. space forces and systems as assets to be defended and, where needed, used to take the initiative against adversaries.\n\nThe document adds to a broader military posture that includes the recent strike on Cuba and tensions with Iran. Supporters of a tougher stance argue that rivals such as China and Russia are developing counterspace capabilities and that deterrence requires credible offensive options. Critics are likely to warn that openly embracing offensive operations could accelerate an arms race in orbit and raise the risk of escalation.\n\nDetails on funding, timelines and specific lunar missions were not provided in the available reporting. Congressional reaction and responses from rival powers are expected to follow.",
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-30T03:31:25.961573-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "North Korea's Kim Vows to Expand Nuclear Forces and 'Permanently Cement' Status",
+      "summary": "North Korean leader Kim Jong Un vowed to further expand the country's nuclear forces and to \"permanently cement\" North Korea as a nuclear weapons state. The pledge reinforces Pyongyang's long-held position that it will not give up its arsenal.\n\nThe statement comes at a tense moment internationally, with the United States facing criticism over its strike on Cuba and fighting continuing in Ukraine. Observers will watch whether the vow is followed by new weapons tests or changes in posture toward Washington, Seoul and Tokyo.\n\nThe available reporting offers few details on specific programs or timelines. Kim's remarks signal continued emphasis on nuclear capability as the cornerstone of the country's security policy heading into the new year.",
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/",
+      "sourceCount": 6,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-30T03:31:25.961573-07:00",
+      "slot": 5
+    }
+  ]
+}
