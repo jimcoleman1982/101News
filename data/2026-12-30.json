@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "world",
+      "headline": "Update: Trump Says He Wants to 'Free Cuba' as Rubio Engages in Talks; Havana Warns of Resistance",
+      "summary": "President Trump said he wants to \"free Cuba\" as Secretary of State Marco Rubio engaged in talks over the crisis that followed the U.S. strike on a Cuban naval shipyard in Havana. The statements are the latest escalation in a confrontation that has already led Cuba to sever diplomatic relations with Washington.\n\nCuba's ambassador to Mexico, Eugenio Martinez Enriquez, warned that Cubans would resist any U.S. military action. \"I am sure that the Cuban people will resist and it would be a nightmare for them if they invade us,\" he said in an interview with IMER Noticias. He said Cuba had no intention of attacking the United States but would defend its territorial integrity, and he acknowledged that a fight would be \"unequal and difficult.\"\n\nHe also said Havana's political response included cutting diplomatic ties and suspending flights that repatriate Cuban citizens excluded from the United States, a policy he described as discriminatory. The administration has defended the strike as a response to a direct threat from a Cuban drone program. Critics, including Democrats who have vowed hearings and votes, say intelligence agencies have seen no such threat. Britain and France joined Russia and China at the U.N. Security Council in rejecting the U.S. justification.\n\nThe talks led by Rubio, and Mr. Trump's stated aim of changing Cuba's situation, raise questions about whether Washington is seeking a negotiated settlement or further military steps. Coverage of the story spans more than 20 outlets across the political spectrum.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30",
+      "sourceCount": 22,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:29 PM MT",
+      "addedAtISO": "2026-12-30T16:29:42.853954-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "Pentagon Report Says China Advanced Military Capabilities Around Taiwan",
+      "summary": "China's military increased its pace of operations around Taiwan in 2025 and improved its ability to forcibly unify with the island, according to the Pentagon's annual China Military Power Report to Congress, released Tuesday. The report said Beijing is seeking to pursue unification on its preferred timeline, including by developing options to use force.\n\nThe People's Liberation Army stepped up maritime and air patrols and conducted exercises simulating elements of a blockade. It also carried out ballistic-missile and live-fire activities around Taiwan, the closest such drills since 1996. The report said China exercised operations designed to deny U.S. military involvement, and that its 2027 milestones include capabilities to win a Taiwan conflict involving the U.S. at an acceptable cost.\n\nChina's nuclear stockpile grew slightly but remained between 600 and 700 warheads, with a lower production rate than in earlier years for reasons that are unclear. The report said the Communist Party's anti-corruption campaign removed senior military leaders and disciplined nearly a million officials, which probably created near-term problems for readiness and modernization but may strengthen discipline over time.\n\nThe report arrives as President Trump has repeatedly suggested Taiwan is part of China, raising questions about a possible shift in U.S. policy. Taiwan has pushed back on those comments. The U.S. lacks formal ties with Taiwan but is legally required to help it defend itself.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+      "sourceCount": 3,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:29 PM MT",
+      "addedAtISO": "2026-12-30T16:29:42.853954-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Trump Signs Law Banning Prediction-Market Bets on War, Terrorism and Death",
+      "summary": "President Trump signed a bipartisan bill into law banning federally regulated prediction markets from offering wagers on war, terrorism, assassinations, U.S. military activities or anyone's death, the White House announced Tuesday evening. The Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act, known as the DEATH BETS Act, applies to entities registered under the Commodity Exchange Act.\n\nIt is the first bill regulating prediction markets to pass both chambers of this Congress. Supporters say betting on violence jeopardizes national security by creating a perverse environment in which violence can be incentivized, and that the law stops Americans from gamifying tragedy or egging on potential threats.\n\nThe measure comes as prediction markets have grown rapidly and drawn scrutiny over contracts tied to geopolitical events. Details on enforcement and how regulators will define covered contracts were not immediately available. Separately, Mr. Trump signed 103 other bills this week, including a reauthorization of the Export-Import Bank that restricts him and his family from profiting from its transactions.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:29 PM MT",
+      "addedAtISO": "2026-12-30T16:29:42.853954-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
       "headline": "France's Constitutional Council Upholds Core Provisions of Budget Bills",
       "summary": "France's Constitutional Council ruled on Wednesday that almost all of the main provisions in two budget bills adopted by Parliament earlier in December comply with the constitution. The decision is the final step before the legislation can be enacted.\n\nThe ruling clears the way for the government to put the 2027 spending and revenue measures into force after a contentious parliamentary process. Budget legislation has been a recurring flashpoint in French politics amid pressure to narrow the deficit.\n\nWhile the council upheld most core measures, its review covers whether individual provisions meet constitutional requirements, and the legislation can now be promulgated. Its approval gives businesses and households greater certainty about the tax and spending rules for the coming year.",
       "source": "Bloomberg Politics",
