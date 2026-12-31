@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "Trump Names EPA Chief Lee Zeldin Acting UN Ambassador as Mike Waltz Becomes Press Secretary",
+      "summary": "President Donald Trump announced Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, effective immediately. Zeldin will keep his EPA post while representing the United States at the world body. He succeeds Mike Waltz, who is leaving the UN role to become Trump's third White House press secretary of his second term, starting Friday.\n\nThe appointment comes as Washington faces mounting international criticism of its use of military force abroad. Waltz recently defended U.S. airstrikes on a Havana naval shipyard at the Security Council, where Britain and France joined Russia and China in rejecting the administration's justification. Zeldin has led the administration's overhaul of federal climate regulations, and Trump praised him as doing a \"fantastic job\" at the EPA.\n\nSupporters see the dual role as a sign of trust in a loyal ally during a difficult stretch of diplomacy. Critics are likely to question whether one official can run a major regulatory agency while managing the U.S. position at the UN during active disputes over Cuba and Iran. The announcement also arrives days before Democrats take control of Congress, which has promised oversight of the administration's foreign policy. A permanent nominee would require Senate confirmation, and the White House has not said whether Zeldin will be put forward for that.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+      "sourceCount": 16,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:24 PM MT",
+      "addedAtISO": "2026-12-31T16:24:51.893789-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "Update: Cuba Strike Justification Weakens as CIA Reportedly Finds Cuban Drones Could Not Reach U.S.",
+      "summary": "Two U.S. officials told CBS News that the CIA assessed Cuban-made drones were not capable of reaching the United States, undercutting President Trump's claim that Cuba's drone program posed a \"direct threat.\" Speaking to NBC News by phone Thursday, Trump confirmed he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida. He said that warning and U.S. military action had neutralized the threat, while downplaying any danger.\n\nThe administration's critics, including Democrats who will control Congress from January 3, have demanded hearings and votes on the strikes. Incoming House Armed Services Chair Adam Smith discussed oversight and the risk of further escalation. Senate Democratic leader Chuck Schumer has said congressional leaders were not briefed in advance. Republican Nikki Haley also broke with Trump, calling the strikes unnecessary and urging sanctions on Russia and pressure on China instead.\n\nSupporters of the action, including Cuban exiles and some Florida Republicans, argue it was warranted and could hasten the end of the communist government. Rep. Mario Diaz-Balart predicted the government would fall before Trump leaves office, though he doubted a Venezuela-style arrangement was possible. In Havana, a tense calm prevailed as Cuban authorities activated territorial defense measures and moved dissident Manuel Cuesta Morua to house arrest. Pope Leo and several allies have criticized the strikes.",
+      "source": "CBS News",
+      "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+      "sourceCount": 16,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "4:24 PM MT",
+      "addedAtISO": "2026-12-31T16:24:51.893789-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
+      "headline": "Chief Justice Roberts Urges Mutual Respect Among Branches in Year-End Report",
+      "summary": "Chief Justice John Roberts used his annual year-end report on the federal judiciary, released Thursday evening, to call for cooperation among the three branches of government. \"The Third Branch's relationship with the elected branches is filled with two-way streets,\" he wrote, arguing that each branch depends on the others. He drew on history to insist the judiciary deserves respect from Congress and the White House.\n\nThe report arrives as Washington enters a new period of divided government, with Democrats taking control of Congress on January 3 while Republican Donald Trump remains president. The courts have been at the center of disputes over executive power, immigration, tariffs and other policies, and the Supreme Court has several major cases ahead, including one on the administration's restrictions on asylum applications at the southern border.\n\nSupporters of the administration have often criticized judges for blocking presidential initiatives, while Democrats and some legal scholars have pressed for Supreme Court reform. Roberts's message sits between those camps, stressing institutional comity without naming specific disputes in the excerpts available.",
+      "source": "The Hill",
+      "url": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:24 PM MT",
+      "addedAtISO": "2026-12-31T16:24:51.893789-07:00",
+      "slot": 18
+    },
+    {
+      "category": "politics",
       "headline": "Update: Trump Formally Notifies Congress of Cuba Strikes, Calling Them Consistent With Duty to Protect Americans",
       "summary": "President Donald Trump has formally notified Congress of the U.S. military action in Cuba, according to a war powers notification letter dated Tuesday and obtained by NBC News. The letter describes the airstrikes on a naval shipyard in Havana as \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security.\" The notification is the first formal step under the War Powers Resolution, which requires the president to report military action to Congress.\n\nThe administration's justification has faced scrutiny. CNN and CBS News reported, citing sources familiar with the intelligence, that a recent CIA assessment found Cuba's homemade drones could not reach the continental United States and that some Cuban officials were wary of developing long-range drone capability. Trump told NBC News on Thursday that he had been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago, though he downplayed the danger. He has also said he ordered the strikes in part to \"drive communism out of our hemisphere.\"\n\nReaction has split along familiar lines. Democrats, including Sen. Chuck Schumer, say the Gang of Eight was not briefed in advance, and Sen. Tim Kaine has said war powers resolutions on Iran, Venezuela and Cuba will reach Trump's desk. Some Republicans have also broken ranks: Nikki Haley called the strikes unnecessary. Cuban American Rep. Mario Diaz-Balart has predicted the Cuban government will fall before Trump leaves office, and administration allies describe the action as a response to a direct threat from a hostile regime 90 miles from Florida.\n\nInternationally, China joined a wave of condemnation, and Cuban President Miguel Diaz-Canel has accused Washington of using \"lies, slander and manipulation\" to justify the bombing. The U.S. embassy in Havana has advised Americans to consider leaving, and the State Department says it is working to get stranded citizens out after flights were disrupted. Democrats take control of Congress on January 3 and have vowed hearings and votes.",
       "source": "Associated Press",
