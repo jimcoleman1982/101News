@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "dateFormatted": "Thursday, December 31, 2026",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: US-Israel Conflict With Iran Continues as Hormuz Shipping Attacks Hit Record and New Israeli Premier Meets Trump",
+      "summary": "The war between the United States, Israel and Iran remained the dominant international story after renewed strikes this week. BBC reporting says Bahrain was attacked by Iran following a US air strike on the Iranian island of Qeshm on Tuesday. Iran has also accused the US of striking a car in southern Iraq on Monday, killing three Iranians and an Iraqi; the US has not commented on the claim.\n\nShipping in the Gulf continues to be a focal point. The number of ships reporting attacks in and around the Strait of Hormuz reached a record high, with thirteen vessels, mostly oil tankers, reportedly struck between December 14 and 20. Benchmark oil prices fell on hopes of easing hostilities, but petrol and diesel prices remain well above pre-conflict levels. Iranian leaders have warned citizens that this winter will be harsher because of US attacks on the country's gas infrastructure, and reduced liquefied natural gas supplies from the Middle East are raising energy bills in Britain.\n\nDiplomatically, Israel's new prime minister traveled to Florida for his first meeting with President Trump, describing him as the \"best friend of Israel\" in a visit expected to set the tone of their relationship. Analysts quoted by the BBC say none of the options facing Iran's leaders offers a clear path to victory, and they question whether either side has an exit strategy. The funeral of Ayatollah Khamenei has underscored the change in Iran's leadership, whose goals remain unclear.\n\nThe conflict is also shaping US politics, with incoming Democratic congressional leaders expected to pursue legislation to end the war while Republicans and the administration defend the military campaign.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 21,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-31T03:31:19.942936-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: US Faces Backlash From Allies at UN Security Council Over Cuba Strikes",
+      "summary": "An emergency UN Security Council meeting on the US strikes on Cuba exposed a widening gap between Washington and its European allies. Russia and China, which called the session, condemned the attack as a flagrant violation of international law. Representatives of the United Kingdom and France also criticized the strikes, echoing positions voiced by Emmanuel Macron and British politician Andy Burnham.\n\nUS Ambassador Mike Waltz defended the action, saying the strikes were necessary to protect US territory and international shipping lanes. President Trump has described the operation as a \"precision strike\" and warned Cuba against retaliation, saying any response would be met with \"a force like they've never seen.\" The administration has characterized the targeted Havana facility as an attack-drone site, a claim some analysts and intelligence officials have questioned.\n\nIn Havana, President Miguel Diaz-Canel said Cuba \"will not kneel before the empire,\" and NPR reports Cuban authorities have detained several dissidents since the attacks. Crowds gathered overnight in Miami's Little Havana neighborhood. Democrats in Congress have vowed hearings and votes on the strikes, while supporters of the administration argue the action was a justified response to a direct threat.\n\nThe diplomatic fallout is likely to continue as the new Congress convenes in January and as Secretary of State Marco Rubio engages in talks on Cuba.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/videos/cvgll0pk1pzzo",
+      "sourceCount": 20,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-31T03:31:19.942936-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "What to Expect From the Democratic-Led 120th Congress Convening January 3",
+      "summary": "After an unusually strong midterm performance, Democrats will take control of both chambers when the 120th Congress convenes on January 3. In the House, the 260-175 Democratic majority will be the largest since 1990. In the Senate, Democrats will hold a 56-44 edge, the biggest incoming advantage since 2009, flipping a chamber previously held 53-47 by Republicans.\n\nDemocratic lawmakers are expected to pursue legislation to stop the Iran war, reverse President Trump's tariffs, curb deportation policies, restore Medicaid and food stamp funding cut under the 2025 One Big Beautiful Bill Act, and extend enhanced Affordable Care Act subsidies. Some members are weighing broader proposals up to Medicare for All. Artificial intelligence regulation, a looming Social Security shortfall and the national debt could also feature.\n\nTwo obstacles stand in the way: the Senate filibuster and the president. Most bills need 60 votes, meaning Democrats require at least four Republican votes, and Trump has said he is prepared to veto Democratic bills, which would require two-thirds majorities to override. Political scientist Steven Smith of Arizona State University said filibuster reform is already widely discussed among Democrats and will intensify once a major priority is blocked.\n\nRepublicans are expected to argue that Democratic proposals overreach, while Democratic leaders must decide whether to compromise or make GOP obstruction an issue ahead of the 2028 presidential race.",
+      "source": "KCRA (PolitiFact)",
+      "url": "https://www.kcra.com/article/what-to-expect-with-the-120th-congress-led-by-democrats/74819026",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-31T03:31:19.942936-07:00",
+      "slot": 5
+    },
+    {
+      "category": "other",
+      "headline": "Update: Deadly Nor'easter Kills at Least Six on East Coast as Severe Storm Threatens California",
+      "summary": "At least six people have died in incidents linked to a powerful nor'easter that struck the US East Coast with wind, rain and snow. Deaths were reported in Virginia, West Virginia and New York, all on roads, and some were blamed on falling trees. The storm left as many as 600,000 customers without power at its peak.\n\nVirginia Governor Abigail Spanberger declared a state of emergency over snowfall, dangerous cold and prolonged outages, with nearly 100,000 customers still without power Wednesday morning. Some areas of the state saw more than two feet of snow. In West Virginia, a highway employee clearing roads was killed by a falling tree. New York City broke a daily rainfall record dating to 1926, with 1.98 inches in Central Park on Monday.\n\nThe West Coast now faces its own threat. The National Weather Service warned of days of relentless rain and mountain snow in California through the new year, with evacuation warnings, shelters and sandbag stations already in place. Forecasters cited significant flooding potential, and the weather has already disrupted New Year celebrations, including the halting of the Rose Parade for the first time in its 137-year history.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cmeqqj05qlj4o",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:31 AM MT",
+      "addedAtISO": "2026-12-31T03:31:19.942936-07:00",
+      "slot": 5
+    }
+  ]
+}
