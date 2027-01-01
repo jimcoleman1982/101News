@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "dateFormatted": "Friday, January 1, 2027",
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Update: Trump Weighs Resuming Major Combat Operations in Iran as Oil Prices Jump",
+      "summary": "The US-Israel conflict with Iran remains the dominant story, with 22 outlets covering the latest developments. Oil prices jumped more than 6 percent on reports that President Donald Trump discussed resuming major combat operations at a meeting on Wednesday. Renewed strikes earlier this week have raised questions about whether either side has an exit strategy.\n\nShipping in the Gulf region is under growing strain. The number of ships reporting attacks in and around the Strait of Hormuz hit a new record, with thirteen vessels, mostly oil tankers, reportedly struck in the strait and northern Gulf between December 14 and 20. Iran has also accused the United States of striking a car in southern Iraq on Monday, killing three Iranians and an Iraqi. The US has not yet commented on that accusation.\n\nIn a first meeting with Trump, Israel's new prime minister described the president as the \"best friend of Israel\" during a trip to Florida that is expected to set the tone of their relationship. Iran, meanwhile, is adjusting to a new leadership after the funeral of Ayatollah Ali Khamenei. Iranian leaders have warned citizens that this winter will be harsher because of US attacks on the country's gas infrastructure.\n\nBBC analysis notes that none of the choices facing Iran's leaders offers a clear path to victory. Petrol and diesel prices remain far higher than before the conflict began, and reduced liquefied natural gas supplies from the Middle East are pushing up fuel bills in countries such as Britain. Whether Trump orders a return to major combat operations is the key question in the days ahead.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/cx2jyv8j8gwt",
+      "sourceCount": 22,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2027-01-01T03:54:19.968535-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Update: Raúl Castro Says Cuba Will 'Overcome Obstacles' as Trump Says Castros Could Leave",
+      "summary": "Former Cuban president Raúl Castro, 95, said his country will \"overcome all obstacles\" in his first comments since Monday's US military strike on a Havana naval yard. In a new year's message read on state television, he did not directly mention the attack. Castro succeeded his brother Fidel and stepped down as president in 2021.\n\nSpeaking to reporters Thursday night, President Donald Trump said he expected the Castro family \"would be leaving\" Cuba and that \"all options\" remain on the table. He told NBC News the US is working to get stranded Americans out of Cuba and said he was briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago. Former Israeli Prime Minister Benjamin Netanyahu denied knowledge of any such threat. CBS News reported that Secretary of State Marco Rubio spoke by phone with Raúl Castro's grandson, Raúl Guillermo Rodríguez Castro, after the strikes.\n\nThe administration's justification faces new questions. Two US officials told CBS that a CIA assessment found Cuban-made drones could not reach the US mainland, about 90 miles from Florida. The CIA said it had provided Congress with numerous intelligence products on Cuba's drone capabilities and warned that those who leak assessments would be held accountable.\n\nCuba denies seeking offensive weapons to target the US and has accused Washington of slander. Iran also denied Trump's suggestion that it gave Havana new technology, with a foreign ministry spokesman calling the claim \"absolutely a lie.\" The strikes have drawn broad international criticism.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2027-01-01T03:54:19.968535-07:00",
+      "slot": 5
+    },
+    {
+      "category": "politics",
+      "headline": "Federal Panel Approves Three Trump-Backed Washington Projects, Including Golf Course",
+      "summary": "A federal planning commission dominated by Trump appointees voted to approve three Trump-backed projects in Washington, including a controversial plan for a golf course. The votes came on New Year's Eve, as allies of the president move quickly to reshape the capital.\n\nThe approvals advance the administration's effort to leave a visible mark on the city's landscape. The golf course proposal has drawn particular controversy. Supporters of the projects say they modernize and beautify the capital, while critics question the process and the speed of the approvals.\n\nNPR's morning news brief also flagged the commission's vote as one of the day's top stories. The approvals do not end the matter, and further reviews, permitting steps or legal challenges could follow as the projects move toward construction.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/trumps-washington-makeover-faces-new-years-eve-showdown-2026-12-31/",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2027-01-01T03:54:19.968535-07:00",
+      "slot": 5
+    },
+    {
+      "category": "world",
+      "headline": "Malaysia's Anwar Says Zahid Out of Cabinet as Other UMNO Ministers Return",
+      "summary": "Malaysian Prime Minister Anwar Ibrahim said his former deputy, Ahmad Zahid Hamidi, will no longer serve in the government's cabinet. All other ministers from the United Malays National Organisation, known as UMNO, will resume their duties.\n\nThe announcement resolves part of a standoff involving UMNO, a key member of Anwar's governing coalition. Zahid, who is UMNO's president, had served as deputy prime minister. His removal from the cabinet marks a significant change in the government's lineup.\n\nThe retention of the party's other ministers suggests Anwar is seeking to preserve the coalition while separating himself from Zahid. Further details on the reasons for the decision and on any replacement were not immediately available.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anwar-ibrahim-umno-zahid-hamidi-out-of-cabinet-other-ministers",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "3:54 AM MT",
+      "addedAtISO": "2027-01-01T03:54:19.968535-07:00",
+      "slot": 5
+    }
+  ]
+}
