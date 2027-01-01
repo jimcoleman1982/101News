@@ -4,6 +4,34 @@
   "stories": [
     {
       "category": "world",
+      "headline": "UK Tobacco Ban Takes Effect, Creating First Smoke-Free Generation",
+      "summary": "A landmark UK law took effect on January 1, 2027, making it illegal to sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after January 1, 2009. It applies to in-store and online sales, and the cutoff date stays fixed as the affected generation ages. Adults also cannot buy covered products on behalf of someone born after the cutoff.\n\nThe law does not make smoking itself illegal for that generation, and adults born earlier can still buy tobacco under existing rules. The separate minimum age of 18 for vapes and non-medicinal nicotine products is unchanged. The government aims to curb smoking-related deaths, which it calls the country's leading preventable cause of death, disability and disease, killing about 75,000 people a year.\n\nFewer than one in 10 UK adults now smoke cigarettes for the first time, though roughly five million still do. Chief medical officer Sir Chris Whitty called smoking the greatest preventable health disaster short of war over the last 150 years. Health groups including the British Heart Foundation and the UK Lung Cancer Coalition praised the measure, noting that lung cancer kills nearly 33,000 people annually in Britain.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:28 PM MT",
+      "addedAtISO": "2027-01-01T16:28:20.981782-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
+      "headline": "UK Channel Migrant Crossings Fall to Six-Year Low in 2026",
+      "summary": "The number of migrants reaching the United Kingdom across the English Channel fell to its lowest level in six years in 2026, Home Office figures confirmed Friday. There were 25,636 arrivals, down 38 percent from 41,472 in 2025 and well below the 2022 peak of 45,774. It is the lowest total since 2020.\n\nOfficials credit increased police patrols, enhanced surveillance in northern France and tougher policies enacted by both the current Labour government and the previous Conservative administration. Small boat crossings have been a potent political issue, fueling protests, riots and support for hard-right parties such as Reform UK. Prime Minister Andy Burnham said the trend reflects the policies enacted but warned officials must stay vigilant, saying the aim is to make the small boats business model entirely unviable.\n\nSmugglers are adapting. Average arrivals per boat rose to 68 from 62 in 2025, the highest since data began in 2018, reflecting the appearance of so-called mega-dinghies. Gangs are also shifting operations away from Calais and Dunkirk, and a new unit in Normandy will use specialist techniques to intercept taxi boats at sea.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
+      "sourceCount": 2,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "4:28 PM MT",
+      "addedAtISO": "2027-01-01T16:28:20.981782-07:00",
+      "slot": 18
+    },
+    {
+      "category": "world",
       "headline": "Update: Britain Temporarily Pulls Staff From Tehran Embassy as Trump Says Nothing Imminent Planned Against Iran",
       "summary": "Britain's Foreign Office said staff at its embassy in Iran have been temporarily withdrawn on security grounds. It described the step as a precautionary measure, and the embassy will continue to operate remotely. The Foreign Office website warned that \"the context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.\"\n\nThe move follows reports by The New York Times, Axios and The Wall Street Journal that President Trump met his national security team on Wednesday to discuss whether to resume major combat operations against Iran. On Thursday Trump said there was \"nothing imminent\" planned. Iranian Foreign Minister Abbas Araghchi responded that Iran's armed forces were \"locked and loaded to confront any new aggression.\" Axios also reported that Trump spoke on Thursday with Israeli Prime Minister Gadi Eisenkot about Iran.\n\nAll-out hostilities have ended, but the United States and Iran continue to exchange intermittent strikes. The conflict began on 28 February with US-Israeli attacks, and the British embassy staff were also withdrawn in February and again in July when fighting restarted. Supporters of a tougher line, including commentators in conservative outlets such as National Review, point to continued Iranian drone attacks on Gulf shipping. The International Maritime Organization counted 37 vessels attacked in the Middle East in December, including strikes that killed crew members. They also note that Vice President Vance and Treasury Secretary Bessent offered Iran direct talks around December 10. Critics of renewed escalation, including several allied governments, warn of further regional instability and risks to oil markets.\n\nNicholas Hopton, a former UK ambassador to Iran, said he believed the withdrawal was precautionary and that Trump \"still hasn't made his mind up how to finish the war that he started.\" No decision on resumed strikes has been announced.",
       "source": "BBC News",
