@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "politics",
+      "headline": "California Supreme Court Rejects Newsom's Request to Clear Death Row",
+      "summary": "The California Supreme Court on Thursday declined to recommend commutations for 382 of the roughly 547 people on the state's death row. The ruling blocks Gov. Gavin Newsom from clearing out the state's death row before he leaves office in January. The decision means about 70 percent of the condemned prisoners will remain under sentence of death.\n\nNewsom had sought to grant clemency to all 548 people on death row, a request that set off an unusual legal drama because some of the inmates have prior felony convictions, which require court recommendation for clemency. The court's refusal to recommend commutations for the 382 inmates limits what the governor can do in his final days in office.\n\nThe decision was welcomed by victims' families, who had fought against Newsom's plan and argued that it would undo sentences imposed by juries after serious crimes. Opponents of the death penalty, who have supported the governor's approach, are likely to view the ruling as a setback. Coverage came from outlets across the spectrum, including CBS News, Fox News, the New York Post and the New York Times.\n\nNewsom still retains authority over clemency for inmates not covered by the court's decision, and it remains to be seen how he will proceed before his term ends in January.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-31T21:07:57.630071-07:00",
+      "slot": 21
+    },
+    {
+      "category": "world",
+      "headline": "Update: Trump Says No Decision Yet on New Iran Strikes as Tehran Vows Retaliation",
+      "summary": "President Trump told Axios on Thursday that \"we haven't made a decision\" on whether to resume major combat operations against Iran. His comments followed days of speculation that he is prepared to restart large-scale strikes after a meeting at Mar-a-Lago.\n\nThe Middle East faces a risk of renewed war. The United States is reported to be weighing fresh strikes, Israel has convened its top security officials, and Tehran has vowed to retaliate against any new attack. Iran's foreign minister said Iranian forces are more prepared for war than at any time since the conflict began in February.\n\nThe new element today is Trump's on-the-record statement that no decision has been made, together with Iran's public warning about its readiness. The conflict has already disrupted shipping near the Strait of Hormuz, where attacks have reached record levels. Whether Washington moves to resume major combat in the coming days will shape regional security and global energy markets.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+      "sourceCount": 3,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-31T21:07:57.630071-07:00",
+      "slot": 21
+    },
+    {
+      "category": "technology",
+      "headline": "USA TODAY Updates 22 Stories After OutKick Questions Transgender Athlete Statistic",
+      "summary": "USA TODAY updated 22 articles on New Year's Eve after OutKick, a Fox News sports outlet, published an investigation into a statistic the newspaper had repeated for nearly five months. The stories said \"fewer than 1,300\" students who identify as transgender played school sports.\n\nOutKick published its report at 2:39 p.m. ET, and the updates began within about two hours. A USA TODAY spokesperson said the stories were changed to clarify that the data reflects responses from a 2022 survey of more than 8,700 transgender and gender-expansive youth, not nationwide totals. Each updated story carries a transparency note.\n\nThe revised passage now says the Human Rights Campaign survey of youth ages 13-18 found that 19 percent (1,658) were playing sports, including 14.3 percent (1,249) who played in school. OutKick argues the original wording implied a national count. The episode comes amid a broader debate over transgender participation in girls' sports, including court rulings in Colorado and Washington blocking voter-approved bans. Supporters of such bans say accurate data matters to the policy debate, while advocates for transgender athletes say such participation is small and that the survey figures were still accurately sourced.",
+      "source": "Fox News Latest",
+      "url": "https://www.foxnews.com/outkick-sports/usa-today-updates-22-stories-outkick-exposes-misleading-transgender-athlete-statistic",
+      "sourceCount": 4,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "9:07 PM MT",
+      "addedAtISO": "2026-12-31T21:07:57.630071-07:00",
+      "slot": 21
+    },
+    {
+      "category": "politics",
       "headline": "Trump Names EPA Chief Lee Zeldin Acting UN Ambassador as Mike Waltz Becomes Press Secretary",
       "summary": "President Donald Trump announced Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, effective immediately. Zeldin will keep his EPA post while representing the United States at the world body. He succeeds Mike Waltz, who is leaving the UN role to become Trump's third White House press secretary of his second term, starting Friday.\n\nThe appointment comes as Washington faces mounting international criticism of its use of military force abroad. Waltz recently defended U.S. airstrikes on a Havana naval shipyard at the Security Council, where Britain and France joined Russia and China in rejecting the administration's justification. Zeldin has led the administration's overhaul of federal climate regulations, and Trump praised him as doing a \"fantastic job\" at the EPA.\n\nSupporters see the dual role as a sign of trust in a loyal ally during a difficult stretch of diplomacy. Critics are likely to question whether one official can run a major regulatory agency while managing the U.S. position at the UN during active disputes over Cuba and Iran. The announcement also arrives days before Democrats take control of Congress, which has promised oversight of the administration's foreign policy. A permanent nominee would require Senate confirmation, and the White House has not said whether Zeldin will be put forward for that.",
       "source": "Axios",
