@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "world",
+      "headline": "Former Panama President Ricardo Martinelli Convicted of Money Laundering in Odebrecht Case",
+      "summary": "A criminal court in Panama has convicted former President Ricardo Martinelli of money laundering in a corruption case centered on the Odebrecht bribery scandal. The scandal involved the Brazilian construction company and dates back roughly a decade. Bloomberg reported the verdict on January 1.\n\nThe case is one of the most prominent outcomes in Panama of the wider Odebrecht affair, which implicated officials and business figures across Latin America. Odebrecht was accused of paying bribes to secure public works contracts in numerous countries. Martinelli is a major figure in Panamanian politics, having served as president and remained active in public life afterward.\n\nThe available reporting does not specify the sentence, whether Martinelli will appeal, or how the verdict could affect Panama's political landscape. Those details are expected to emerge in the coming days as court documents are released and his legal team responds.",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:07 AM MT",
+      "addedAtISO": "2027-01-01T08:07:58.088832-07:00",
+      "slot": 8
+    },
+    {
+      "category": "technology",
+      "headline": "Update: Google Says Hackers Stole Code Behind Two Advanced AI Models in Christmas Breach",
+      "summary": "Google said on Tuesday that hackers stole copies of the code behind two of its cutting-edge artificial intelligence models following a cyber-security breach over the Christmas period. The company has not been quoted in the available summary with further technical detail on which models were affected.\n\nThe BBC reported that the breach adds to a wave of cyber-attacks linked to the rise of advanced new AI systems. The theft of model code raises concerns about how proprietary AI technology can be protected and how stolen systems might be misused.\n\nThe incident comes amid heightened attention to cyber threats, with multiple U.S. states having recently declared cyber emergencies. Further details on the attackers, the scope of the theft and Google's response are expected as the investigation proceeds.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/topics/ce1qrvleleqt",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:07 AM MT",
+      "addedAtISO": "2027-01-01T08:07:58.088832-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
+      "headline": "Update: Kashmir Avalanche News Took Days to Reach Outside World, Villagers Tell BBC",
+      "summary": "Villagers in Indian-administered Kashmir's Gurez Valley searched through snow for four days before news of a deadly avalanche reached the outside world, locals who first reached the scene told the BBC. They say the avalanche struck on December 27, but poor connectivity and blocked roads delayed word of the disaster.\n\nAbdul Qayoom, a health department worker, said he woke before dawn to what he thought was an earthquake. His village of Hussangam was largely spared, but neighboring GG Sheikh village, about 3 km away, took the full force. Residents dug with bare hands and a few shovels, hearing cries from beneath the snow. With mobile networks down, they could not alert authorities and recruited more than 50 people from nearby villages.\n\nFarooq Ahmad, who joined the rescue on December 29, said many people were still alive when pulled out. Divisional Commissioner Anshul Garg said poor connectivity delayed information, and Chief Minister Omar Abdullah said authorities knew of heavy snowfall but not where the avalanche struck. Earlier reports put the toll at at least 31 dead with dozens missing; the BBC has sought comment from Bandipora district officials.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "8:07 AM MT",
+      "addedAtISO": "2027-01-01T08:07:58.088832-07:00",
+      "slot": 8
+    },
+    {
+      "category": "world",
       "headline": "Update: Trump Weighs Resuming Major Combat Operations in Iran as Oil Prices Jump",
       "summary": "The US-Israel conflict with Iran remains the dominant story, with 22 outlets covering the latest developments. Oil prices jumped more than 6 percent on reports that President Donald Trump discussed resuming major combat operations at a meeting on Wednesday. Renewed strikes earlier this week have raised questions about whether either side has an exit strategy.\n\nShipping in the Gulf region is under growing strain. The number of ships reporting attacks in and around the Strait of Hormuz hit a new record, with thirteen vessels, mostly oil tankers, reportedly struck in the strait and northern Gulf between December 14 and 20. Iran has also accused the United States of striking a car in southern Iraq on Monday, killing three Iranians and an Iraqi. The US has not yet commented on that accusation.\n\nIn a first meeting with Trump, Israel's new prime minister described the president as the \"best friend of Israel\" during a trip to Florida that is expected to set the tone of their relationship. Iran, meanwhile, is adjusting to a new leadership after the funeral of Ayatollah Ali Khamenei. Iranian leaders have warned citizens that this winter will be harsher because of US attacks on the country's gas infrastructure.\n\nBBC analysis notes that none of the choices facing Iran's leaders offers a clear path to victory. Petrol and diesel prices remain far higher than before the conflict began, and reduced liquefied natural gas supplies from the Middle East are pushing up fuel bills in countries such as Britain. Whether Trump orders a return to major combat operations is the key question in the days ahead.",
       "source": "BBC News",
