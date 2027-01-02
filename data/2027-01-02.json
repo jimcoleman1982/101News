@@ -4,6 +4,48 @@
   "stories": [
     {
       "category": "world",
+      "headline": "Update: Iran Says 161 Killed as Israel Targets Khamenei and Trump Cites Chemical Weapons Threat",
+      "summary": "Iran says 161 people have been killed in the renewed US and Israeli strikes that began Friday night, hitting civilian, economic and military sites across the country. Iranian officials say Supreme Leader Mojtaba Khamenei is alive, though he has not been seen in public since taking the post. Trump told the New York Times there was a \"50-50, maybe 70-30\" chance that Khamenei and the head of the Revolutionary Guard had been killed. Iran also said the raid killed hardliner Saeed Jalili, his wife and his son.\n\nAt a Saturday news conference at Mar-a-Lago, Trump accused Iran of plotting assassinations of US officials and developing chemical and biological weapons, including plans for \"aerosolised fentanyl.\" He said victory means Iran never having a nuclear weapon. Joint Chiefs Chairman Gen. Dan Caine said more than 350 missions struck over 1,000 targets. Israel said it also conducted an extensive strike on Natanz, and the IAEA said Isfahan and Fordo were hit.\n\nCritics question the justification. The BBC's Jeremy Bowen wrote that the war lacks a clear strategic objective, and a Guardian analysis said the declassified documents offer no substantial evidence for Trump's claim of an \"absolute duty to act.\" The administration maintains the strikes were necessary after Iran rejected diplomacy, and Hegseth said there will be no negotiation.\n\nIran has retaliated with missiles and drones against Israel and Gulf states, and struck US embassies in Baghdad, Riyadh and Doha with no reported casualties. Iraqi authorities said strikes in 10 provinces killed at least 42 people. European leaders, Russia, China and Qatar have urged restraint, and energy prices are expected to rise.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ck9ddqxx042do",
+      "sourceCount": 14,
+      "disposition": "update",
+      "breaking": true,
+      "importance": "tier1",
+      "addedAt": "10:22 AM MT",
+      "addedAtISO": "2027-01-02T10:22:43.827111-07:00",
+      "slot": 11
+    },
+    {
+      "category": "world",
+      "headline": "Update: Cuba Says Drones at Bombed Havana Site Were Defensive as US Releases Intelligence",
+      "summary": "Cuba said on Friday that air and naval drones produced at a Havana military site struck by the United States were intended only for defensive purposes. Capt. Lazaro Hernandez Gomez said the Granma military-industrial complex housed up to 30 aerial and 50 naval drones that could not \"in any way be offensive.\" President Miguel Diaz-Canel called the US claims \"utterly slanderous and false.\"\n\nThe US intelligence community sent newly declassified details to congressional intelligence committee leaders. The letter says Cuba has developed drones since at least 2019, has tested underwater vehicles since 2024, and tested systems that could be modified for one-way attacks. It warned Havana could act in ways that put US interests at risk if it felt its government were threatened, and said Cuba relies on China, Russia, Iran and Nicaragua. It stopped short of calling the threat imminent.\n\nInternational criticism has continued. French President Emmanuel Macron said the strike violated international law, and UK Prime Minister Andy Burnham said Britain had seen no evidence to justify it. Some Democrats briefed by the administration said they did not hear sufficient evidence of a Cuban threat. Trump said he expects the Castro family \"would be leaving\" Cuba and that all options remain open.\n\nThe issue moves to Congress on Sunday, where Democrats plan a war powers resolution to rebuke the strike.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "update",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "10:22 AM MT",
+      "addedAtISO": "2027-01-02T10:22:43.827111-07:00",
+      "slot": 11
+    },
+    {
+      "category": "world",
+      "headline": "Former UK Foreign Secretary Miliband Warns of 'Dangerous' 2027 With 'No-One Really in Charge'",
+      "summary": "David Miliband, the former British foreign secretary who now heads the International Rescue Committee, said 2027 is \"shaping up to be a year of living dangerously.\" In a BBC Radio 4 interview recorded before Friday's strikes on Iran, he said \"a world without policemen is a very dangerous world.\"\n\nMiliband cited the US strike on Cuba and Russia's invasion of Ukraine as examples of what happens with \"no guardrails around the power of the most powerful.\" He said no serious analyst he read saw the means or motivation for Cuba to attack the United States. He called the United Nations, run by a caretaker secretary-general as Antonio Guterres departs, \"leaderless and rudderless.\"\n\nHe warned that some leaders are in \"legacy mode\" with \"high-risk appetites\" and that risks are global, noting the Iran war has raised UK energy prices. He said smaller countries are pooling strength, as in Europe, and suggested the new US Congress could bring \"more of a balance of power.\"",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "sourceCount": 1,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier3",
+      "addedAt": "10:22 AM MT",
+      "addedAtISO": "2027-01-02T10:22:43.827111-07:00",
+      "slot": 11
+    },
+    {
+      "category": "world",
       "headline": "Update: Iran Launches Retaliatory Strikes on Israel, UAE and Gulf States After Resumed US-Israeli Assault",
       "summary": "Iran's Islamic Revolutionary Guard Corps launched a large retaliation against Israel and the United Arab Emirates after the resumption of joint U.S.-Israeli strikes on Iran. The Guard announced the start of Operation Fateh al-Mobin, a name drawn from a 1982 offensive in the Iran-Iraq war. Iran also fired barrages at Saudi Arabia, Kuwait, Bahrain, Jordan and Qatar, with direct hits confirmed in Bahrain and Jordan. Air raid sirens were also reported in Cyprus.\n\nIsrael reported an initial salvo of about 30 ballistic missiles, causing dozens of minor injuries. Magen David Adom said 17 people were hospitalized, all from falls while running to shelters, and 23 others were treated for minor injuries. The opening salvo was well below the roughly 90 ballistic missiles Iran fired in the previous round. The UAE's Ministry of Defense confirmed that air defenses were intercepting incoming drones or missiles, and interceptions were seen over Dubai. The UAE has been hit more than any other country since the war began but had been largely spared for about six months.\n\nThe Guard claimed to have destroyed THAAD missile defense systems in the UAE, Saudi Arabia and Jordan, a claim not independently verified in the reporting. In its first public statement since the strikes began, it said the U.S. and Israel had failed to achieve their goals and promised a lesson that would not be forgotten. BBC analysis noted that Iran says the raid killed hardliner Saeed Jalili and that the fate of Supreme Leader Mojtaba Khamenei is unknown. Critics, including BBC's Jeremy Bowen, question whether the campaign has clear strategic objectives, while the White House has cited urgent threats from Iran to justify the strikes, and President Trump has said he wants victory rather than negotiation.",
       "source": "Washington Examiner",
