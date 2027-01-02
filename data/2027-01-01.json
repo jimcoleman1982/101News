@@ -3,6 +3,48 @@
   "dateFormatted": "Friday, January 1, 2027",
   "stories": [
     {
+      "category": "politics",
+      "headline": "Democrats Vow War Powers Legislation and Impeachment Push Ahead of Congress Takeover",
+      "summary": "Incoming House Speaker Hakeem Jeffries pledged Friday that Democrats would advance binding legislation to end the Iran war early next week, when they take control of Congress on Sunday. He called the conflict \"reckless and costly\" and cast doubt on the administration's justification for the new strikes. Senate Democratic leader Chuck Schumer said the new majority would \"use every constitutional tool at our disposal to rein him in.\"\n\nRep. Ro Khanna said he is working with Rep.-elect Angela Gonzales-Torres to introduce articles of impeachment against President Trump at the start of the 120th Congress. Incoming House Intelligence Chair Jim Himes voiced concern that Iran could retaliate in unconventional, asymmetric ways. House Democrats also released a list of 25 priority bills and resolutions, which set up early clashes with the administration on health care and foreign policy.\n\nRepublicans largely defended the president. Senate Majority Leader John Thune and Armed Services Chair Tom Cotton said the strikes respond to decades of Iranian aggression, and Democratic Sen. John Fetterman broke with his party to back them. Vice President JD Vance praised U.S. troops but stopped short of endorsing the operation. Former Rep. Marjorie Taylor Greene criticized the action.\n\nThe White House released four pages of declassified Iran intelligence Friday night and plans to detail more material Saturday to justify the renewed war. Analysts noted the timing, less than 48 hours before the new majorities take power. The strikes also follow bipartisan scrutiny of last week's U.S. strikes on Cuba.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/",
+      "sourceCount": 22,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier1",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2027-01-01T21:08:12.236613-07:00",
+      "slot": 21
+    },
+    {
+      "category": "business",
+      "headline": "China Vows Countermeasures Over US Law Banning Chinese Cars",
+      "summary": "China said Friday it would retaliate against a new U.S. law banning the import, manufacture and sale of Chinese cars in the American market for 15 years. A spokesperson for China's Commerce Ministry denounced the measure as unilateralism and protectionism and said it violates basic World Trade Organization principles. The statement heightens tensions between the world's two largest economies.\n\nThe law was passed this week and is framed in Washington as a response to national security concerns over connected-vehicle technology and data collection. Supporters argue Chinese-made vehicles could be used for surveillance. Critics, including commentators who say a ban on Chinese electric vehicles would leave Detroit further behind the curve, warn that it shields U.S. automakers from competition.\n\nBeijing did not specify what countermeasures it would take. The dispute arrives alongside other trade moves, including the administration's 35 percent tariff on Canadian autos and parts and a new copper tariff. Further details on any Chinese response are expected in coming days.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/",
+      "sourceCount": 22,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2027-01-01T21:08:12.236613-07:00",
+      "slot": 21
+    },
+    {
+      "category": "other",
+      "headline": "JetBlue Plane Evacuated at Fort Lauderdale After Landing With Nose Gear Up",
+      "summary": "A JetBlue Airbus A320 was evacuated at Fort Lauderdale-Hollywood International Airport on Friday after landing with its nose gear collapsed or retracted. The pilots declared an emergency, and the plane slid partially off the runway. The Federal Aviation Administration said passengers used emergency slides to leave the aircraft.\n\nFive passengers were taken to a hospital, according to reports. The airport was closed until further notice following the incident, which is expected to disrupt holiday travel.\n\nThe cause of the nose gear failure has not been determined. Federal aviation authorities are expected to investigate, and further details on injuries and the airport's reopening are expected.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "sourceCount": 5,
+      "disposition": "new",
+      "breaking": false,
+      "importance": "tier2",
+      "addedAt": "9:08 PM MT",
+      "addedAtISO": "2027-01-01T21:08:12.236613-07:00",
+      "slot": 21
+    },
+    {
       "category": "world",
       "headline": "UK Tobacco Ban Takes Effect, Creating First Smoke-Free Generation",
       "summary": "A landmark UK law took effect on January 1, 2027, making it illegal to sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after January 1, 2009. It applies to in-store and online sales, and the cutoff date stays fixed as the affected generation ages. Adults also cannot buy covered products on behalf of someone born after the cutoff.\n\nThe law does not make smoking itself illegal for that generation, and adults born earlier can still buy tobacco under existing rules. The separate minimum age of 18 for vapes and non-medicinal nicotine products is unchanged. The government aims to curb smoking-related deaths, which it calls the country's leading preventable cause of death, disability and disease, killing about 75,000 people a year.\n\nFewer than one in 10 UK adults now smoke cigarettes for the first time, though roughly five million still do. Chief medical officer Sir Chris Whitty called smoking the greatest preventable health disaster short of war over the last 150 years. Health groups including the British Heart Foundation and the UK Lung Cancer Coalition praised the measure, noting that lung cancer kills nearly 33,000 people annually in Britain.",
